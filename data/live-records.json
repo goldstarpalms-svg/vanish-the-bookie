@@ -1078,6 +1078,96 @@
     "scoreSource": null
   },
   {
+    "id": "espn_401877507",
+    "sport": "football",
+    "sportKey": "soccer_jpn.1",
+    "league": "J1 League",
+    "home": {
+      "name": "Yokohama F. Marinos",
+      "short": "YFM",
+      "initials": "YF",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "V-Varen Nagasaki",
+      "short": "VN",
+      "initials": "VN",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-13T04:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5818253471158068,
+      "label": "Yokohama F. Marinos to win",
+      "fairOdds": 1.7187288332437665
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5818253471158068,
+      "draw": 0.2512180888435095,
+      "away": 0.16695656404068374
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1504",
+        "awayElo": "1440",
+        "homeForm": "WWWDL",
+        "awayForm": "WDLLL",
+        "homeFormPoints": 10,
+        "awayFormPoints": 4,
+        "homeXG": "1.58",
+        "awayXG": "1.02",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.5818253471158068,
+        "draw": 0.2512180888435095,
+        "away": 0.16695656404068374
+      },
+      "expected": {
+        "homeGoals": "1.58",
+        "awayGoals": "1.02",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5076602240705097
+      },
+      "pick": "home",
+      "confidence": 0.503718097459034,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Yokohama F. Marinos 1504 vs V-Varen Nagasaki 1440 → 59.1% home",
+        "FORM last 5: Yokohama F. Marinos WWWDL 10pts (GF 1.6 GA 1.3) vs V-Varen Nagasaki WDLLL 4pts → Form gives 40% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.58 - 1.02 → Poisson H50.4% D25.2% A24.5%",
+        "CORRECT PICK: HOME with 50.4% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-08T15:36:10.970Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "nhl_2026020525",
     "sport": "icehockey",
     "sportKey": "icehockey_nhl",
@@ -4243,6 +4333,366 @@
     "scoreSource": null
   },
   {
+    "id": "espn_401877496",
+    "sport": "football",
+    "sportKey": "soccer_jpn.1",
+    "league": "J1 League",
+    "home": {
+      "name": "Gamba Osaka",
+      "short": "GO",
+      "initials": "GO",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Tokyo Verdy 1969",
+      "short": "TV1",
+      "initials": "TV",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-12T07:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.4416754340851148,
+      "label": "Gamba Osaka to win",
+      "fairOdds": 2.264105999174251
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4416754340851148,
+      "draw": 0.25964300248385486,
+      "away": 0.29868156343103036
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1549",
+        "awayElo": "1517",
+        "homeForm": "WWWWD",
+        "awayForm": "WWWWD",
+        "homeFormPoints": 13,
+        "awayFormPoints": 13,
+        "homeXG": "1.33",
+        "awayXG": "1.27",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.4416754340851148,
+        "draw": 0.25964300248385486,
+        "away": 0.29868156343103036
+      },
+      "expected": {
+        "homeGoals": "1.33",
+        "awayGoals": "1.27",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5289705473700137
+      },
+      "pick": "home",
+      "confidence": 0.3819983675013853,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Gamba Osaka 1549 vs Tokyo Verdy 1969 1517 → 54.6% home",
+        "FORM last 5: Gamba Osaka WWWWD 13pts (GF 1.0 GA 1.6) vs Tokyo Verdy 1969 WWWWD 13pts → Form gives 0% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.33 - 1.27 → Poisson H38.2% D26.4% A35.4%",
+        "CORRECT PICK: HOME with 38.2% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-08T15:36:10.956Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401877495",
+    "sport": "football",
+    "sportKey": "soccer_jpn.1",
+    "league": "J1 League",
+    "home": {
+      "name": "Cerezo Osaka",
+      "short": "CO",
+      "initials": "CO",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Machida Zelvia",
+      "short": "MZ",
+      "initials": "MZ",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-12T05:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5073898784895292,
+      "label": "Cerezo Osaka to win",
+      "fairOdds": 1.9708710055016136
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5073898784895292,
+      "draw": 0.2589969398593597,
+      "away": 0.23361318165111108
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1533",
+        "awayElo": "1400",
+        "homeForm": "WWDLL",
+        "awayForm": "WDLLL",
+        "homeFormPoints": 7,
+        "awayFormPoints": 4,
+        "homeXG": "1.38",
+        "awayXG": "1.22",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.5073898784895292,
+        "draw": 0.2589969398593597,
+        "away": 0.23361318165111108
+      },
+      "expected": {
+        "homeGoals": "1.38",
+        "awayGoals": "1.22",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5273692950754204
+      },
+      "pick": "home",
+      "confidence": 0.40702680406728237,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Cerezo Osaka 1533 vs Machida Zelvia 1400 → 68.3% home",
+        "FORM last 5: Cerezo Osaka WWDLL 7pts (GF 1.0 GA 1.6) vs Machida Zelvia WDLLL 4pts → Form gives 20% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.38 - 1.22 → Poisson H40.7% D26.3% A33.0%",
+        "CORRECT PICK: HOME with 40.7% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-08T15:36:10.956Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401877519",
+    "sport": "football",
+    "sportKey": "soccer_jpn.1",
+    "league": "J1 League",
+    "home": {
+      "name": "Shimizu S-Pulse",
+      "short": "SS",
+      "initials": "SS",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Vissel Kobe",
+      "short": "VK",
+      "initials": "VK",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-12T05:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.517112578278142,
+      "label": "Shimizu S-Pulse to win",
+      "fairOdds": 1.933814882882475
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.517112578278142,
+      "draw": 0.2533988599305809,
+      "away": 0.22948856179127702
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1506",
+        "awayElo": "1517",
+        "homeForm": "WWWDD",
+        "awayForm": "WWWWD",
+        "homeFormPoints": 11,
+        "awayFormPoints": 13,
+        "homeXG": "1.54",
+        "awayXG": "1.06",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.517112578278142,
+        "draw": 0.2533988599305809,
+        "away": 0.22948856179127702
+      },
+      "expected": {
+        "homeGoals": "1.54",
+        "awayGoals": "1.06",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5132671513460783
+      },
+      "pick": "home",
+      "confidence": 0.48451439122508955,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Shimizu S-Pulse 1506 vs Vissel Kobe 1517 → 48.4% home",
+        "FORM last 5: Shimizu S-Pulse WWWDD 11pts (GF 1.3 GA 1.0) vs Vissel Kobe WWWWD 13pts → Form gives -13% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.54 - 1.06 → Poisson H48.5% D25.5% A26.1%",
+        "CORRECT PICK: HOME with 48.5% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-08T15:36:10.956Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401892126",
+    "sport": "football",
+    "sportKey": "soccer_aus.1",
+    "league": "A-League",
+    "home": {
+      "name": "Auckland FC",
+      "short": "AF",
+      "initials": "AF",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Sydney FC",
+      "short": "SF",
+      "initials": "SF",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-12T04:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.43747416052877297,
+      "label": "Auckland FC to win",
+      "fairOdds": 2.2858492917417217
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.43747416052877297,
+      "draw": 0.2596252798540919,
+      "away": 0.30290055961713513
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1502",
+        "awayElo": "1465",
+        "homeForm": "WWDLL",
+        "awayForm": "WWWDL",
+        "homeFormPoints": 7,
+        "awayFormPoints": 10,
+        "homeXG": "1.33",
+        "awayXG": "1.27",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.43747416052877297,
+        "draw": 0.2596252798540919,
+        "away": 0.30290055961713513
+      },
+      "expected": {
+        "homeGoals": "1.33",
+        "awayGoals": "1.27",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5289266932665248
+      },
+      "pick": "home",
+      "confidence": 0.38322870282562044,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Auckland FC 1502 vs Sydney FC 1465 → 55.3% home",
+        "FORM last 5: Auckland FC WWDLL 7pts (GF 1.0 GA 1.6) vs Sydney FC WWWDL 10pts → Form gives -20% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.33 - 1.27 → Poisson H38.3% D26.4% A35.3%",
+        "CORRECT PICK: HOME with 38.3% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-08T15:36:10.956Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "nhl_2026020513",
     "sport": "icehockey",
     "sportKey": "icehockey_nhl",
@@ -4595,6 +5045,96 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-07T02:37:43.771Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401885375",
+    "sport": "football",
+    "sportKey": "soccer_por.1",
+    "league": "Primeira Liga",
+    "home": {
+      "name": "Académico de Viseu",
+      "short": "ADV",
+      "initials": "Ad",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Arouca",
+      "short": "A",
+      "initials": "A",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-11T20:15Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.551520774031177,
+      "label": "Académico de Viseu to win",
+      "fairOdds": 1.8131683285305782
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.551520774031177,
+      "draw": 0.2560309488261786,
+      "away": 0.19244827714264437
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1517",
+        "awayElo": "1413",
+        "homeForm": "WWWWD",
+        "awayForm": "WWDLL",
+        "homeFormPoints": 13,
+        "awayFormPoints": 7,
+        "homeXG": "1.48",
+        "awayXG": "1.12",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.551520774031177,
+        "draw": 0.2560309488261786,
+        "away": 0.19244827714264437
+      },
+      "expected": {
+        "homeGoals": "1.48",
+        "awayGoals": "1.12",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5199490239250503
+      },
+      "pick": "home",
+      "confidence": 0.4564500555705176,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Académico de Viseu 1517 vs Arouca 1413 → 64.5% home",
+        "FORM last 5: Académico de Viseu WWWWD 13pts (GF 1.6 GA 1.3) vs Arouca WWDLL 7pts → Form gives 40% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.48 - 1.12 → Poisson H45.6% D25.9% A28.5%",
+        "CORRECT PICK: HOME with 45.6% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-08T15:36:10.955Z",
     "status": "pending",
     "result": null,
     "settledAt": null,
@@ -5051,6 +5591,186 @@
     "scoreSource": null
   },
   {
+    "id": "espn_401874775",
+    "sport": "football",
+    "sportKey": "soccer_ita.1",
+    "league": "Serie A",
+    "home": {
+      "name": "Udinese",
+      "short": "U",
+      "initials": "U",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Frosinone",
+      "short": "F",
+      "initials": "F",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-11T19:45Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.387811468085936,
+      "label": "Udinese to win",
+      "fairOdds": 2.5785725340603074
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.387811468085936,
+      "draw": 0.25944198463816603,
+      "away": 0.35274654727589805
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1427",
+        "awayElo": "1577",
+        "homeForm": "WWWWD",
+        "awayForm": "WWWWD",
+        "homeFormPoints": 13,
+        "awayFormPoints": 13,
+        "homeXG": "1.35",
+        "awayXG": "1.25",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.387811468085936,
+        "draw": 0.25944198463816603,
+        "away": 0.35274654727589805
+      },
+      "expected": {
+        "homeGoals": "1.35",
+        "awayGoals": "1.25",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5284729001089922
+      },
+      "pick": "home",
+      "confidence": 0.3926099558964065,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Udinese 1427 vs Frosinone 1577 → 29.7% home",
+        "FORM last 5: Udinese WWWWD 13pts (GF 1.3 GA 1.0) vs Frosinone WWWWD 13pts → Form gives 0% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.35 - 1.25 → Poisson H39.3% D26.3% A34.4%",
+        "CORRECT PICK: HOME with 39.3% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-08T15:36:10.954Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401876375",
+    "sport": "football",
+    "sportKey": "soccer_fra.1",
+    "league": "Ligue 1",
+    "home": {
+      "name": "AJ Auxerre",
+      "short": "AA",
+      "initials": "AA",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Toulouse",
+      "short": "T",
+      "initials": "T",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-11T19:45Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.4025571677787436,
+      "label": "AJ Auxerre to win",
+      "fairOdds": 2.4841192258924756
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4025571677787436,
+      "draw": 0.2597393203556524,
+      "away": 0.337703511865604
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1533",
+        "awayElo": "1554",
+        "homeForm": "WWDLL",
+        "awayForm": "WWWDL",
+        "homeFormPoints": 7,
+        "awayFormPoints": 10,
+        "homeXG": "1.30",
+        "awayXG": "1.30",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.4025571677787436,
+        "draw": 0.2597393203556524,
+        "away": 0.337703511865604
+      },
+      "expected": {
+        "homeGoals": "1.30",
+        "awayGoals": "1.30",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5292088130643343
+      },
+      "pick": "home",
+      "confidence": 0.36901795968559176,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo AJ Auxerre 1533 vs Toulouse 1554 → 47.0% home",
+        "FORM last 5: AJ Auxerre WWDLL 7pts (GF 1.0 GA 1.6) vs Toulouse WWWDL 10pts → Form gives -20% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.30 - 1.30 → Poisson H36.9% D26.4% A36.7%",
+        "CORRECT PICK: HOME with 36.9% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-08T15:36:10.954Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "openliga_83269",
     "sport": "football",
     "sportKey": "soccer_germany_bl1",
@@ -5135,6 +5855,186 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-04T19:45:17.664Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401884704",
+    "sport": "football",
+    "sportKey": "soccer_ger.1",
+    "league": "Bundesliga",
+    "home": {
+      "name": "Hamburg SV",
+      "short": "HS",
+      "initials": "HS",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Schalke 04",
+      "short": "S0",
+      "initials": "S0",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-11T19:30Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.4041951435512613,
+      "label": "Hamburg SV to win",
+      "fairOdds": 2.474052486662737
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4041951435512613,
+      "draw": 0.2592366819298824,
+      "away": 0.3365681745188563
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1471",
+        "awayElo": "1591",
+        "homeForm": "WWLLL",
+        "awayForm": "WWLLL",
+        "homeFormPoints": 6,
+        "awayFormPoints": 6,
+        "homeXG": "1.37",
+        "awayXG": "1.23",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.4041951435512613,
+        "draw": 0.2592366819298824,
+        "away": 0.3365681745188563
+      },
+      "expected": {
+        "homeGoals": "1.37",
+        "awayGoals": "1.23",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5279641129207386
+      },
+      "pick": "home",
+      "confidence": 0.4000528156088542,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Hamburg SV 1471 vs Schalke 04 1591 → 33.4% home",
+        "FORM last 5: Hamburg SV WWLLL 6pts (GF 1.3 GA 1.0) vs Schalke 04 WWLLL 6pts → Form gives 0% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.37 - 1.23 → Poisson H40.0% D26.3% A33.7%",
+        "CORRECT PICK: HOME with 40.0% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-08T15:36:10.954Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401881726",
+    "sport": "football",
+    "sportKey": "soccer_aut.1",
+    "league": "Austrian Bundesliga",
+    "home": {
+      "name": "Austria Lustenau",
+      "short": "AL",
+      "initials": "AL",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "TSV Hartberg",
+      "short": "TH",
+      "initials": "TH",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-11T18:30Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5172884015592061,
+      "label": "Austria Lustenau to win",
+      "fairOdds": 1.933157590593195
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5172884015592061,
+      "draw": 0.25670540896810556,
+      "away": 0.22600618947268833
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1490",
+        "awayElo": "1420",
+        "homeForm": "WDLLL",
+        "awayForm": "WDLLL",
+        "homeFormPoints": 4,
+        "awayFormPoints": 4,
+        "homeXG": "1.47",
+        "awayXG": "1.13",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.5172884015592061,
+        "draw": 0.25670540896810556,
+        "away": 0.22600618947268833
+      },
+      "expected": {
+        "homeGoals": "1.47",
+        "awayGoals": "1.13",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5216464421292961
+      },
+      "pick": "home",
+      "confidence": 0.44781337506632735,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Austria Lustenau 1490 vs TSV Hartberg 1420 → 59.9% home",
+        "FORM last 5: Austria Lustenau WDLLL 4pts (GF 1.6 GA 1.3) vs TSV Hartberg WDLLL 4pts → Form gives 0% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.47 - 1.13 → Poisson H44.8% D26.0% A29.3%",
+        "CORRECT PICK: HOME with 44.8% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-08T15:36:10.953Z",
     "status": "pending",
     "result": null,
     "settledAt": null,
@@ -5405,6 +6305,276 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-04T19:45:17.663Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401888364",
+    "sport": "football",
+    "sportKey": "soccer_tur.1",
+    "league": "Turkish Super Lig",
+    "home": {
+      "name": "Çorum FK",
+      "short": "ÇF",
+      "initials": "ÇF",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Amed SFK",
+      "short": "AS",
+      "initials": "AS",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-11T17:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.4532323635486727,
+      "label": "Çorum FK to win",
+      "fairOdds": 2.2063737729810415
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4532323635486727,
+      "draw": 0.2585266271514388,
+      "away": 0.2882410092998885
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1467",
+        "awayElo": "1515",
+        "homeForm": "WWWWD",
+        "awayForm": "WWWDL",
+        "homeFormPoints": 13,
+        "awayFormPoints": 10,
+        "homeXG": "1.41",
+        "awayXG": "1.19",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.4532323635486727,
+        "draw": 0.2585266271514388,
+        "away": 0.2882410092998885
+      },
+      "expected": {
+        "homeGoals": "1.41",
+        "awayGoals": "1.19",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5262002736648982
+      },
+      "pick": "home",
+      "confidence": 0.4180354015911042,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Çorum FK 1467 vs Amed SFK 1515 → 43.1% home",
+        "FORM last 5: Çorum FK WWWWD 13pts (GF 1.3 GA 1.0) vs Amed SFK WWWDL 10pts → Form gives 20% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.41 - 1.19 → Poisson H41.8% D26.2% A32.0%",
+        "CORRECT PICK: HOME with 41.8% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-08T15:36:10.953Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401892127",
+    "sport": "football",
+    "sportKey": "soccer_aus.1",
+    "league": "A-League",
+    "home": {
+      "name": "Perth Glory FC",
+      "short": "PGF",
+      "initials": "PG",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Melbourne City FC",
+      "short": "MCF",
+      "initials": "MC",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-11T10:45Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6072186267223849,
+      "label": "Perth Glory FC to win",
+      "fairOdds": 1.6468533012528803
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6072186267223849,
+      "draw": 0.24783885280272142,
+      "away": 0.14494252047489367
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1571",
+        "awayElo": "1407",
+        "homeForm": "WWLLL",
+        "awayForm": "WWWWD",
+        "homeFormPoints": 6,
+        "awayFormPoints": 13,
+        "homeXG": "1.63",
+        "awayXG": "0.97",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.6072186267223849,
+        "draw": 0.24783885280272142,
+        "away": 0.14494252047489367
+      },
+      "expected": {
+        "homeGoals": "1.63",
+        "awayGoals": "0.97",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.49884188115093014
+      },
+      "pick": "home",
+      "confidence": 0.5293470356260562,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Perth Glory FC 1571 vs Melbourne City FC 1407 → 72.0% home",
+        "FORM last 5: Perth Glory FC WWLLL 6pts (GF 1.6 GA 1.3) vs Melbourne City FC WWWWD 13pts → Form gives -47% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.63 - 0.97 → Poisson H52.9% D24.7% A22.4%",
+        "CORRECT PICK: HOME with 52.9% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-08T15:36:10.952Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401892128",
+    "sport": "football",
+    "sportKey": "soccer_aus.1",
+    "league": "A-League",
+    "home": {
+      "name": "Adelaide United FC",
+      "short": "AUF",
+      "initials": "AU",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Macarthur FC",
+      "short": "MF",
+      "initials": "MF",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-11T08:40Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.42300627907943394,
+      "label": "Adelaide United FC to win",
+      "fairOdds": 2.364031101798883
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.42300627907943394,
+      "draw": 0.2597196548290699,
+      "away": 0.3172740660914961
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1565",
+        "awayElo": "1564",
+        "homeForm": "WWWDL",
+        "awayForm": "WWWDL",
+        "homeFormPoints": 10,
+        "awayFormPoints": 10,
+        "homeXG": "1.31",
+        "awayXG": "1.29",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.42300627907943394,
+        "draw": 0.2597196548290699,
+        "away": 0.3172740660914961
+      },
+      "expected": {
+        "homeGoals": "1.31",
+        "awayGoals": "1.29",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5291601751920157
+      },
+      "pick": "home",
+      "confidence": 0.3743922079524116,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Adelaide United FC 1565 vs Macarthur FC 1564 → 50.1% home",
+        "FORM last 5: Adelaide United FC WWWDL 10pts (GF 1.0 GA 1.6) vs Macarthur FC WWWDL 10pts → Form gives 0% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.31 - 1.29 → Poisson H37.4% D26.4% A36.2%",
+        "CORRECT PICK: HOME with 37.4% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-08T15:36:10.952Z",
     "status": "pending",
     "result": null,
     "settledAt": null,
@@ -9478,6 +10648,96 @@
     "scoreSource": null
   },
   {
+    "id": "espn_401900856",
+    "sport": "football",
+    "sportKey": "soccer_ksa.1",
+    "league": "Saudi Pro League",
+    "home": {
+      "name": "Al Diriyah",
+      "short": "AD",
+      "initials": "AD",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Al Fayha",
+      "short": "AF",
+      "initials": "AF",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-10T17:30Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.4853163756687475,
+      "label": "Al Diriyah to win",
+      "fairOdds": 2.060511555213932
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4853163756687475,
+      "draw": 0.25780902953420165,
+      "away": 0.2568745947970508
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1599",
+        "awayElo": "1594",
+        "homeForm": "WWWWD",
+        "awayForm": "WWWDL",
+        "homeFormPoints": 13,
+        "awayFormPoints": 10,
+        "homeXG": "1.43",
+        "awayXG": "1.17",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.4853163756687475,
+        "draw": 0.25780902953420165,
+        "away": 0.2568745947970508
+      },
+      "expected": {
+        "homeGoals": "1.43",
+        "awayGoals": "1.17",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.52441110574202
+      },
+      "pick": "home",
+      "confidence": 0.4313683587943316,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Al Diriyah 1599 vs Al Fayha 1594 → 50.7% home",
+        "FORM last 5: Al Diriyah WWWWD 13pts (GF 1.3 GA 1.0) vs Al Fayha WWWDL 10pts → Form gives 20% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.43 - 1.17 → Poisson H43.1% D26.1% A30.7%",
+        "CORRECT PICK: HOME with 43.1% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-08T15:36:10.931Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "espn_401915737",
     "sport": "football",
     "sportKey": "soccer_uefa.europa.conf",
@@ -9562,6 +10822,186 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-03T19:35:39.826Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401900439",
+    "sport": "football",
+    "sportKey": "soccer_ksa.1",
+    "league": "Saudi Pro League",
+    "home": {
+      "name": "Al Faisaly",
+      "short": "AF",
+      "initials": "AF",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Al Khaleej",
+      "short": "AK",
+      "initials": "AK",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-10T14:45Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.4939028793265051,
+      "label": "Al Faisaly to win",
+      "fairOdds": 2.0246895530627764
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4939028793265051,
+      "draw": 0.25739699973681707,
+      "away": 0.24870012093667784
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1468",
+        "awayElo": "1437",
+        "homeForm": "WWWWD",
+        "awayForm": "WWWWD",
+        "homeFormPoints": 13,
+        "awayFormPoints": 13,
+        "homeXG": "1.45",
+        "awayXG": "1.15",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.4939028793265051,
+        "draw": 0.25739699973681707,
+        "away": 0.24870012093667784
+      },
+      "expected": {
+        "homeGoals": "1.45",
+        "awayGoals": "1.15",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5233807904368342
+      },
+      "pick": "home",
+      "confidence": 0.4379350105737183,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Al Faisaly 1468 vs Al Khaleej 1437 → 54.4% home",
+        "FORM last 5: Al Faisaly WWWWD 13pts (GF 1.0 GA 1.6) vs Al Khaleej WWWWD 13pts → Form gives 0% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.45 - 1.15 → Poisson H43.8% D26.1% A30.1%",
+        "CORRECT PICK: HOME with 43.8% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-08T15:36:10.930Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401900862",
+    "sport": "football",
+    "sportKey": "soccer_ksa.1",
+    "league": "Saudi Pro League",
+    "home": {
+      "name": "Abha",
+      "short": "A",
+      "initials": "A",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Al Riyadh",
+      "short": "AR",
+      "initials": "AR",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-10T12:30Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.505359386286588,
+      "label": "Abha to win",
+      "fairOdds": 1.9787898021407333
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.505359386286588,
+      "draw": 0.25707106403726926,
+      "away": 0.2375695496761427
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1514",
+        "awayElo": "1464",
+        "homeForm": "WWWDL",
+        "awayForm": "WWWDL",
+        "homeFormPoints": 10,
+        "awayFormPoints": 10,
+        "homeXG": "1.46",
+        "awayXG": "1.14",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.505359386286588,
+        "draw": 0.25707106403726926,
+        "away": 0.2375695496761427
+      },
+      "expected": {
+        "homeGoals": "1.46",
+        "awayGoals": "1.14",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5225641971425732
+      },
+      "pick": "home",
+      "confidence": 0.4427435015201052,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Abha 1514 vs Al Riyadh 1464 → 57.1% home",
+        "FORM last 5: Abha WWWDL 10pts (GF 1.6 GA 1.3) vs Al Riyadh WWWDL 10pts → Form gives 0% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.46 - 1.14 → Poisson H44.3% D26.0% A29.7%",
+        "CORRECT PICK: HOME with 44.3% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-08T15:36:10.930Z",
     "status": "pending",
     "result": null,
     "settledAt": null,
@@ -11092,6 +12532,186 @@
     "scoreSource": null
   },
   {
+    "id": "espn_401883122",
+    "sport": "football",
+    "sportKey": "soccer_esp.2",
+    "league": "LaLiga 2",
+    "home": {
+      "name": "FC Andorra",
+      "short": "FA",
+      "initials": "FA",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Mallorca",
+      "short": "M",
+      "initials": "M",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-09T20:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.37528324066040497,
+      "label": "FC Andorra to win",
+      "fairOdds": 2.6646540310200084
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.37528324066040497,
+      "draw": 0.2596767531014576,
+      "away": 0.36504000623813754
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1430",
+        "awayElo": "1501",
+        "homeForm": "WDLLL",
+        "awayForm": "WWLLL",
+        "homeFormPoints": 4,
+        "awayFormPoints": 6,
+        "homeXG": "1.28",
+        "awayXG": "1.32",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.37528324066040497,
+        "draw": 0.2596767531014576,
+        "away": 0.36504000623813754
+      },
+      "expected": {
+        "homeGoals": "1.28",
+        "awayGoals": "1.32",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.529054051176267
+      },
+      "pick": "away",
+      "confidence": 0.3792950463873346,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo FC Andorra 1430 vs Mallorca 1501 → 39.9% home",
+        "FORM last 5: FC Andorra WDLLL 4pts (GF 1.0 GA 1.6) vs Mallorca WWLLL 6pts → Form gives -13% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.28 - 1.32 → Poisson H35.7% D26.4% A37.9%",
+        "CORRECT PICK: AWAY with 37.9% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-08T15:36:10.917Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401883142",
+    "sport": "football",
+    "sportKey": "soccer_esp.2",
+    "league": "LaLiga 2",
+    "home": {
+      "name": "Granada",
+      "short": "G",
+      "initials": "G",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Tenerife",
+      "short": "T",
+      "initials": "T",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-09T20:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.553025455857098,
+      "label": "Granada to win",
+      "fairOdds": 1.808235026812944
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.553025455857098,
+      "draw": 0.25170912376753274,
+      "away": 0.19526542037536931
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1526",
+        "awayElo": "1478",
+        "homeForm": "WWWDD",
+        "awayForm": "WWWWD",
+        "homeFormPoints": 11,
+        "awayFormPoints": 13,
+        "homeXG": "1.57",
+        "awayXG": "1.03",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.553025455857098,
+        "draw": 0.25170912376753274,
+        "away": 0.19526542037536931
+      },
+      "expected": {
+        "homeGoals": "1.57",
+        "awayGoals": "1.03",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.508928384663431
+      },
+      "pick": "home",
+      "confidence": 0.4996186261314253,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Granada 1526 vs Tenerife 1478 → 56.9% home",
+        "FORM last 5: Granada WWWDD 11pts (GF 1.3 GA 1.0) vs Tenerife WWWWD 13pts → Form gives -13% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.57 - 1.03 → Poisson H50.0% D25.2% A24.8%",
+        "CORRECT PICK: HOME with 50.0% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-08T15:36:10.917Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "fdorg_561999",
     "sport": "football",
     "sportKey": "soccer_elc",
@@ -11446,6 +13066,96 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-06T02:23:44.321Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401882849",
+    "sport": "football",
+    "sportKey": "soccer_esp.1",
+    "league": "La Liga",
+    "home": {
+      "name": "Rayo Vallecano",
+      "short": "RV",
+      "initials": "RV",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Athletic Club",
+      "short": "AC",
+      "initials": "AC",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-09T19:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.424450764111418,
+      "label": "Rayo Vallecano to win",
+      "fairOdds": 2.3559858635040665
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.424450764111418,
+      "draw": 0.2586206251370227,
+      "away": 0.31692861075155926
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1430",
+        "awayElo": "1486",
+        "homeForm": "WDLLL",
+        "awayForm": "WWWDD",
+        "homeFormPoints": 4,
+        "awayFormPoints": 11,
+        "homeXG": "1.40",
+        "awayXG": "1.20",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.424450764111418,
+        "draw": 0.2586206251370227,
+        "away": 0.31692861075155926
+      },
+      "expected": {
+        "homeGoals": "1.40",
+        "awayGoals": "1.20",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5264341446713532
+      },
+      "pick": "home",
+      "confidence": 0.4160295603125464,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Rayo Vallecano 1430 vs Athletic Club 1486 → 42.0% home",
+        "FORM last 5: Rayo Vallecano WDLLL 4pts (GF 1.3 GA 1.0) vs Athletic Club WWWDD 11pts → Form gives -47% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.40 - 1.20 → Poisson H41.6% D26.2% A32.2%",
+        "CORRECT PICK: HOME with 41.6% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-08T15:36:10.915Z",
     "status": "pending",
     "result": null,
     "settledAt": null,
@@ -19199,10 +20909,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-08T03:35:24.040Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 1
+    },
+    "settledAt": "2026-12-08T15:36:14.706Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401899507",
@@ -19289,10 +21002,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-08T03:35:24.039Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 3,
+      "away": 1
+    },
+    "settledAt": "2026-12-08T15:36:14.707Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401930678",
@@ -19379,10 +21095,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-08T03:35:24.038Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 3,
+      "away": 0
+    },
+    "settledAt": "2026-12-08T15:36:14.707Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "nhl_2026020485",
@@ -19446,10 +21165,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-01T21:21:45.187Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 2,
+      "away": 4
+    },
+    "settledAt": "2026-12-08T15:36:14.707Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401892880",
@@ -19513,10 +21235,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-08T03:35:24.036Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 2,
+      "away": 4
+    },
+    "settledAt": "2026-12-08T15:36:14.707Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401873108",
@@ -19580,10 +21305,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-02T17:30:36.829Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 36,
+      "away": 10
+    },
+    "settledAt": "2026-12-08T15:36:14.707Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "nhl_2026020483",
