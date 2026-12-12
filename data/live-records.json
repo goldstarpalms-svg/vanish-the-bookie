@@ -1,5 +1,815 @@
 [
   {
+    "id": "openliga_83762",
+    "sport": "football",
+    "sportKey": "soccer_germany_bl2",
+    "league": "2. Bundesliga",
+    "home": {
+      "name": "VfL Bochum",
+      "short": "VB",
+      "initials": "VB",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "1. FC Magdeburg",
+      "short": "1FM",
+      "initials": "1F",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-19T19:30:00.000Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.43284385073519516,
+      "label": "1. FC Magdeburg to win",
+      "fairOdds": 2.310301967560535
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.43284385073519516,
+      "draw": 0.25859747869940947,
+      "away": 0.3085586705653954
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1502",
+        "awayElo": "1556",
+        "homeForm": "WWDLL",
+        "awayForm": "WWWDD",
+        "homeFormPoints": 7,
+        "awayFormPoints": 11,
+        "homeXG": "1.40",
+        "awayXG": "1.20",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.43284385073519516,
+        "draw": 0.25859747869940947,
+        "away": 0.3085586705653954
+      },
+      "expected": {
+        "homeGoals": "1.40",
+        "awayGoals": "1.20",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5263765658910107
+      },
+      "pick": "home",
+      "confidence": 0.41653084783256267,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo VfL Bochum 1502 vs 1. FC Magdeburg 1556 → 42.3% home",
+        "FORM last 5: VfL Bochum WWDLL 7pts (GF 1.0 GA 1.6) vs 1. FC Magdeburg WWWDD 11pts → Form gives -27% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.40 - 1.20 → Poisson H41.7% D26.2% A32.1%",
+        "CORRECT PICK: HOME with 41.7% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.245Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "openliga_83274",
+    "sport": "football",
+    "sportKey": "soccer_germany_bl1",
+    "league": "Bundesliga",
+    "home": {
+      "name": "RB Leipzig",
+      "short": "RL",
+      "initials": "RL",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Borussia Dortmund",
+      "short": "BD",
+      "initials": "BD",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-19T17:30:00.000Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.45944984383727916,
+      "label": "Borussia Dortmund to win",
+      "fairOdds": 2.1765161386237506
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.45944984383727916,
+      "draw": 0.2581816216243051,
+      "away": 0.28236853453841576
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1584",
+        "awayElo": "1680",
+        "homeForm": "WWWDL",
+        "awayForm": "N/A",
+        "homeFormPoints": 10,
+        "awayFormPoints": 0,
+        "homeXG": "1.42",
+        "awayXG": "1.18",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.45944984383727916,
+        "draw": 0.2581816216243051,
+        "away": 0.28236853453841576
+      },
+      "expected": {
+        "homeGoals": "1.42",
+        "awayGoals": "1.18",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5253409099348926
+      },
+      "pick": "home",
+      "confidence": 0.42481834907567745,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo RB Leipzig 1584 vs Borussia Dortmund 1680 → 36.5% home",
+        "FORM last 5: RB Leipzig WWWDL 10pts (GF 1.6 GA 1.3) vs Borussia Dortmund N/A 0pts → Form gives 67% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.42 - 1.18 → Poisson H42.5% D26.2% A31.3%",
+        "CORRECT PICK: HOME with 42.5% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.245Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "openliga_83275",
+    "sport": "football",
+    "sportKey": "soccer_germany_bl1",
+    "league": "Bundesliga",
+    "home": {
+      "name": "Bayer 04 Leverkusen",
+      "short": "B0L",
+      "initials": "B0",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Eintracht Frankfurt",
+      "short": "EF",
+      "initials": "EF",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-19T14:30:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5195396195939623,
+      "label": "Bayer 04 Leverkusen to win",
+      "fairOdds": 1.9247810220547446
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5195396195939623,
+      "draw": 0.25639628402128267,
+      "away": 0.224064096384755
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1650",
+        "awayElo": "1489",
+        "homeForm": "N/A",
+        "awayForm": "WWWWD",
+        "homeFormPoints": 0,
+        "awayFormPoints": 13,
+        "homeXG": "1.47",
+        "awayXG": "1.13",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.5195396195939623,
+        "draw": 0.25639628402128267,
+        "away": 0.224064096384755
+      },
+      "expected": {
+        "homeGoals": "1.47",
+        "awayGoals": "1.13",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5208692067638973
+      },
+      "pick": "home",
+      "confidence": 0.4518750162329725,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Bayer 04 Leverkusen 1650 vs Eintracht Frankfurt 1489 → 71.6% home",
+        "FORM last 5: Bayer 04 Leverkusen N/A 0pts (GF 1.3 GA 1.3) vs Eintracht Frankfurt WWWWD 13pts → Form gives -87% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.47 - 1.13 → Poisson H45.2% D25.9% A28.9%",
+        "CORRECT PICK: HOME with 45.2% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.244Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "openliga_83277",
+    "sport": "football",
+    "sportKey": "soccer_germany_bl1",
+    "league": "Bundesliga",
+    "home": {
+      "name": "FC Augsburg",
+      "short": "FA",
+      "initials": "FA",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "SC Paderborn 07",
+      "short": "SP0",
+      "initials": "SP",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-19T14:30:00.000Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.4902918361537889,
+      "label": "SC Paderborn 07 to win",
+      "fairOdds": 2.0396015724935137
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4902918361537889,
+      "draw": 0.25743009048822846,
+      "away": 0.25227807335798264
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1491",
+        "awayElo": "1462",
+        "homeForm": "WWLLL",
+        "awayForm": "WWDLL",
+        "homeFormPoints": 6,
+        "awayFormPoints": 7,
+        "homeXG": "1.45",
+        "awayXG": "1.15",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.4902918361537889,
+        "draw": 0.25743009048822846,
+        "away": 0.25227807335798264
+      },
+      "expected": {
+        "homeGoals": "1.45",
+        "awayGoals": "1.15",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.523463618075651
+      },
+      "pick": "home",
+      "confidence": 0.43742932191337136,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo FC Augsburg 1491 vs SC Paderborn 07 1462 → 54.2% home",
+        "FORM last 5: FC Augsburg WWLLL 6pts (GF 1.3 GA 1.0) vs SC Paderborn 07 WWDLL 7pts → Form gives -7% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.45 - 1.15 → Poisson H43.7% D26.1% A30.2%",
+        "CORRECT PICK: HOME with 43.7% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.244Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "openliga_83278",
+    "sport": "football",
+    "sportKey": "soccer_germany_bl1",
+    "league": "Bundesliga",
+    "home": {
+      "name": "1. FSV Mainz 05",
+      "short": "1FM",
+      "initials": "1F",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "1. FC Köln",
+      "short": "1FK",
+      "initials": "1F",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-19T14:30:00.000Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.4298881298194455,
+      "label": "1. FC Köln to win",
+      "fairOdds": 2.326186583518841
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4298881298194455,
+      "draw": 0.2586997829289867,
+      "away": 0.3114120872515678
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1502",
+        "awayElo": "1565",
+        "homeForm": "WWDLL",
+        "awayForm": "WWWDL",
+        "homeFormPoints": 7,
+        "awayFormPoints": 10,
+        "homeXG": "1.40",
+        "awayXG": "1.20",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.4298881298194455,
+        "draw": 0.2586997829289867,
+        "away": 0.3114120872515678
+      },
+      "expected": {
+        "homeGoals": "1.40",
+        "awayGoals": "1.20",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5266310045278833
+      },
+      "pick": "home",
+      "confidence": 0.41427597251632936,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo 1. FSV Mainz 05 1502 vs 1. FC Köln 1565 → 41.0% home",
+        "FORM last 5: 1. FSV Mainz 05 WWDLL 7pts (GF 1.6 GA 1.3) vs 1. FC Köln WWWDL 10pts → Form gives -20% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.40 - 1.20 → Poisson H41.4% D26.2% A32.3%",
+        "CORRECT PICK: HOME with 41.4% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.244Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "openliga_83281",
+    "sport": "football",
+    "sportKey": "soccer_germany_bl1",
+    "league": "Bundesliga",
+    "home": {
+      "name": "SV 07 Elversberg",
+      "short": "S0E",
+      "initials": "S0",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Hamburger SV",
+      "short": "HS",
+      "initials": "HS",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-19T14:30:00.000Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.4804834182786818,
+      "label": "Hamburger SV to win",
+      "fairOdds": 2.081237274706527
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4804834182786818,
+      "draw": 0.25786892263360117,
+      "away": 0.26164765908771703
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1467",
+        "awayElo": "1466",
+        "homeForm": "WWWWD",
+        "awayForm": "WWWDD",
+        "homeFormPoints": 13,
+        "awayFormPoints": 11,
+        "homeXG": "1.43",
+        "awayXG": "1.17",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.4804834182786818,
+        "draw": 0.25786892263360117,
+        "away": 0.26164765908771703
+      },
+      "expected": {
+        "homeGoals": "1.43",
+        "awayGoals": "1.17",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5245606902173594
+      },
+      "pick": "home",
+      "confidence": 0.4303595496656229,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo SV 07 Elversberg 1467 vs Hamburger SV 1466 → 50.1% home",
+        "FORM last 5: SV 07 Elversberg WWWWD 13pts (GF 1.6 GA 1.3) vs Hamburger SV WWWDD 11pts → Form gives 13% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.43 - 1.17 → Poisson H43.0% D26.1% A30.8%",
+        "CORRECT PICK: HOME with 43.0% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.245Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "openliga_83752",
+    "sport": "football",
+    "sportKey": "soccer_germany_bl2",
+    "league": "2. Bundesliga",
+    "home": {
+      "name": "VfL Wolfsburg",
+      "short": "VW",
+      "initials": "VW",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "DSC Arminia Bielefeld",
+      "short": "DAB",
+      "initials": "DA",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-19T12:00:00.000Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.4114455066676252,
+      "label": "DSC Arminia Bielefeld to win",
+      "fairOdds": 2.430455513050048
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4114455066676252,
+      "draw": 0.258859681944884,
+      "away": 0.32969481138749074
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1501",
+        "awayElo": "1579",
+        "homeForm": "WWLLL",
+        "awayForm": "WWWWD",
+        "homeFormPoints": 6,
+        "awayFormPoints": 13,
+        "homeXG": "1.39",
+        "awayXG": "1.21",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.4114455066676252,
+        "draw": 0.258859681944884,
+        "away": 0.32969481138749074
+      },
+      "expected": {
+        "homeGoals": "1.39",
+        "awayGoals": "1.21",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5270284166477597
+      },
+      "pick": "home",
+      "confidence": 0.41052319042290275,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo VfL Wolfsburg 1501 vs DSC Arminia Bielefeld 1579 → 39.0% home",
+        "FORM last 5: VfL Wolfsburg WWLLL 6pts (GF 1.6 GA 1.3) vs DSC Arminia Bielefeld WWWWD 13pts → Form gives -47% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.39 - 1.21 → Poisson H41.1% D26.3% A32.7%",
+        "CORRECT PICK: HOME with 41.1% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.243Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "openliga_83753",
+    "sport": "football",
+    "sportKey": "soccer_germany_bl2",
+    "league": "2. Bundesliga",
+    "home": {
+      "name": "FC St. Pauli",
+      "short": "FSP",
+      "initials": "FS",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Hertha BSC",
+      "short": "HB",
+      "initials": "HB",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-19T12:00:00.000Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.37543348706366153,
+      "label": "Hertha BSC to win",
+      "fairOdds": 2.6635876512273717
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.37543348706366153,
+      "draw": 0.25965292169750476,
+      "away": 0.3649135912388337
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1443",
+        "awayElo": "1522",
+        "homeForm": "WWDLL",
+        "awayForm": "WWDLL",
+        "homeFormPoints": 7,
+        "awayFormPoints": 7,
+        "homeXG": "1.27",
+        "awayXG": "1.33",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.37543348706366153,
+        "draw": 0.25965292169750476,
+        "away": 0.3649135912388337
+      },
+      "expected": {
+        "homeGoals": "1.27",
+        "awayGoals": "1.33",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5289950904138992
+      },
+      "pick": "away",
+      "confidence": 0.38126063000644916,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo FC St. Pauli 1443 vs Hertha BSC 1522 → 38.8% home",
+        "FORM last 5: FC St. Pauli WWDLL 7pts (GF 1.0 GA 1.6) vs Hertha BSC WWDLL 7pts → Form gives 0% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.27 - 1.33 → Poisson H35.5% D26.4% A38.1%",
+        "CORRECT PICK: AWAY with 38.1% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.243Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "openliga_83765",
+    "sport": "football",
+    "sportKey": "soccer_germany_bl2",
+    "league": "2. Bundesliga",
+    "home": {
+      "name": "Karlsruher SC",
+      "short": "KS",
+      "initials": "KS",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Dynamo Dresden",
+      "short": "DD",
+      "initials": "DD",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-19T12:00:00.000Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.41851079804283753,
+      "label": "Dynamo Dresden to win",
+      "fairOdds": 2.3894246090578597
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.41851079804283753,
+      "draw": 0.25873282404795933,
+      "away": 0.32275637790920325
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1401",
+        "awayElo": "1467",
+        "homeForm": "WWLLL",
+        "awayForm": "WWWWD",
+        "homeFormPoints": 6,
+        "awayFormPoints": 13,
+        "homeXG": "1.40",
+        "awayXG": "1.20",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.41851079804283753,
+        "draw": 0.25873282404795933,
+        "away": 0.32275637790920325
+      },
+      "expected": {
+        "homeGoals": "1.40",
+        "awayGoals": "1.20",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5267131516484087
+      },
+      "pick": "home",
+      "confidence": 0.4135248765909869,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Karlsruher SC 1401 vs Dynamo Dresden 1467 → 40.6% home",
+        "FORM last 5: Karlsruher SC WWLLL 6pts (GF 1.6 GA 1.3) vs Dynamo Dresden WWWWD 13pts → Form gives -47% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.40 - 1.20 → Poisson H41.4% D26.2% A32.4%",
+        "CORRECT PICK: HOME with 41.4% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.243Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "espn_tennis_187616_tbd_tbd",
     "sport": "tennis",
     "sportKey": "tennis_wta",
@@ -61,6 +871,475 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.724Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "nhl_2026020566",
+    "sport": "icehockey",
+    "sportKey": "icehockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Vegas Golden Knights",
+      "short": "VGK",
+      "initials": "VG",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "New York Islanders",
+      "short": "NYI",
+      "initials": "NY",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-19T03:00:00Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.6467373424038881,
+      "label": "New York Islanders to win",
+      "fairOdds": 1.5462227622160387
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.35326265759611186,
+      "away": 0.6467373424038881
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1405,
+        "awayElo": 1536,
+        "homeForm": "WWWDL",
+        "awayForm": "WWWDD"
+      },
+      "probabilities": {
+        "home": 0.35326265759611186,
+        "away": 0.6467373424038881
+      },
+      "expected": {
+        "winProb": "0.353",
+        "homeElo": 1405,
+        "awayElo": 1536
+      },
+      "pick": "away",
+      "confidence": 0.6467373424038881,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Vegas Golden Knights 1405 (WWWDL 10pts) vs New York Islanders 1536 (WWWDD 11pts) → 32.0% home",
+        "PICK for correctness: AWAY with 64.7% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.242Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "nhl_2026020565",
+    "sport": "icehockey",
+    "sportKey": "icehockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Colorado Avalanche",
+      "short": "CA",
+      "initials": "CA",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Carolina Hurricanes",
+      "short": "CH",
+      "initials": "CH",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-19T02:00:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6199413590445233,
+      "label": "Colorado Avalanche to win",
+      "fairOdds": 1.6130557921498208
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6199413590445233,
+      "away": 0.3800586409554767
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1580,
+        "awayElo": 1495,
+        "homeForm": "WDLLL",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.6199413590445233,
+        "away": 0.3800586409554767
+      },
+      "expected": {
+        "winProb": "0.620",
+        "homeElo": 1580,
+        "awayElo": 1495
+      },
+      "pick": "home",
+      "confidence": 0.6199413590445233,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Colorado Avalanche 1580 (WDLLL 4pts) vs Carolina Hurricanes 1495 (WWWDL 10pts) → 62.0% home",
+        "PICK for correctness: HOME with 62.0% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.242Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "nhl_2026020564",
+    "sport": "icehockey",
+    "sportKey": "icehockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Minnesota Wild",
+      "short": "MW",
+      "initials": "MW",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Anaheim Ducks",
+      "short": "AD",
+      "initials": "AD",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-19T01:00:00Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.6650596089933503,
+      "label": "Anaheim Ducks to win",
+      "fairOdds": 1.5036246172183323
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.3349403910066497,
+      "away": 0.6650596089933503
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1424,
+        "awayElo": 1559,
+        "homeForm": "WWWDL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.3349403910066497,
+        "away": 0.6650596089933503
+      },
+      "expected": {
+        "winProb": "0.335",
+        "homeElo": 1424,
+        "awayElo": 1559
+      },
+      "pick": "away",
+      "confidence": 0.6650596089933503,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Minnesota Wild 1424 (WWWDL 10pts) vs Anaheim Ducks 1559 (WWWWD 13pts) → 31.5% home",
+        "PICK for correctness: AWAY with 66.5% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.242Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "nhl_2026020559",
+    "sport": "icehockey",
+    "sportKey": "icehockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Buffalo Sabres",
+      "short": "BS",
+      "initials": "BS",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Montréal Canadiens",
+      "short": "MC",
+      "initials": "MC",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-19T00:30:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6356869523764297,
+      "label": "Buffalo Sabres to win",
+      "fairOdds": 1.5731013453424445
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6356869523764297,
+      "away": 0.3643130476235703
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1523,
+        "awayElo": 1470,
+        "homeForm": "WWDLL",
+        "awayForm": "WDLLL"
+      },
+      "probabilities": {
+        "home": 0.6356869523764297,
+        "away": 0.3643130476235703
+      },
+      "expected": {
+        "winProb": "0.636",
+        "homeElo": 1523,
+        "awayElo": 1470
+      },
+      "pick": "home",
+      "confidence": 0.6356869523764297,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Buffalo Sabres 1523 (WWDLL 7pts) vs Montréal Canadiens 1470 (WDLLL 4pts) → 57.6% home",
+        "PICK for correctness: HOME with 63.6% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.242Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "nhl_2026020561",
+    "sport": "icehockey",
+    "sportKey": "icehockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "New York Rangers",
+      "short": "NYR",
+      "initials": "NY",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Nashville Predators",
+      "short": "NP",
+      "initials": "NP",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-19T00:00:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.694519994382466,
+      "label": "New York Rangers to win",
+      "fairOdds": 1.4398433566900435
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.694519994382466,
+      "away": 0.30548000561753397
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1565,
+        "awayElo": 1454,
+        "homeForm": "WWWDL",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.694519994382466,
+        "away": 0.30548000561753397
+      },
+      "expected": {
+        "winProb": "0.695",
+        "homeElo": 1565,
+        "awayElo": 1454
+      },
+      "pick": "home",
+      "confidence": 0.694519994382466,
+      "explanation": [
+        "ACCURACY FOCUS: Elo New York Rangers 1565 (WWWDL 10pts) vs Nashville Predators 1454 (WWWDL 10pts) → 65.5% home",
+        "PICK for correctness: HOME with 69.5% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.242Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "nhl_2026020562",
+    "sport": "icehockey",
+    "sportKey": "icehockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Philadelphia Flyers",
+      "short": "PF",
+      "initials": "PF",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Detroit Red Wings",
+      "short": "DRW",
+      "initials": "DR",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-19T00:00:00Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.6212967231224547,
+      "label": "Detroit Red Wings to win",
+      "fairOdds": 1.609536897240169
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.37870327687754535,
+      "away": 0.6212967231224547
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1502,
+        "awayElo": 1588,
+        "homeForm": "WWDLL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.37870327687754535,
+        "away": 0.6212967231224547
+      },
+      "expected": {
+        "winProb": "0.379",
+        "homeElo": 1502,
+        "awayElo": 1588
+      },
+      "pick": "away",
+      "confidence": 0.6212967231224547,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Philadelphia Flyers 1502 (WWDLL 7pts) vs Detroit Red Wings 1588 (WWWWD 13pts) → 37.9% home",
+        "PICK for correctness: AWAY with 62.1% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.242Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "nhl_2026020563",
+    "sport": "icehockey",
+    "sportKey": "icehockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Pittsburgh Penguins",
+      "short": "PP",
+      "initials": "PP",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Seattle Kraken",
+      "short": "SK",
+      "initials": "SK",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-19T00:00:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6882430460628359,
+      "label": "Pittsburgh Penguins to win",
+      "fairOdds": 1.452975087391876
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6882430460628359,
+      "away": 0.31175695393716407
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1561,
+        "awayElo": 1418,
+        "homeForm": "WWLLL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.6882430460628359,
+        "away": 0.31175695393716407
+      },
+      "expected": {
+        "winProb": "0.688",
+        "homeElo": 1561,
+        "awayElo": 1418
+      },
+      "pick": "home",
+      "confidence": 0.6882430460628359,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Pittsburgh Penguins 1561 (WWLLL 6pts) vs Seattle Kraken 1418 (WWWWD 13pts) → 69.5% home",
+        "PICK for correctness: HOME with 68.8% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.242Z",
     "status": "pending",
     "result": null,
     "settledAt": null,
@@ -787,6 +2066,73 @@
     "scoreSource": null
   },
   {
+    "id": "nhl_2026020560",
+    "sport": "icehockey",
+    "sportKey": "icehockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Ottawa Senators",
+      "short": "OS",
+      "initials": "OS",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Chicago Blackhawks",
+      "short": "CB",
+      "initials": "CB",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-18T18:00:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6347433350523167,
+      "label": "Ottawa Senators to win",
+      "fairOdds": 1.575439937337157
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6347433350523167,
+      "away": 0.3652566649476833
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1533,
+        "awayElo": 1437,
+        "homeForm": "WWDLL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.6347433350523167,
+        "away": 0.3652566649476833
+      },
+      "expected": {
+        "winProb": "0.635",
+        "homeElo": 1533,
+        "awayElo": 1437
+      },
+      "pick": "home",
+      "confidence": 0.6347433350523167,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Ottawa Senators 1533 (WWDLL 7pts) vs Chicago Blackhawks 1437 (WWWWD 13pts) → 63.5% home",
+        "PICK for correctness: HOME with 63.5% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.240Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "openliga_83760",
     "sport": "football",
     "sportKey": "soccer_germany_bl2",
@@ -1208,6 +2554,73 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-11T12:04:49.239Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187611_tbd_tbd",
+    "sport": "tennis",
+    "sportKey": "tennis_wta",
+    "league": "Open BLS de Limoges",
+    "home": {
+      "name": "TBD",
+      "short": "T",
+      "initials": "T",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "TBD",
+      "short": "T",
+      "initials": "T",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-18T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.54,
+      "label": "TBD to win",
+      "fairOdds": 1.8518518518518516
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.54,
+      "away": 0.45999999999999996
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1438,
+        "awayElo": 1438,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.54,
+        "away": 0.45999999999999996
+      },
+      "expected": {
+        "winProb": "0.540",
+        "homeElo": 1438,
+        "awayElo": 1438
+      },
+      "pick": "home",
+      "confidence": 0.54,
+      "explanation": [
+        "ACCURACY FOCUS: Elo TBD 1438 (WWWWD 13pts) vs TBD 1438 (WWWWD 13pts) → 50.0% home",
+        "PICK for correctness: HOME with 54.0% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.238Z",
     "status": "pending",
     "result": null,
     "settledAt": null,
@@ -2079,6 +3492,73 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-10T05:45:14.328Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187615_tbd_tbd",
+    "sport": "tennis",
+    "sportKey": "tennis_wta",
+    "league": "Open BLS de Limoges",
+    "home": {
+      "name": "TBD",
+      "short": "T",
+      "initials": "T",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "TBD",
+      "short": "T",
+      "initials": "T",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-16T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.54,
+      "label": "TBD to win",
+      "fairOdds": 1.8518518518518516
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.54,
+      "away": 0.45999999999999996
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1438,
+        "awayElo": 1438,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.54,
+        "away": 0.45999999999999996
+      },
+      "expected": {
+        "winProb": "0.540",
+        "homeElo": 1438,
+        "awayElo": 1438
+      },
+      "pick": "home",
+      "confidence": 0.54,
+      "explanation": [
+        "ACCURACY FOCUS: Elo TBD 1438 (WWWWD 13pts) vs TBD 1438 (WWWWD 13pts) → 50.0% home",
+        "PICK for correctness: HOME with 54.0% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.237Z",
     "status": "pending",
     "result": null,
     "settledAt": null,
@@ -3831,6 +5311,1078 @@
     "scoreSource": null
   },
   {
+    "id": "espn_tennis_187602_tbd_berfu_cengiz",
+    "sport": "tennis",
+    "sportKey": "tennis_wta",
+    "league": "Open BLS de Limoges",
+    "home": {
+      "name": "TBD",
+      "short": "T",
+      "initials": "T",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Berfu Cengiz",
+      "short": "BC",
+      "initials": "BC",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-14T05:00:00.000Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.5021580931747169,
+      "label": "Berfu Cengiz to win",
+      "fairOdds": 1.9914047261049876
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.497841906825283,
+      "away": 0.5021580931747169
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1438,
+        "awayElo": 1510,
+        "homeForm": "WWWWD",
+        "awayForm": "WDLLL"
+      },
+      "probabilities": {
+        "home": 0.497841906825283,
+        "away": 0.5021580931747169
+      },
+      "expected": {
+        "winProb": "0.498",
+        "homeElo": 1438,
+        "awayElo": 1510
+      },
+      "pick": "away",
+      "confidence": 0.5021580931747169,
+      "explanation": [
+        "ACCURACY FOCUS: Elo TBD 1438 (WWWWD 13pts) vs Berfu Cengiz 1510 (WDLLL 4pts) → 39.8% home",
+        "PICK for correctness: AWAY with 50.2% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.232Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187603_lucie_nguyen_tan_joanna_garland",
+    "sport": "tennis",
+    "sportKey": "tennis_wta",
+    "league": "Open BLS de Limoges",
+    "home": {
+      "name": "Lucie Nguyen Tan",
+      "short": "LNT",
+      "initials": "LN",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Joanna Garland",
+      "short": "JG",
+      "initials": "JG",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-14T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5924662305843318,
+      "label": "Lucie Nguyen Tan to win",
+      "fairOdds": 1.6878599123088076
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5924662305843318,
+      "away": 0.4075337694156682
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1473,
+        "awayElo": 1408,
+        "homeForm": "WWDLL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.5924662305843318,
+        "away": 0.4075337694156682
+      },
+      "expected": {
+        "winProb": "0.592",
+        "homeElo": 1473,
+        "awayElo": 1408
+      },
+      "pick": "home",
+      "confidence": 0.5924662305843318,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Lucie Nguyen Tan 1473 (WWDLL 7pts) vs Joanna Garland 1408 (WWWWD 13pts) → 59.2% home",
+        "PICK for correctness: HOME with 59.2% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.232Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187601_lucrezia_stefanini_jenny_lim",
+    "sport": "tennis",
+    "sportKey": "tennis_wta",
+    "league": "Open BLS de Limoges",
+    "home": {
+      "name": "Lucrezia Stefanini",
+      "short": "LS",
+      "initials": "LS",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Jenny Lim",
+      "short": "JL",
+      "initials": "JL",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-14T05:00:00.000Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.6076610641268199,
+      "label": "Jenny Lim to win",
+      "fairOdds": 1.6456542290346554
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.39233893587318014,
+      "away": 0.6076610641268199
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1442,
+        "awayElo": 1518,
+        "homeForm": "WWDLL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.39233893587318014,
+        "away": 0.6076610641268199
+      },
+      "expected": {
+        "winProb": "0.392",
+        "homeElo": 1442,
+        "awayElo": 1518
+      },
+      "pick": "away",
+      "confidence": 0.6076610641268199,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Lucrezia Stefanini 1442 (WWDLL 7pts) vs Jenny Lim 1518 (WWWWD 13pts) → 39.2% home",
+        "PICK for correctness: AWAY with 60.8% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.232Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187600_maria_timofeeva_emma_lene",
+    "sport": "tennis",
+    "sportKey": "tennis_wta",
+    "league": "Open BLS de Limoges",
+    "home": {
+      "name": "Maria Timofeeva",
+      "short": "MT",
+      "initials": "MT",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Emma Lene",
+      "short": "EL",
+      "initials": "EL",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-14T05:00:00.000Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.505756208411145,
+      "label": "Emma Lene to win",
+      "fairOdds": 1.9772372209558104
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.494243791588855,
+      "away": 0.505756208411145
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1560,
+        "awayElo": 1564,
+        "homeForm": "WDLLL",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.494243791588855,
+        "away": 0.505756208411145
+      },
+      "expected": {
+        "winProb": "0.494",
+        "homeElo": 1560,
+        "awayElo": 1564
+      },
+      "pick": "away",
+      "confidence": 0.505756208411145,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Maria Timofeeva 1560 (WDLLL 4pts) vs Emma Lene 1564 (WWWDL 10pts) → 49.4% home",
+        "PICK for correctness: AWAY with 50.6% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.232Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187599_julia_avdeeva_zhang_shuai",
+    "sport": "tennis",
+    "sportKey": "tennis_wta",
+    "league": "Open BLS de Limoges",
+    "home": {
+      "name": "Julia Avdeeva",
+      "short": "JA",
+      "initials": "JA",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Zhang Shuai",
+      "short": "ZS",
+      "initials": "ZS",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-14T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.584494573083008,
+      "label": "Julia Avdeeva to win",
+      "fairOdds": 1.710879871348238
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.584494573083008,
+      "away": 0.415505426916992
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1523,
+        "awayElo": 1492,
+        "homeForm": "WWDLL",
+        "awayForm": "WWDLL"
+      },
+      "probabilities": {
+        "home": 0.584494573083008,
+        "away": 0.415505426916992
+      },
+      "expected": {
+        "winProb": "0.584",
+        "homeElo": 1523,
+        "awayElo": 1492
+      },
+      "pick": "home",
+      "confidence": 0.584494573083008,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Julia Avdeeva 1523 (WWDLL 7pts) vs Zhang Shuai 1492 (WWDLL 7pts) → 54.4% home",
+        "PICK for correctness: HOME with 58.4% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.232Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187598_vendula_valdmannova_tbd",
+    "sport": "tennis",
+    "sportKey": "tennis_wta",
+    "league": "Open BLS de Limoges",
+    "home": {
+      "name": "Vendula Valdmannova",
+      "short": "VV",
+      "initials": "VV",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "TBD",
+      "short": "T",
+      "initials": "T",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-14T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5573473171664928,
+      "label": "Vendula Valdmannova to win",
+      "fairOdds": 1.794213355298661
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5573473171664928,
+      "away": 0.4426526828335072
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1464,
+        "awayElo": 1438,
+        "homeForm": "WWWDL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.5573473171664928,
+        "away": 0.4426526828335072
+      },
+      "expected": {
+        "winProb": "0.557",
+        "homeElo": 1464,
+        "awayElo": 1438
+      },
+      "pick": "home",
+      "confidence": 0.5573473171664928,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Vendula Valdmannova 1464 (WWWDL 10pts) vs TBD 1438 (WWWWD 13pts) → 53.7% home",
+        "PICK for correctness: HOME with 55.7% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.232Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187597_tbd_mariam_bolkvadze",
+    "sport": "tennis",
+    "sportKey": "tennis_wta",
+    "league": "Open BLS de Limoges",
+    "home": {
+      "name": "TBD",
+      "short": "T",
+      "initials": "T",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Mariam Bolkvadze",
+      "short": "MB",
+      "initials": "MB",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-14T05:00:00.000Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.5704520198204119,
+      "label": "Mariam Bolkvadze to win",
+      "fairOdds": 1.7529958090337152
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4295479801795881,
+      "away": 0.5704520198204119
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1438,
+        "awayElo": 1551,
+        "homeForm": "WWWWD",
+        "awayForm": "WWLLL"
+      },
+      "probabilities": {
+        "home": 0.4295479801795881,
+        "away": 0.5704520198204119
+      },
+      "expected": {
+        "winProb": "0.430",
+        "homeElo": 1438,
+        "awayElo": 1551
+      },
+      "pick": "away",
+      "confidence": 0.5704520198204119,
+      "explanation": [
+        "ACCURACY FOCUS: Elo TBD 1438 (WWWWD 13pts) vs Mariam Bolkvadze 1551 (WWLLL 6pts) → 34.3% home",
+        "PICK for correctness: AWAY with 57.0% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.232Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187596_jil_teichmann_alice_tubello",
+    "sport": "tennis",
+    "sportKey": "tennis_wta",
+    "league": "Open BLS de Limoges",
+    "home": {
+      "name": "Jil Teichmann",
+      "short": "JT",
+      "initials": "JT",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Alice Tubello",
+      "short": "AT",
+      "initials": "AT",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-14T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6680448056219418,
+      "label": "Jil Teichmann to win",
+      "fairOdds": 1.4969055841531644
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6680448056219418,
+      "away": 0.3319551943780582
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1598,
+        "awayElo": 1507,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.6680448056219418,
+        "away": 0.3319551943780582
+      },
+      "expected": {
+        "winProb": "0.668",
+        "homeElo": 1598,
+        "awayElo": 1507
+      },
+      "pick": "home",
+      "confidence": 0.6680448056219418,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Jil Teichmann 1598 (WWWWD 13pts) vs Alice Tubello 1507 (WWWWD 13pts) → 62.8% home",
+        "PICK for correctness: HOME with 66.8% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.233Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187595_gina_feistel_greet_minnen",
+    "sport": "tennis",
+    "sportKey": "tennis_wta",
+    "league": "Open BLS de Limoges",
+    "home": {
+      "name": "Gina Feistel",
+      "short": "GF",
+      "initials": "GF",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Greet Minnen",
+      "short": "GM",
+      "initials": "GM",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-14T05:00:00.000Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.5597135618361292,
+      "label": "Greet Minnen to win",
+      "fairOdds": 1.7866281401499722
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4402864381638708,
+      "away": 0.5597135618361292
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1551,
+        "awayElo": 1588,
+        "homeForm": "WWLLL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.4402864381638708,
+        "away": 0.5597135618361292
+      },
+      "expected": {
+        "winProb": "0.440",
+        "homeElo": 1551,
+        "awayElo": 1588
+      },
+      "pick": "away",
+      "confidence": 0.5597135618361292,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Gina Feistel 1551 (WWLLL 6pts) vs Greet Minnen 1588 (WWWWD 13pts) → 44.7% home",
+        "PICK for correctness: AWAY with 56.0% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.233Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187593_tamara_korpatsch_anna_lena_friedsam",
+    "sport": "tennis",
+    "sportKey": "tennis_wta",
+    "league": "Open BLS de Limoges",
+    "home": {
+      "name": "Tamara Korpatsch",
+      "short": "TK",
+      "initials": "TK",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Anna-Lena Friedsam",
+      "short": "AF",
+      "initials": "AF",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-14T05:00:00.000Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.580778245890011,
+      "label": "Anna-Lena Friedsam to win",
+      "fairOdds": 1.7218275771806062
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.41922175410998896,
+      "away": 0.580778245890011
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1483,
+        "awayElo": 1554,
+        "homeForm": "WWDLL",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.41922175410998896,
+        "away": 0.580778245890011
+      },
+      "expected": {
+        "winProb": "0.419",
+        "homeElo": 1483,
+        "awayElo": 1554
+      },
+      "pick": "away",
+      "confidence": 0.580778245890011,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Tamara Korpatsch 1483 (WWDLL 7pts) vs Anna-Lena Friedsam 1554 (WWWDL 10pts) → 39.9% home",
+        "PICK for correctness: AWAY with 58.1% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.233Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187592_weronika_falkowska_ekaterina_alexandrova",
+    "sport": "tennis",
+    "sportKey": "tennis_wta",
+    "league": "Open BLS de Limoges",
+    "home": {
+      "name": "Weronika Falkowska",
+      "short": "WF",
+      "initials": "WF",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Ekaterina Alexandrova",
+      "short": "EA",
+      "initials": "EA",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-14T05:00:00.000Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.5985841220890308,
+      "label": "Ekaterina Alexandrova to win",
+      "fairOdds": 1.6706089638830486
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4014158779109692,
+      "away": 0.5985841220890308
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1515,
+        "awayElo": 1599,
+        "homeForm": "WWWDL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.4014158779109692,
+        "away": 0.5985841220890308
+      },
+      "expected": {
+        "winProb": "0.401",
+        "homeElo": 1515,
+        "awayElo": 1599
+      },
+      "pick": "away",
+      "confidence": 0.5985841220890308,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Weronika Falkowska 1515 (WWWDL 10pts) vs Ekaterina Alexandrova 1599 (WWWWD 13pts) → 38.1% home",
+        "PICK for correctness: AWAY with 59.9% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.233Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187591_tbd_lisa_pigato",
+    "sport": "tennis",
+    "sportKey": "tennis_wta",
+    "league": "Open BLS de Limoges",
+    "home": {
+      "name": "TBD",
+      "short": "T",
+      "initials": "T",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Lisa Pigato",
+      "short": "LP",
+      "initials": "LP",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-14T05:00:00.000Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.6621826020905206,
+      "label": "Lisa Pigato to win",
+      "fairOdds": 1.5101574653924532
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.33781739790947934,
+      "away": 0.6621826020905206
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1438,
+        "awayElo": 1587,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.33781739790947934,
+        "away": 0.6621826020905206
+      },
+      "expected": {
+        "winProb": "0.338",
+        "homeElo": 1438,
+        "awayElo": 1587
+      },
+      "pick": "away",
+      "confidence": 0.6621826020905206,
+      "explanation": [
+        "ACCURACY FOCUS: Elo TBD 1438 (WWWWD 13pts) vs Lisa Pigato 1587 (WWWWD 13pts) → 29.8% home",
+        "PICK for correctness: AWAY with 66.2% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.233Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187590_polina_iatcenko_mia_ristic",
+    "sport": "tennis",
+    "sportKey": "tennis_wta",
+    "league": "Open BLS de Limoges",
+    "home": {
+      "name": "Polina Iatcenko",
+      "short": "PI",
+      "initials": "PI",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Mia Ristic",
+      "short": "MR",
+      "initials": "MR",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-14T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.7253524504393826,
+      "label": "Polina Iatcenko to win",
+      "fairOdds": 1.37864013472933
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.7253524504393826,
+      "away": 0.27464754956061743
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1517,
+        "awayElo": 1413,
+        "homeForm": "WWWWD",
+        "awayForm": "WWDLL"
+      },
+      "probabilities": {
+        "home": 0.7253524504393826,
+        "away": 0.27464754956061743
+      },
+      "expected": {
+        "winProb": "0.725",
+        "homeElo": 1517,
+        "awayElo": 1413
+      },
+      "pick": "home",
+      "confidence": 0.7253524504393826,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Polina Iatcenko 1517 (WWWWD 13pts) vs Mia Ristic 1413 (WWDLL 7pts) → 64.5% home",
+        "PICK for correctness: HOME with 72.5% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.233Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187589_ekaterine_gorgodze_samira_de_stefano",
+    "sport": "tennis",
+    "sportKey": "tennis_wta",
+    "league": "Open BLS de Limoges",
+    "home": {
+      "name": "Ekaterine Gorgodze",
+      "short": "EG",
+      "initials": "EG",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Samira De Stefano",
+      "short": "SDS",
+      "initials": "SD",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-14T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5587780920571715,
+      "label": "Ekaterine Gorgodze to win",
+      "fairOdds": 1.7896191962688557
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5587780920571715,
+      "away": 0.44122190794282845
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1435,
+        "awayElo": 1408,
+        "homeForm": "WWWDL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.5587780920571715,
+        "away": 0.44122190794282845
+      },
+      "expected": {
+        "winProb": "0.559",
+        "homeElo": 1435,
+        "awayElo": 1408
+      },
+      "pick": "home",
+      "confidence": 0.5587780920571715,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Ekaterine Gorgodze 1435 (WWWDL 10pts) vs Samira De Stefano 1408 (WWWWD 13pts) → 53.9% home",
+        "PICK for correctness: HOME with 55.9% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.233Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187588_jessika_ponchet_amandine_monnot",
+    "sport": "tennis",
+    "sportKey": "tennis_wta",
+    "league": "Open BLS de Limoges",
+    "home": {
+      "name": "Jessika Ponchet",
+      "short": "JP",
+      "initials": "JP",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Amandine Monnot",
+      "short": "AM",
+      "initials": "AM",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-14T05:00:00.000Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.5892949471109636,
+      "label": "Amandine Monnot to win",
+      "fairOdds": 1.6969431095625889
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4107050528890364,
+      "away": 0.5892949471109636
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1407,
+        "awayElo": 1514,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.4107050528890364,
+        "away": 0.5892949471109636
+      },
+      "expected": {
+        "winProb": "0.411",
+        "homeElo": 1407,
+        "awayElo": 1514
+      },
+      "pick": "away",
+      "confidence": 0.5892949471109636,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Jessika Ponchet 1407 (WWWWD 13pts) vs Amandine Monnot 1514 (WWWDL 10pts) → 35.1% home",
+        "PICK for correctness: AWAY with 58.9% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.233Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187594_elsa_jacquemot_sara_sorribes_tormo",
+    "sport": "tennis",
+    "sportKey": "tennis_wta",
+    "league": "Open BLS de Limoges",
+    "home": {
+      "name": "Elsa Jacquemot",
+      "short": "EJ",
+      "initials": "EJ",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Sara Sorribes Tormo",
+      "short": "SST",
+      "initials": "SS",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-14T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5643172397550599,
+      "label": "Elsa Jacquemot to win",
+      "fairOdds": 1.772052897824009
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5643172397550599,
+      "away": 0.4356827602449401
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1538,
+        "awayElo": 1535,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.5643172397550599,
+        "away": 0.4356827602449401
+      },
+      "expected": {
+        "winProb": "0.564",
+        "homeElo": 1538,
+        "awayElo": 1535
+      },
+      "pick": "home",
+      "confidence": 0.5643172397550599,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Elsa Jacquemot 1538 (WWWWD 13pts) vs Sara Sorribes Tormo 1535 (WWWDL 10pts) → 50.4% home",
+        "PICK for correctness: HOME with 56.4% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.233Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "espn_401938872",
     "sport": "football",
     "sportKey": "soccer_mex.1",
@@ -5330,6 +7882,73 @@
     "scoreSource": null
   },
   {
+    "id": "espn_tennis_187768_darwin_blanch_martin_landaluce",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "Next Gen ATP Finals",
+    "home": {
+      "name": "Darwin Blanch",
+      "short": "DB",
+      "initials": "DB",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Martin Landaluce",
+      "short": "ML",
+      "initials": "ML",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-13T16:00:00.000Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.5138955110096188,
+      "label": "Martin Landaluce to win",
+      "fairOdds": 1.9459208702472641
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4861044889903811,
+      "away": 0.5138955110096188
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1469,
+        "awayElo": 1516,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWDD"
+      },
+      "probabilities": {
+        "home": 0.4861044889903811,
+        "away": 0.5138955110096188
+      },
+      "expected": {
+        "winProb": "0.486",
+        "homeElo": 1469,
+        "awayElo": 1516
+      },
+      "pick": "away",
+      "confidence": 0.5138955110096188,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Darwin Blanch 1469 (WWWWD 13pts) vs Martin Landaluce 1516 (WWWDD 11pts) → 43.3% home",
+        "PICK for correctness: AWAY with 51.4% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.224Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "openliga_84911",
     "sport": "football",
     "sportKey": "soccer_germany_bl3",
@@ -6140,6 +8759,73 @@
     "scoreSource": null
   },
   {
+    "id": "espn_tennis_187767_tina_nadine_smith_diana_martynov",
+    "sport": "tennis",
+    "sportKey": "tennis_wta",
+    "league": "Open BLS de Limoges",
+    "home": {
+      "name": "Tina Nadine Smith",
+      "short": "TNS",
+      "initials": "TN",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Diana Martynov",
+      "short": "DM",
+      "initials": "DM",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-13T14:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6015733330511456,
+      "label": "Tina Nadine Smith to win",
+      "fairOdds": 1.6623077271860724
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6015733330511456,
+      "away": 0.3984266669488544
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1458,
+        "awayElo": 1443,
+        "homeForm": "WWWWD",
+        "awayForm": "WWDLL"
+      },
+      "probabilities": {
+        "home": 0.6015733330511456,
+        "away": 0.3984266669488544
+      },
+      "expected": {
+        "winProb": "0.602",
+        "homeElo": 1458,
+        "awayElo": 1443
+      },
+      "pick": "home",
+      "confidence": 0.6015733330511456,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Tina Nadine Smith 1458 (WWWWD 13pts) vs Diana Martynov 1443 (WWDLL 7pts) → 52.2% home",
+        "PICK for correctness: HOME with 60.2% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.218Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "fdorg_558806",
     "sport": "football",
     "sportKey": "soccer_ded",
@@ -6770,6 +9456,73 @@
     "scoreSource": null
   },
   {
+    "id": "espn_tennis_187764_ekaterina_kazionova_aneta_laboutkova",
+    "sport": "tennis",
+    "sportKey": "tennis_wta",
+    "league": "Open BLS de Limoges",
+    "home": {
+      "name": "Ekaterina Kazionova",
+      "short": "EK",
+      "initials": "EK",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Aneta Laboutkova",
+      "short": "AL",
+      "initials": "AL",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-13T12:30:00.000Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.6650596089933503,
+      "label": "Aneta Laboutkova to win",
+      "fairOdds": 1.5036246172183323
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.3349403910066497,
+      "away": 0.6650596089933503
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1404,
+        "awayElo": 1539,
+        "homeForm": "WWWDL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.3349403910066497,
+        "away": 0.6650596089933503
+      },
+      "expected": {
+        "winProb": "0.335",
+        "homeElo": 1404,
+        "awayElo": 1539
+      },
+      "pick": "away",
+      "confidence": 0.6650596089933503,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Ekaterina Kazionova 1404 (WWWDL 10pts) vs Aneta Laboutkova 1539 (WWWWD 13pts) → 31.5% home",
+        "PICK for correctness: AWAY with 66.5% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.214Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "fdorg_558498",
     "sport": "football",
     "sportKey": "soccer_sa",
@@ -6944,6 +9697,140 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-10T05:45:14.315Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187765_liv_boulard_mina_hodzic",
+    "sport": "tennis",
+    "sportKey": "tennis_wta",
+    "league": "Open BLS de Limoges",
+    "home": {
+      "name": "Liv Boulard",
+      "short": "LB",
+      "initials": "LB",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Mina Hodzic",
+      "short": "MH",
+      "initials": "MH",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-13T11:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6710755963149434,
+      "label": "Liv Boulard to win",
+      "fairOdds": 1.4901450827466667
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6710755963149434,
+      "away": 0.3289244036850566
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1464,
+        "awayElo": 1400,
+        "homeForm": "WWWDL",
+        "awayForm": "WDLLL"
+      },
+      "probabilities": {
+        "home": 0.6710755963149434,
+        "away": 0.3289244036850566
+      },
+      "expected": {
+        "winProb": "0.671",
+        "homeElo": 1464,
+        "awayElo": 1400
+      },
+      "pick": "home",
+      "confidence": 0.6710755963149434,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Liv Boulard 1464 (WWWDL 10pts) vs Mina Hodzic 1400 (WDLLL 4pts) → 59.1% home",
+        "PICK for correctness: HOME with 67.1% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.212Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187766_min_liu_aneta_kucmova",
+    "sport": "tennis",
+    "sportKey": "tennis_wta",
+    "league": "Open BLS de Limoges",
+    "home": {
+      "name": "Min Liu",
+      "short": "ML",
+      "initials": "ML",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Aneta Kucmova",
+      "short": "AK",
+      "initials": "AK",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-13T09:30:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5215733330511455,
+      "label": "Min Liu to win",
+      "fairOdds": 1.9172759353897795
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5215733330511455,
+      "away": 0.4784266669488545
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1522,
+        "awayElo": 1507,
+        "homeForm": "WWDLL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.5215733330511455,
+        "away": 0.4784266669488545
+      },
+      "expected": {
+        "winProb": "0.522",
+        "homeElo": 1522,
+        "awayElo": 1507
+      },
+      "pick": "home",
+      "confidence": 0.5215733330511455,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Min Liu 1522 (WWDLL 7pts) vs Aneta Kucmova 1507 (WWWWD 13pts) → 52.2% home",
+        "PICK for correctness: HOME with 52.2% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.212Z",
     "status": "pending",
     "result": null,
     "settledAt": null,
@@ -7258,6 +10145,341 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-06T20:38:39.368Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401910097",
+    "sport": "basketball",
+    "sportKey": "basketball_nba",
+    "league": "NBA",
+    "home": {
+      "name": "Portland Trail Blazers",
+      "short": "PTB",
+      "initials": "PT",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Atlanta Hawks",
+      "short": "AH",
+      "initials": "AH",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-13T03:00Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.5454986786718095,
+      "label": "Atlanta Hawks to win",
+      "fairOdds": 1.8331850086874986
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4545013213281905,
+      "away": 0.5454986786718095
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1501,
+        "awayElo": 1561,
+        "homeForm": "WWLLL",
+        "awayForm": "WWLLL"
+      },
+      "probabilities": {
+        "home": 0.4545013213281905,
+        "away": 0.5454986786718095
+      },
+      "expected": {
+        "winProb": "0.455",
+        "homeElo": 1501,
+        "awayElo": 1561
+      },
+      "pick": "away",
+      "confidence": 0.5454986786718095,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Portland Trail Blazers 1501 (WWLLL 6pts) vs Atlanta Hawks 1561 (WWLLL 6pts) → 41.5% home",
+        "PICK for correctness: AWAY with 54.5% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.211Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401892920",
+    "sport": "icehockey",
+    "sportKey": "hockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Los Angeles Kings",
+      "short": "LAK",
+      "initials": "LA",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Vancouver Canucks",
+      "short": "VC",
+      "initials": "VC",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-13T03:00Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.6261394245831221,
+      "label": "Vancouver Canucks to win",
+      "fairOdds": 1.597088381179305
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.3738605754168779,
+      "away": 0.6261394245831221
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1427,
+        "awayElo": 1547,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.3738605754168779,
+        "away": 0.6261394245831221
+      },
+      "expected": {
+        "winProb": "0.374",
+        "homeElo": 1427,
+        "awayElo": 1547
+      },
+      "pick": "away",
+      "confidence": 0.6261394245831221,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Los Angeles Kings 1427 (WWWWD 13pts) vs Vancouver Canucks 1547 (WWWWD 13pts) → 33.4% home",
+        "PICK for correctness: AWAY with 62.6% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.211Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401892921",
+    "sport": "icehockey",
+    "sportKey": "hockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Seattle Kraken",
+      "short": "SK",
+      "initials": "SK",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Nashville Predators",
+      "short": "NP",
+      "initials": "NP",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-13T03:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5083764526890394,
+      "label": "Seattle Kraken to win",
+      "fairOdds": 1.9670462601297425
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5083764526890394,
+      "away": 0.4916235473109606
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1418,
+        "awayElo": 1454,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.5083764526890394,
+        "away": 0.4916235473109606
+      },
+      "expected": {
+        "winProb": "0.508",
+        "homeElo": 1418,
+        "awayElo": 1454
+      },
+      "pick": "home",
+      "confidence": 0.5083764526890394,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Seattle Kraken 1418 (WWWWD 13pts) vs Nashville Predators 1454 (WWWDL 10pts) → 44.8% home",
+        "PICK for correctness: HOME with 50.8% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.211Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401925714",
+    "sport": "basketball",
+    "sportKey": "basketball_mens-college-basketball",
+    "league": "NCAA Basketball",
+    "home": {
+      "name": "Utah State Aggies",
+      "short": "USA",
+      "initials": "US",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Winthrop Eagles",
+      "short": "WE",
+      "initials": "WE",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-13T03:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6085763729849053,
+      "label": "Utah State Aggies to win",
+      "fairOdds": 1.6431791380517549
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6085763729849053,
+      "away": 0.3914236270150947
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1591,
+        "awayElo": 1524,
+        "homeForm": "WWLLL",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.6085763729849053,
+        "away": 0.3914236270150947
+      },
+      "expected": {
+        "winProb": "0.609",
+        "homeElo": 1591,
+        "awayElo": 1524
+      },
+      "pick": "home",
+      "confidence": 0.6085763729849053,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Utah State Aggies 1591 (WWLLL 6pts) vs Winthrop Eagles 1524 (WWWDL 10pts) → 59.5% home",
+        "PICK for correctness: HOME with 60.9% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.211Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401910096",
+    "sport": "basketball",
+    "sportKey": "basketball_nba",
+    "league": "NBA",
+    "home": {
+      "name": "Utah Jazz",
+      "short": "UJ",
+      "initials": "UJ",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Denver Nuggets",
+      "short": "DN",
+      "initials": "DN",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-13T02:30Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5141190691088309,
+      "label": "Utah Jazz to win",
+      "fairOdds": 1.9450747114542757
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5141190691088309,
+      "away": 0.4858809308911691
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1449,
+        "awayElo": 1467,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.5141190691088309,
+        "away": 0.4858809308911691
+      },
+      "expected": {
+        "winProb": "0.514",
+        "homeElo": 1449,
+        "awayElo": 1467
+      },
+      "pick": "home",
+      "confidence": 0.5141190691088309,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Utah Jazz 1449 (WWWWD 13pts) vs Denver Nuggets 1467 (WWWWD 13pts) → 47.4% home",
+        "PICK for correctness: HOME with 51.4% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.211Z",
     "status": "pending",
     "result": null,
     "settledAt": null,
@@ -7691,6 +10913,207 @@
     "scoreSource": null
   },
   {
+    "id": "espn_401910095",
+    "sport": "basketball",
+    "sportKey": "basketball_nba",
+    "league": "NBA",
+    "home": {
+      "name": "Phoenix Suns",
+      "short": "PS",
+      "initials": "PS",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Minnesota Timberwolves",
+      "short": "MT",
+      "initials": "MT",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-13T02:00Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.5580137657693436,
+      "label": "Minnesota Timberwolves to win",
+      "fairOdds": 1.7920704852527825
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.44198623423065636,
+      "away": 0.5580137657693436
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1528,
+        "awayElo": 1597,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.44198623423065636,
+        "away": 0.5580137657693436
+      },
+      "expected": {
+        "winProb": "0.442",
+        "homeElo": 1528,
+        "awayElo": 1597
+      },
+      "pick": "away",
+      "confidence": 0.5580137657693436,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Phoenix Suns 1528 (WWWWD 13pts) vs Minnesota Timberwolves 1597 (WWWWD 13pts) → 40.2% home",
+        "PICK for correctness: AWAY with 55.8% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.210Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401892919",
+    "sport": "icehockey",
+    "sportKey": "hockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Colorado Avalanche",
+      "short": "CA",
+      "initials": "CA",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Washington Capitals",
+      "short": "WC",
+      "initials": "WC",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-13T02:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.686975294808541,
+      "label": "Colorado Avalanche to win",
+      "fairOdds": 1.4556564225190929
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.686975294808541,
+      "away": 0.313024705191459
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1580,
+        "awayElo": 1427,
+        "homeForm": "WDLLL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.686975294808541,
+        "away": 0.313024705191459
+      },
+      "expected": {
+        "winProb": "0.687",
+        "homeElo": 1580,
+        "awayElo": 1427
+      },
+      "pick": "home",
+      "confidence": 0.686975294808541,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Colorado Avalanche 1580 (WDLLL 4pts) vs Washington Capitals 1427 (WWWWD 13pts) → 70.7% home",
+        "PICK for correctness: HOME with 68.7% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.210Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401910094",
+    "sport": "basketball",
+    "sportKey": "basketball_nba",
+    "league": "NBA",
+    "home": {
+      "name": "Miami Heat",
+      "short": "MH",
+      "initials": "MH",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "New York Knicks",
+      "short": "NYK",
+      "initials": "NY",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-13T01:30Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.5197180605511078,
+      "label": "New York Knicks to win",
+      "fairOdds": 1.9241201641897963
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.48028193944889225,
+      "away": 0.5197180605511078
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1431,
+        "awayElo": 1454,
+        "homeForm": "WWLLL",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.48028193944889225,
+        "away": 0.5197180605511078
+      },
+      "expected": {
+        "winProb": "0.480",
+        "homeElo": 1431,
+        "awayElo": 1454
+      },
+      "pick": "away",
+      "confidence": 0.5197180605511078,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Miami Heat 1431 (WWLLL 6pts) vs New York Knicks 1454 (WWWDL 10pts) → 46.7% home",
+        "PICK for correctness: AWAY with 52.0% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.208Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "nhl_2026020523",
     "sport": "icehockey",
     "sportKey": "icehockey_nhl",
@@ -7932,6 +11355,274 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.699Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401910093",
+    "sport": "basketball",
+    "sportKey": "basketball_nba",
+    "league": "NBA",
+    "home": {
+      "name": "Cleveland Cavaliers",
+      "short": "CC",
+      "initials": "CC",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Golden State Warriors",
+      "short": "GSW",
+      "initials": "GS",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-13T01:00Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.518731369324761,
+      "label": "Golden State Warriors to win",
+      "fairOdds": 1.927780078736538
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.48126863067523895,
+      "away": 0.518731369324761
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1534,
+        "awayElo": 1575,
+        "homeForm": "WWWDL",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.48126863067523895,
+        "away": 0.518731369324761
+      },
+      "expected": {
+        "winProb": "0.481",
+        "homeElo": 1534,
+        "awayElo": 1575
+      },
+      "pick": "away",
+      "confidence": 0.518731369324761,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Cleveland Cavaliers 1534 (WWWDL 10pts) vs Golden State Warriors 1575 (WWWDL 10pts) → 44.1% home",
+        "PICK for correctness: AWAY with 51.9% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.208Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401892918",
+    "sport": "icehockey",
+    "sportKey": "hockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Dallas Stars",
+      "short": "DS",
+      "initials": "DS",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "St. Louis Blues",
+      "short": "SLB",
+      "initials": "SL",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-13T01:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.583066492022212,
+      "label": "Dallas Stars to win",
+      "fairOdds": 1.7150702598802487
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.583066492022212,
+      "away": 0.41693350797778805
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1480,
+        "awayElo": 1450,
+        "homeForm": "WDLLL",
+        "awayForm": "WDLLL"
+      },
+      "probabilities": {
+        "home": 0.583066492022212,
+        "away": 0.41693350797778805
+      },
+      "expected": {
+        "winProb": "0.583",
+        "homeElo": 1480,
+        "awayElo": 1450
+      },
+      "pick": "home",
+      "confidence": 0.583066492022212,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Dallas Stars 1480 (WDLLL 4pts) vs St. Louis Blues 1450 (WDLLL 4pts) → 54.3% home",
+        "PICK for correctness: HOME with 58.3% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.208Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401909792",
+    "sport": "basketball",
+    "sportKey": "basketball_mens-college-basketball",
+    "league": "NCAA Basketball",
+    "home": {
+      "name": "UConn Huskies",
+      "short": "UH",
+      "initials": "UH",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Kansas Jayhawks",
+      "short": "KJ",
+      "initials": "KJ",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-13T01:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6342802036545245,
+      "label": "UConn Huskies to win",
+      "fairOdds": 1.576590273885756
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6342802036545245,
+      "away": 0.36571979634547547
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1547,
+        "awayElo": 1495,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.6342802036545245,
+        "away": 0.36571979634547547
+      },
+      "expected": {
+        "winProb": "0.634",
+        "homeElo": 1547,
+        "awayElo": 1495
+      },
+      "pick": "home",
+      "confidence": 0.6342802036545245,
+      "explanation": [
+        "ACCURACY FOCUS: Elo UConn Huskies 1547 (WWWWD 13pts) vs Kansas Jayhawks 1495 (WWWDL 10pts) → 57.4% home",
+        "PICK for correctness: HOME with 63.4% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.208Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401910092",
+    "sport": "basketball",
+    "sportKey": "basketball_nba",
+    "league": "NBA",
+    "home": {
+      "name": "Philadelphia 76ers",
+      "short": "P7",
+      "initials": "P7",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Orlando Magic",
+      "short": "OM",
+      "initials": "OM",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-13T00:30Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6393967967092569,
+      "label": "Philadelphia 76ers to win",
+      "fairOdds": 1.563974053587126
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6393967967092569,
+      "away": 0.36060320329074314
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1532,
+        "awayElo": 1462,
+        "homeForm": "WWDLL",
+        "awayForm": "WWDLL"
+      },
+      "probabilities": {
+        "home": 0.6393967967092569,
+        "away": 0.36060320329074314
+      },
+      "expected": {
+        "winProb": "0.639",
+        "homeElo": 1532,
+        "awayElo": 1462
+      },
+      "pick": "home",
+      "confidence": 0.6393967967092569,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Philadelphia 76ers 1532 (WWDLL 7pts) vs Orlando Magic 1462 (WWDLL 7pts) → 59.9% home",
+        "PICK for correctness: HOME with 63.9% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.206Z",
     "status": "pending",
     "result": null,
     "settledAt": null,
@@ -8453,6 +12144,475 @@
     "scoreSource": null
   },
   {
+    "id": "espn_401910091",
+    "sport": "basketball",
+    "sportKey": "basketball_nba",
+    "league": "NBA",
+    "home": {
+      "name": "Washington Wizards",
+      "short": "WW",
+      "initials": "WW",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Charlotte Hornets",
+      "short": "CH",
+      "initials": "CH",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-13T00:00Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.5644004902404213,
+      "label": "Charlotte Hornets to win",
+      "fairOdds": 1.7717915155850124
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.43559950975957873,
+      "away": 0.5644004902404213
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1440,
+        "awayElo": 1485,
+        "homeForm": "WDLLL",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.43559950975957873,
+        "away": 0.5644004902404213
+      },
+      "expected": {
+        "winProb": "0.436",
+        "homeElo": 1440,
+        "awayElo": 1485
+      },
+      "pick": "away",
+      "confidence": 0.5644004902404213,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Washington Wizards 1440 (WDLLL 4pts) vs Charlotte Hornets 1485 (WWWDL 10pts) → 43.6% home",
+        "PICK for correctness: AWAY with 56.4% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.205Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401892913",
+    "sport": "icehockey",
+    "sportKey": "hockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Buffalo Sabres",
+      "short": "BS",
+      "initials": "BS",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Anaheim Ducks",
+      "short": "AD",
+      "initials": "AD",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-13T00:00Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.5516235473109605,
+      "label": "Anaheim Ducks to win",
+      "fairOdds": 1.8128305161640992
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4483764526890395,
+      "away": 0.5516235473109605
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1523,
+        "awayElo": 1559,
+        "homeForm": "WWDLL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.4483764526890395,
+        "away": 0.5516235473109605
+      },
+      "expected": {
+        "winProb": "0.448",
+        "homeElo": 1523,
+        "awayElo": 1559
+      },
+      "pick": "away",
+      "confidence": 0.5516235473109605,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Buffalo Sabres 1523 (WWDLL 7pts) vs Anaheim Ducks 1559 (WWWWD 13pts) → 44.8% home",
+        "PICK for correctness: AWAY with 55.2% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.205Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401892914",
+    "sport": "icehockey",
+    "sportKey": "hockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Toronto Maple Leafs",
+      "short": "TML",
+      "initials": "TM",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Vegas Golden Knights",
+      "short": "VGK",
+      "initials": "VG",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-13T00:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5916182978281074,
+      "label": "Toronto Maple Leafs to win",
+      "fairOdds": 1.6902790256337652
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5916182978281074,
+      "away": 0.4083817021718926
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1427,
+        "awayElo": 1405,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.5916182978281074,
+        "away": 0.4083817021718926
+      },
+      "expected": {
+        "winProb": "0.592",
+        "homeElo": 1427,
+        "awayElo": 1405
+      },
+      "pick": "home",
+      "confidence": 0.5916182978281074,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Toronto Maple Leafs 1427 (WWWWD 13pts) vs Vegas Golden Knights 1405 (WWWDL 10pts) → 53.2% home",
+        "PICK for correctness: HOME with 59.2% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.205Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401892915",
+    "sport": "icehockey",
+    "sportKey": "hockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Ottawa Senators",
+      "short": "OS",
+      "initials": "OS",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Edmonton Oilers",
+      "short": "EO",
+      "initials": "EO",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-13T00:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5930513938844412,
+      "label": "Ottawa Senators to win",
+      "fairOdds": 1.6861945023854958
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5930513938844412,
+      "away": 0.40694860611555883
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1533,
+        "awayElo": 1510,
+        "homeForm": "WWDLL",
+        "awayForm": "WDLLL"
+      },
+      "probabilities": {
+        "home": 0.5930513938844412,
+        "away": 0.40694860611555883
+      },
+      "expected": {
+        "winProb": "0.593",
+        "homeElo": 1533,
+        "awayElo": 1510
+      },
+      "pick": "home",
+      "confidence": 0.5930513938844412,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Ottawa Senators 1533 (WWDLL 7pts) vs Edmonton Oilers 1510 (WDLLL 4pts) → 53.3% home",
+        "PICK for correctness: HOME with 59.3% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.205Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401892916",
+    "sport": "icehockey",
+    "sportKey": "hockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Detroit Red Wings",
+      "short": "DRW",
+      "initials": "DR",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Florida Panthers",
+      "short": "FP",
+      "initials": "FP",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-13T00:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6785841220890307,
+      "label": "Detroit Red Wings to win",
+      "fairOdds": 1.4736566439566636
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6785841220890307,
+      "away": 0.32141587791096926
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1588,
+        "awayElo": 1504,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.6785841220890307,
+        "away": 0.32141587791096926
+      },
+      "expected": {
+        "winProb": "0.679",
+        "homeElo": 1588,
+        "awayElo": 1504
+      },
+      "pick": "home",
+      "confidence": 0.6785841220890307,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Detroit Red Wings 1588 (WWWWD 13pts) vs Florida Panthers 1504 (WWWDL 10pts) → 61.9% home",
+        "PICK for correctness: HOME with 67.9% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.206Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401892917",
+    "sport": "icehockey",
+    "sportKey": "hockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Chicago Blackhawks",
+      "short": "CB",
+      "initials": "CB",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Utah Mammoth",
+      "short": "UM",
+      "initials": "UM",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-13T00:00Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.573136820153143,
+      "label": "Utah Mammoth to win",
+      "fairOdds": 1.744784080933412
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4268631798468569,
+      "away": 0.573136820153143
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1437,
+        "awayElo": 1517,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.4268631798468569,
+        "away": 0.573136820153143
+      },
+      "expected": {
+        "winProb": "0.427",
+        "homeElo": 1437,
+        "awayElo": 1517
+      },
+      "pick": "away",
+      "confidence": 0.573136820153143,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Chicago Blackhawks 1437 (WWWWD 13pts) vs Utah Mammoth 1517 (WWWWD 13pts) → 38.7% home",
+        "PICK for correctness: AWAY with 57.3% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.206Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401921690",
+    "sport": "basketball",
+    "sportKey": "basketball_mens-college-basketball",
+    "league": "NCAA Basketball",
+    "home": {
+      "name": "Nebraska Cornhuskers",
+      "short": "NC",
+      "initials": "NC",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Missouri Tigers",
+      "short": "MT",
+      "initials": "MT",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-13T00:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5901846800039021,
+      "label": "Nebraska Cornhuskers to win",
+      "fairOdds": 1.6943848830393027
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5901846800039021,
+      "away": 0.4098153199960979
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1584,
+        "awayElo": 1563,
+        "homeForm": "WWWDL",
+        "awayForm": "WWDLL"
+      },
+      "probabilities": {
+        "home": 0.5901846800039021,
+        "away": 0.4098153199960979
+      },
+      "expected": {
+        "winProb": "0.590",
+        "homeElo": 1584,
+        "awayElo": 1563
+      },
+      "pick": "home",
+      "confidence": 0.5901846800039021,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Nebraska Cornhuskers 1584 (WWWDL 10pts) vs Missouri Tigers 1563 (WWDLL 7pts) → 53.0% home",
+        "PICK for correctness: HOME with 59.0% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.206Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "espn_401938766",
     "sport": "football",
     "sportKey": "soccer_usa.1",
@@ -8627,6 +12787,73 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.697Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401906872",
+    "sport": "basketball",
+    "sportKey": "basketball_mens-college-basketball",
+    "league": "NCAA Basketball",
+    "home": {
+      "name": "Texas Longhorns",
+      "short": "TL",
+      "initials": "TL",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Miami Hurricanes",
+      "short": "MH",
+      "initials": "MH",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-12T22:30Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6712405808158318,
+      "label": "Texas Longhorns to win",
+      "fairOdds": 1.4897788193684462
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6712405808158318,
+      "away": 0.3287594191841682
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1533,
+        "awayElo": 1409,
+        "homeForm": "WWDLL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.6712405808158318,
+        "away": 0.3287594191841682
+      },
+      "expected": {
+        "winProb": "0.671",
+        "homeElo": 1533,
+        "awayElo": 1409
+      },
+      "pick": "home",
+      "confidence": 0.6712405808158318,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Texas Longhorns 1533 (WWDLL 7pts) vs Miami Hurricanes 1409 (WWWWD 13pts) → 67.1% home",
+        "PICK for correctness: HOME with 67.1% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.203Z",
     "status": "pending",
     "result": null,
     "settledAt": null,
@@ -8874,6 +13101,73 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.696Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401910090",
+    "sport": "basketball",
+    "sportKey": "basketball_nba",
+    "league": "NBA",
+    "home": {
+      "name": "Memphis Grizzlies",
+      "short": "MG",
+      "initials": "MG",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Milwaukee Bucks",
+      "short": "MB",
+      "initials": "MB",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-12T22:00Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.573136820153143,
+      "label": "Milwaukee Bucks to win",
+      "fairOdds": 1.744784080933412
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4268631798468569,
+      "away": 0.573136820153143
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1488,
+        "awayElo": 1568,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.4268631798468569,
+        "away": 0.573136820153143
+      },
+      "expected": {
+        "winProb": "0.427",
+        "homeElo": 1488,
+        "awayElo": 1568
+      },
+      "pick": "away",
+      "confidence": 0.573136820153143,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Memphis Grizzlies 1488 (WWWWD 13pts) vs Milwaukee Bucks 1568 (WWWWD 13pts) → 38.7% home",
+        "PICK for correctness: AWAY with 57.3% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.202Z",
     "status": "pending",
     "result": null,
     "settledAt": null,
@@ -9144,6 +13438,140 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.696Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401920162",
+    "sport": "basketball",
+    "sportKey": "basketball_mens-college-basketball",
+    "league": "NCAA Basketball",
+    "home": {
+      "name": "BYU Cougars",
+      "short": "BC",
+      "initials": "BC",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Cal State Fullerton Titans",
+      "short": "CSF",
+      "initials": "CS",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-12T21:30Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6702029851928447,
+      "label": "BYU Cougars to win",
+      "fairOdds": 1.492085266842342
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6702029851928447,
+      "away": 0.3297970148071553
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1506,
+        "awayElo": 1433,
+        "homeForm": "WWWDD",
+        "awayForm": "WWDLL"
+      },
+      "probabilities": {
+        "home": 0.6702029851928447,
+        "away": 0.3297970148071553
+      },
+      "expected": {
+        "winProb": "0.670",
+        "homeElo": 1506,
+        "awayElo": 1433
+      },
+      "pick": "home",
+      "confidence": 0.6702029851928447,
+      "explanation": [
+        "ACCURACY FOCUS: Elo BYU Cougars 1506 (WWWDD 11pts) vs Cal State Fullerton Titans 1433 (WWDLL 7pts) → 60.4% home",
+        "PICK for correctness: HOME with 67.0% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.201Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401918952",
+    "sport": "basketball",
+    "sportKey": "basketball_mens-college-basketball",
+    "league": "NCAA Basketball",
+    "home": {
+      "name": "Kentucky Wildcats",
+      "short": "KW",
+      "initials": "KW",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Louisville Cardinals",
+      "short": "LC",
+      "initials": "LC",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-12T21:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5573473171664928,
+      "label": "Kentucky Wildcats to win",
+      "fairOdds": 1.794213355298661
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5573473171664928,
+      "away": 0.4426526828335072
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1515,
+        "awayElo": 1489,
+        "homeForm": "WWWDL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.5573473171664928,
+        "away": 0.4426526828335072
+      },
+      "expected": {
+        "winProb": "0.557",
+        "homeElo": 1515,
+        "awayElo": 1489
+      },
+      "pick": "home",
+      "confidence": 0.5573473171664928,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Kentucky Wildcats 1515 (WWWDL 10pts) vs Louisville Cardinals 1489 (WWWWD 13pts) → 53.7% home",
+        "PICK for correctness: HOME with 55.7% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.198Z",
     "status": "pending",
     "result": null,
     "settledAt": null,
@@ -9464,6 +13892,207 @@
     "scoreSource": null
   },
   {
+    "id": "espn_401892911",
+    "sport": "icehockey",
+    "sportKey": "hockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Tampa Bay Lightning",
+      "short": "TBL",
+      "initials": "TB",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Pittsburgh Penguins",
+      "short": "PP",
+      "initials": "PP",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-12T20:30Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5123864630121423,
+      "label": "Tampa Bay Lightning to win",
+      "fairOdds": 1.9516518725364969
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5123864630121423,
+      "away": 0.4876135369878577
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1509,
+        "awayElo": 1561,
+        "homeForm": "WWWWD",
+        "awayForm": "WWLLL"
+      },
+      "probabilities": {
+        "home": 0.5123864630121423,
+        "away": 0.4876135369878577
+      },
+      "expected": {
+        "winProb": "0.512",
+        "homeElo": 1509,
+        "awayElo": 1561
+      },
+      "pick": "home",
+      "confidence": 0.5123864630121423,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Tampa Bay Lightning 1509 (WWWWD 13pts) vs Pittsburgh Penguins 1561 (WWLLL 6pts) → 42.6% home",
+        "PICK for correctness: HOME with 51.2% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.196Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401892912",
+    "sport": "icehockey",
+    "sportKey": "hockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Minnesota Wild",
+      "short": "MW",
+      "initials": "MW",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Winnipeg Jets",
+      "short": "WJ",
+      "initials": "WJ",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-12T20:30Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5565942197392282,
+      "label": "Minnesota Wild to win",
+      "fairOdds": 1.7966410080013289
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5565942197392282,
+      "away": 0.4434057802607718
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1424,
+        "awayElo": 1431,
+        "homeForm": "WWWDL",
+        "awayForm": "WWLLL"
+      },
+      "probabilities": {
+        "home": 0.5565942197392282,
+        "away": 0.4434057802607718
+      },
+      "expected": {
+        "winProb": "0.557",
+        "homeElo": 1424,
+        "awayElo": 1431
+      },
+      "pick": "home",
+      "confidence": 0.5565942197392282,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Minnesota Wild 1424 (WWWDL 10pts) vs Winnipeg Jets 1431 (WWLLL 6pts) → 49.0% home",
+        "PICK for correctness: HOME with 55.7% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.196Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401906765",
+    "sport": "basketball",
+    "sportKey": "basketball_mens-college-basketball",
+    "league": "NCAA Basketball",
+    "home": {
+      "name": "Alabama Crimson Tide",
+      "short": "ACT",
+      "initials": "AC",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "St. John's Red Storm",
+      "short": "SJR",
+      "initials": "SJ",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-12T20:30Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6240139838331594,
+      "label": "Alabama Crimson Tide to win",
+      "fairOdds": 1.602528189924934
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6240139838331594,
+      "away": 0.3759860161668406
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1566,
+        "awayElo": 1540,
+        "homeForm": "WWWDD",
+        "awayForm": "WDLLL"
+      },
+      "probabilities": {
+        "home": 0.6240139838331594,
+        "away": 0.3759860161668406
+      },
+      "expected": {
+        "winProb": "0.624",
+        "homeElo": 1566,
+        "awayElo": 1540
+      },
+      "pick": "home",
+      "confidence": 0.6240139838331594,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Alabama Crimson Tide 1566 (WWWDD 11pts) vs St. John's Red Storm 1540 (WDLLL 4pts) → 53.7% home",
+        "PICK for correctness: HOME with 62.4% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-12T22:21:54.197Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "espn_401862844",
     "sport": "americanfootball",
     "sportKey": "football_college-football",
@@ -9615,10 +14244,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-09T14:59:33.535Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 2
+    },
+    "settledAt": "2026-12-12T22:21:57.677Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "fdorg_564785",
@@ -9795,10 +14427,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.691Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.677Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401875515",
@@ -9885,10 +14520,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.692Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 2
+    },
+    "settledAt": "2026-12-12T22:21:57.677Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401885599",
@@ -9975,10 +14613,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.692Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 6
+    },
+    "settledAt": "2026-12-12T22:21:57.677Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401883301",
@@ -10065,10 +14706,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.692Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.677Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "fdorg_558490",
@@ -10605,10 +15249,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.687Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 2,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.677Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401876376",
@@ -10695,10 +15342,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.687Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 1,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.677Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401876374",
@@ -10785,10 +15435,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.687Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.677Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401876373",
@@ -10875,10 +15528,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.688Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 2,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.677Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401876371",
@@ -10965,10 +15621,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.688Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 2
+    },
+    "settledAt": "2026-12-12T22:21:57.677Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401878921",
@@ -11055,10 +15714,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.689Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 3,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.677Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401878920",
@@ -11145,10 +15807,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.689Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 4,
+      "away": 2
+    },
+    "settledAt": "2026-12-12T22:21:57.677Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "openliga_83745",
@@ -11235,10 +15900,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-05T20:38:01.613Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 3,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.677Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401885027",
@@ -11325,10 +15993,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.686Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 3,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.677Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_tennis_187762_darwin_blanch_jan_kumstat",
@@ -11482,10 +16153,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.684Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.677Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401876670",
@@ -11572,10 +16246,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.684Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 2
+    },
+    "settledAt": "2026-12-12T22:21:57.677Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401938079",
@@ -12022,10 +16699,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.683Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 2,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.678Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401881729",
@@ -12112,10 +16792,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.684Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 4,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.678Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "nhl_2026020514",
@@ -12179,10 +16862,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-06T20:38:39.367Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 3,
+      "away": 5
+    },
+    "settledAt": "2026-12-12T22:21:57.678Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "nhl_2026020515",
@@ -12426,10 +17112,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.681Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 2
+    },
+    "settledAt": "2026-12-12T22:21:57.678Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401938994",
@@ -12763,10 +17452,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-09T14:59:33.534Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 3,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.678Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401875513",
@@ -12853,10 +17545,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.681Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 3,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.678Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "openliga_83268",
@@ -12943,10 +17638,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-05T20:38:01.613Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 2,
+      "away": 2
+    },
+    "settledAt": "2026-12-12T22:21:57.678Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "fdorg_560689",
@@ -13213,10 +17911,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-09T14:59:33.533Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 3,
+      "away": 3
+    },
+    "settledAt": "2026-12-12T22:21:57.678Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401878742",
@@ -13303,10 +18004,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.674Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 3,
+      "away": 3
+    },
+    "settledAt": "2026-12-12T22:21:57.678Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401882770",
@@ -13393,10 +18097,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.675Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 6
+    },
+    "settledAt": "2026-12-12T22:21:57.678Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401884705",
@@ -13483,10 +18190,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.675Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 2,
+      "away": 2
+    },
+    "settledAt": "2026-12-12T22:21:57.678Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401882288",
@@ -13573,10 +18283,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.675Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 2,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.678Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401878922",
@@ -13663,10 +18376,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.674Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 2,
+      "away": 2
+    },
+    "settledAt": "2026-12-12T22:21:57.678Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "fdorg_558492",
@@ -13843,10 +18559,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.671Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.678Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401938605",
@@ -13933,10 +18652,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.671Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 3,
+      "away": 3
+    },
+    "settledAt": "2026-12-12T22:21:57.678Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401885640",
@@ -14023,10 +18745,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.672Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 6,
+      "away": 2
+    },
+    "settledAt": "2026-12-12T22:21:57.678Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401885598",
@@ -14113,10 +18838,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.672Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 2
+    },
+    "settledAt": "2026-12-12T22:21:57.678Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401888024",
@@ -14203,10 +18931,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.672Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.678Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401885691",
@@ -14293,10 +19024,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.673Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.678Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401931575",
@@ -14383,10 +19117,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.673Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.678Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401896710",
@@ -14473,10 +19210,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-09T14:59:33.532Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.678Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401896710",
@@ -14563,10 +19303,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.671Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.678Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "fdorg_559596",
@@ -14743,10 +19486,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.669Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 2,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.679Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401899498",
@@ -14833,10 +19579,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.670Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.679Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "6ac3024a5314c92f52a8ff0871e3f161",
@@ -14990,10 +19739,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.668Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 2,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.679Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401888227",
@@ -15080,10 +19832,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.669Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 4
+    },
+    "settledAt": "2026-12-12T22:21:57.679Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401881727",
@@ -15170,10 +19925,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.669Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 3
+    },
+    "settledAt": "2026-12-12T22:21:57.679Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "openliga_84905",
@@ -15440,10 +20198,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-09T01:54:14.480Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 1,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.679Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401875516",
@@ -15530,10 +20291,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-09T14:59:33.531Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 1,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.679Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401896803",
@@ -15620,10 +20384,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-09T14:59:33.531Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 2
+    },
+    "settledAt": "2026-12-12T22:21:57.679Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401875516",
@@ -15710,10 +20477,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.666Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 1,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.679Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401885373",
@@ -15800,10 +20570,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.666Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 2,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.679Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401896803",
@@ -15890,10 +20663,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.667Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 2
+    },
+    "settledAt": "2026-12-12T22:21:57.679Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401930900",
@@ -16250,10 +21026,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.665Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 2,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.679Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401883093",
@@ -16340,10 +21119,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.665Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 2,
+      "away": 2
+    },
+    "settledAt": "2026-12-12T22:21:57.679Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "fdorg_562009",
@@ -17330,10 +22112,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-09T14:59:33.522Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 2
+    },
+    "settledAt": "2026-12-12T22:21:57.680Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401878744",
@@ -17420,10 +22205,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-09T14:59:33.522Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 3
+    },
+    "settledAt": "2026-12-12T22:21:57.680Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401878743",
@@ -17510,10 +22298,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-09T14:59:33.522Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.680Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401878313",
@@ -17600,10 +22391,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-09T14:59:33.523Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 2
+    },
+    "settledAt": "2026-12-12T22:21:57.680Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401878312",
@@ -17690,10 +22484,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-09T14:59:33.523Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.680Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401878310",
@@ -17780,10 +22577,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-09T14:59:33.524Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 3,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.680Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401896804",
@@ -17870,10 +22670,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-09T14:59:33.524Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 2,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.680Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "0d594423a19e2dcbf9fffa1110a1cb03",
@@ -18027,10 +22830,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-11T12:04:49.196Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 2,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.680Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401880704",
@@ -18117,10 +22923,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-11T12:04:49.197Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.680Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401880703",
@@ -18207,10 +23016,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-11T12:04:49.197Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 1,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.680Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401880068",
@@ -19105,10 +23917,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.644Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 2
+    },
+    "settledAt": "2026-12-12T22:21:57.680Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401878744",
@@ -19195,10 +24010,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.645Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 3
+    },
+    "settledAt": "2026-12-12T22:21:57.680Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401878743",
@@ -19285,10 +24103,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.645Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.680Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401880098",
@@ -19375,10 +24196,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.645Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 4,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.680Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401880097",
@@ -19465,10 +24289,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.646Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.680Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401880095",
@@ -19555,10 +24382,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.646Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.680Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401880092",
@@ -19645,10 +24475,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.647Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 3,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.680Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401880090",
@@ -19735,10 +24568,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.647Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 2,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.681Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401880089",
@@ -19825,10 +24661,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.647Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.681Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401878313",
@@ -19915,10 +24754,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.648Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 2
+    },
+    "settledAt": "2026-12-12T22:21:57.681Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401878312",
@@ -20005,10 +24847,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.648Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.681Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401878310",
@@ -20095,10 +24940,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.649Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 3,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.681Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401878923",
@@ -20185,10 +25033,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.649Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.681Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401896804",
@@ -20275,10 +25126,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.649Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 2,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.681Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401880706",
@@ -20365,10 +25219,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.650Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 2,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.681Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401880704",
@@ -20455,10 +25312,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.650Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.681Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401880703",
@@ -20545,10 +25405,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.651Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 1,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.681Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401880068",
@@ -22255,10 +27118,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-05T20:38:01.611Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 4,
+      "away": 2
+    },
+    "settledAt": "2026-12-12T22:21:57.681Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "openliga_83265",
@@ -22345,10 +27211,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-05T20:38:01.612Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 2,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.681Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "openliga_83270",
@@ -22615,10 +27484,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.642Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 4,
+      "away": 2
+    },
+    "settledAt": "2026-12-12T22:21:57.681Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401884703",
@@ -22705,10 +27577,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.642Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 4,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.681Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401884701",
@@ -22795,10 +27670,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.643Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 4
+    },
+    "settledAt": "2026-12-12T22:21:57.681Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401884708",
@@ -22885,10 +27763,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.643Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 2,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.681Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401900861",
@@ -22975,10 +27856,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.641Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 2,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.681Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "fdorg_558494",
@@ -23155,10 +28039,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.631Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.682Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401899496",
@@ -23245,10 +28132,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.632Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 2,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.682Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401899495",
@@ -23335,10 +28225,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.632Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.682Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401899493",
@@ -23425,10 +28318,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.633Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.682Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401925391",
@@ -24145,10 +29041,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.624Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 3,
+      "away": 3
+    },
+    "settledAt": "2026-12-12T22:21:57.682Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401888226",
@@ -24235,10 +29134,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.624Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 2
+    },
+    "settledAt": "2026-12-12T22:21:57.682Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401936057",
@@ -24325,10 +29227,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.625Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 4,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.682Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401883089",
@@ -24415,10 +29320,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.625Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 3,
+      "away": 3
+    },
+    "settledAt": "2026-12-12T22:21:57.682Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401876667",
@@ -24505,10 +29413,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.626Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 3,
+      "away": 3
+    },
+    "settledAt": "2026-12-12T22:21:57.682Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401876666",
@@ -24595,10 +29506,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.627Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 1,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.682Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401930877",
@@ -24775,10 +29689,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.623Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.682Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "fdorg_562004",
@@ -25135,10 +30052,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-11T12:04:49.190Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 2,
+      "away": 5
+    },
+    "settledAt": "2026-12-12T22:21:57.682Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401880062",
@@ -25225,10 +30145,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-11T12:04:49.190Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.682Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401880094",
@@ -25315,10 +30238,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.613Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 3
+    },
+    "settledAt": "2026-12-12T22:21:57.682Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401880093",
@@ -25405,10 +30331,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.614Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 3,
+      "away": 2
+    },
+    "settledAt": "2026-12-12T22:21:57.682Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401880091",
@@ -25495,10 +30424,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.614Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 1,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.682Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401880705",
@@ -25585,10 +30517,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.615Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 2,
+      "away": 5
+    },
+    "settledAt": "2026-12-12T22:21:57.682Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401881225",
@@ -25855,10 +30790,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.612Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 3,
+      "away": 2
+    },
+    "settledAt": "2026-12-12T22:21:57.682Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401930875",
@@ -26125,10 +31063,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-05T12:08:02.991Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 4,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.682Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "openliga_83749",
@@ -26305,10 +31246,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.609Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.683Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401885026",
@@ -26395,10 +31339,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.609Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 4,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.683Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401885023",
@@ -26485,10 +31432,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.610Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 4,
+      "away": 2
+    },
+    "settledAt": "2026-12-12T22:21:57.683Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401933616",
@@ -26575,10 +31525,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.608Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 3,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.683Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401888221",
@@ -26665,10 +31618,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.607Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.683Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401913222",
@@ -26755,10 +31711,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.607Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.683Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401892124",
@@ -26845,10 +31804,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.606Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 2,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.683Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401877496",
@@ -27115,10 +32077,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.604Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.683Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401913223",
@@ -27205,10 +32170,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T05:56:20.605Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 1,
+      "away": 0
+    },
+    "settledAt": "2026-12-12T22:21:57.683Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401877495",
@@ -32561,10 +37529,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-11T12:04:49.149Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 3,
+      "away": 1
+    },
+    "settledAt": "2026-12-12T22:21:57.684Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401930902",
