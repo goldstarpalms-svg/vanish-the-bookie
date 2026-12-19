@@ -1608,6 +1608,96 @@
     "scoreSource": null
   },
   {
+    "id": "espn_401900903",
+    "sport": "football",
+    "sportKey": "soccer_ksa.1",
+    "league": "Saudi Pro League",
+    "home": {
+      "name": "Al Ittihad",
+      "short": "AI",
+      "initials": "AI",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Al Shabab",
+      "short": "AS",
+      "initials": "AS",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-21T17:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.48102641616006014,
+      "label": "Al Ittihad to win",
+      "fairOdds": 2.0788879080338343
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.48102641616006014,
+      "draw": 0.25797148753192645,
+      "away": 0.2610020963080134
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1566",
+        "awayElo": "1572",
+        "homeForm": "WWWDD",
+        "awayForm": "WWDLL",
+        "homeFormPoints": 11,
+        "awayFormPoints": 7,
+        "homeXG": "1.43",
+        "awayXG": "1.17",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.48102641616006014,
+        "draw": 0.25797148753192645,
+        "away": 0.2610020963080134
+      },
+      "expected": {
+        "homeGoals": "1.43",
+        "awayGoals": "1.17",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.524816740699597
+      },
+      "pick": "home",
+      "confidence": 0.4285950955805499,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Al Ittihad 1566 vs Al Shabab 1572 → 49.1% home",
+        "FORM last 5: Al Ittihad WWWDD 11pts (GF 1.6 GA 1.3) vs Al Shabab WWDLL 7pts → Form gives 27% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.43 - 1.17 → Poisson H42.9% D26.1% A31.0%",
+        "CORRECT PICK: HOME with 42.9% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-19T06:22:51.261Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "espn_401874407",
     "sport": "americanfootball",
     "sportKey": "football_college-football",
@@ -1669,6 +1759,96 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-14T17:35:15.082Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401900900",
+    "sport": "football",
+    "sportKey": "soccer_ksa.1",
+    "league": "Saudi Pro League",
+    "home": {
+      "name": "Al Riyadh",
+      "short": "AR",
+      "initials": "AR",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Al Hilal",
+      "short": "AH",
+      "initials": "AH",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-21T14:45Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.47446697248119385,
+      "label": "Al Riyadh to win",
+      "fairOdds": 2.1076282607629477
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.47446697248119385,
+      "draw": 0.2578985189374995,
+      "away": 0.26763450858130666
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1464",
+        "awayElo": "1465",
+        "homeForm": "WWWDL",
+        "awayForm": "WWWDL",
+        "homeFormPoints": 10,
+        "awayFormPoints": 10,
+        "homeXG": "1.43",
+        "awayXG": "1.17",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.47446697248119385,
+        "draw": 0.2578985189374995,
+        "away": 0.26763450858130666
+      },
+      "expected": {
+        "homeGoals": "1.43",
+        "awayGoals": "1.17",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5246345905604725
+      },
+      "pick": "home",
+      "confidence": 0.4298552942770568,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Al Riyadh 1464 vs Al Hilal 1465 → 49.9% home",
+        "FORM last 5: Al Riyadh WWWDL 10pts (GF 1.3 GA 1.0) vs Al Hilal WWWDL 10pts → Form gives 0% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.43 - 1.17 → Poisson H43.0% D26.1% A30.9%",
+        "CORRECT PICK: HOME with 43.0% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-19T06:22:51.260Z",
     "status": "pending",
     "result": null,
     "settledAt": null,
@@ -4629,6 +4809,73 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-14T17:35:15.077Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "2478ce810c69ebc65d9d6bfaca0d8d1c",
+    "sport": "icehockey",
+    "sportKey": "icehockey_liiga",
+    "league": "Liiga",
+    "home": {
+      "name": "Jokerit",
+      "short": "J",
+      "initials": "J",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "SaiPa",
+      "short": "S",
+      "initials": "S",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-20T13:00:00Z",
+    "pick": {
+      "side": "away",
+      "probability": 0.5075777508457298,
+      "label": "SaiPa to win",
+      "fairOdds": 1.97
+    },
+    "probabilities": {
+      "home": 0.40703517587939697,
+      "away": 0.5929648241206029
+    },
+    "independentProbabilities": {
+      "home": 0.4924222491542703,
+      "away": 0.5075777508457298
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1518,
+        "awayElo": 1452,
+        "homeForm": "WWWWD",
+        "awayForm": "WWDLL"
+      },
+      "probabilities": {
+        "home": 0.4924222491542703,
+        "away": 0.5075777508457298
+      },
+      "expected": {
+        "winProb": "0.492",
+        "homeElo": 1518,
+        "awayElo": 1452
+      },
+      "pick": "away",
+      "confidence": 0.5075777508457298,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Jokerit 1518 (WWWWD 13pts) vs SaiPa 1452 (WWDLL 7pts) → 59.4% home",
+        "PICK for correctness: AWAY with 50.8% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form) + Market + Worldwide",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-19T06:22:48.793Z",
     "status": "pending",
     "result": null,
     "settledAt": null,
@@ -26688,10 +26935,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-16T06:59:46.111Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 3
+    },
+    "settledAt": "2026-12-19T06:22:54.778Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401877501",
@@ -26778,10 +27028,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-17T06:07:34.309Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 1,
+      "away": 0
+    },
+    "settledAt": "2026-12-19T06:22:54.778Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401877498",
@@ -26868,10 +27121,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-17T06:07:34.309Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 5,
+      "away": 1
+    },
+    "settledAt": "2026-12-19T06:22:54.778Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401892121",
@@ -26958,10 +27214,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-18T02:26:49.316Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 3
+    },
+    "settledAt": "2026-12-19T06:22:54.778Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401877501",
@@ -27048,10 +27307,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-18T02:26:49.316Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 1,
+      "away": 0
+    },
+    "settledAt": "2026-12-19T06:22:54.778Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401877498",
@@ -27138,10 +27400,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-18T02:26:49.317Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 5,
+      "away": 1
+    },
+    "settledAt": "2026-12-19T06:22:54.778Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "nhl_2026020566",
@@ -27205,10 +27470,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T22:21:54.242Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 2,
+      "away": 3
+    },
+    "settledAt": "2026-12-19T06:22:54.778Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401892960",
@@ -27272,10 +27540,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-18T16:19:46.280Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 2,
+      "away": 3
+    },
+    "settledAt": "2026-12-19T06:22:54.778Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "nhl_2026020565",
@@ -27339,10 +27610,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T22:21:54.242Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 3,
+      "away": 4
+    },
+    "settledAt": "2026-12-19T06:22:54.778Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401938809",
@@ -27429,10 +27703,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-15T14:02:36.924Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 1,
+      "away": 0
+    },
+    "settledAt": "2026-12-19T06:22:54.778Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401938809",
@@ -27519,10 +27796,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-18T02:26:49.315Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 1,
+      "away": 0
+    },
+    "settledAt": "2026-12-19T06:22:54.778Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401944637",
@@ -27609,10 +27889,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-18T02:26:49.315Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 2,
+      "away": 4
+    },
+    "settledAt": "2026-12-19T06:22:54.778Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401892959",
@@ -27676,10 +27959,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-18T16:19:46.280Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 3,
+      "away": 4
+    },
+    "settledAt": "2026-12-19T06:22:54.778Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "nhl_2026020564",
@@ -27743,10 +28029,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T22:21:54.242Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 3,
+      "away": 2
+    },
+    "settledAt": "2026-12-19T06:22:54.778Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401874295",
@@ -27877,10 +28166,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-18T16:19:46.277Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 117,
+      "away": 106
+    },
+    "settledAt": "2026-12-19T06:22:54.779Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401910140",
@@ -27944,10 +28236,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-18T16:19:46.278Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 104,
+      "away": 131
+    },
+    "settledAt": "2026-12-19T06:22:54.779Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401910141",
@@ -28011,10 +28306,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-18T16:19:46.278Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 113,
+      "away": 119
+    },
+    "settledAt": "2026-12-19T06:22:54.779Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401910142",
@@ -28078,10 +28376,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-18T16:19:46.278Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 116,
+      "away": 131
+    },
+    "settledAt": "2026-12-19T06:22:54.779Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401910143",
@@ -28145,10 +28446,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-18T16:19:46.278Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 112,
+      "away": 123
+    },
+    "settledAt": "2026-12-19T06:22:54.779Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401910144",
@@ -28212,10 +28516,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-18T16:19:46.278Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 107,
+      "away": 111
+    },
+    "settledAt": "2026-12-19T06:22:54.779Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401892958",
@@ -28279,10 +28586,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-18T16:19:46.278Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 3,
+      "away": 2
+    },
+    "settledAt": "2026-12-19T06:22:54.779Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401920419",
@@ -28480,10 +28790,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-18T16:19:46.277Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 144,
+      "away": 129
+    },
+    "settledAt": "2026-12-19T06:22:54.779Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401910137",
@@ -28547,10 +28860,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-18T16:19:46.277Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 97,
+      "away": 101
+    },
+    "settledAt": "2026-12-19T06:22:54.779Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401910138",
@@ -28614,10 +28930,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-18T16:19:46.277Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 118,
+      "away": 109
+    },
+    "settledAt": "2026-12-19T06:22:54.779Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401892954",
@@ -28681,10 +29000,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-18T16:19:46.277Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 4,
+      "away": 3
+    },
+    "settledAt": "2026-12-19T06:22:54.779Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "nhl_2026020561",
@@ -28748,10 +29070,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T22:21:54.242Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 5
+    },
+    "settledAt": "2026-12-19T06:22:54.779Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "nhl_2026020562",
@@ -28815,10 +29140,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T22:21:54.242Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 5,
+      "away": 2
+    },
+    "settledAt": "2026-12-19T06:22:54.779Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "nhl_2026020563",
@@ -28882,10 +29210,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-12T22:21:54.242Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 5,
+      "away": 4
+    },
+    "settledAt": "2026-12-19T06:22:54.779Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401910133",
@@ -28949,10 +29280,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-18T16:19:46.276Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 121,
+      "away": 109
+    },
+    "settledAt": "2026-12-19T06:22:54.779Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401910135",
@@ -29016,10 +29350,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-18T16:19:46.276Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 108,
+      "away": 105
+    },
+    "settledAt": "2026-12-19T06:22:54.779Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401910139",
@@ -29083,10 +29420,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-18T16:19:46.276Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 115,
+      "away": 112
+    },
+    "settledAt": "2026-12-19T06:22:54.779Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401892955",
@@ -29150,10 +29490,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-18T16:19:46.276Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 5
+    },
+    "settledAt": "2026-12-19T06:22:54.779Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401892956",
@@ -29217,10 +29560,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-18T16:19:46.276Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 5,
+      "away": 2
+    },
+    "settledAt": "2026-12-19T06:22:54.779Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401892957",
@@ -29284,10 +29630,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-18T16:19:46.277Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 5,
+      "away": 4
+    },
+    "settledAt": "2026-12-19T06:22:54.779Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401911353",
