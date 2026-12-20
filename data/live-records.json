@@ -2782,6 +2782,96 @@
     "scoreSource": null
   },
   {
+    "id": "espn_401880833",
+    "sport": "football",
+    "sportKey": "soccer_eng.3",
+    "league": "EFL League One",
+    "home": {
+      "name": "Mansfield Town",
+      "short": "MT",
+      "initials": "MT",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Leyton Orient",
+      "short": "LO",
+      "initials": "LO",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-22T19:45Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.4720669724811939,
+      "label": "Mansfield Town to win",
+      "fairOdds": 2.1183434942376484
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4720669724811939,
+      "draw": 0.25789851893749943,
+      "away": 0.2700345085813067
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1441",
+        "awayElo": "1442",
+        "homeForm": "WWLLL",
+        "awayForm": "WWDLL",
+        "homeFormPoints": 6,
+        "awayFormPoints": 7,
+        "homeXG": "1.43",
+        "awayXG": "1.17",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.4720669724811939,
+        "draw": 0.25789851893749943,
+        "away": 0.2700345085813067
+      },
+      "expected": {
+        "homeGoals": "1.43",
+        "awayGoals": "1.17",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5246345905604725
+      },
+      "pick": "home",
+      "confidence": 0.4298552942770568,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Mansfield Town 1441 vs Leyton Orient 1442 → 49.9% home",
+        "FORM last 5: Mansfield Town WWLLL 6pts (GF 1.6 GA 1.3) vs Leyton Orient WWDLL 7pts → Form gives -7% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.43 - 1.17 → Poisson H43.0% D26.1% A30.9%",
+        "CORRECT PICK: HOME with 43.0% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-20T06:30:18.199Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "fdorg_567384",
     "sport": "football",
     "sportKey": "soccer_ppl",
@@ -15988,10 +16078,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-14T01:58:29.427Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 2
+    },
+    "settledAt": "2026-12-20T06:30:23.497Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401892969",
@@ -16055,10 +16148,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-19T18:30:38.196Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 2
+    },
+    "settledAt": "2026-12-20T06:30:23.497Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401921677",
@@ -16212,10 +16308,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-19T00:37:43.879Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 4,
+      "away": 0
+    },
+    "settledAt": "2026-12-20T06:30:23.497Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401915248",
@@ -16369,10 +16468,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-19T18:30:38.196Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 106,
+      "away": 114
+    },
+    "settledAt": "2026-12-20T06:30:23.497Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401943428",
@@ -16660,10 +16762,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-16T06:59:46.137Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 34,
+      "away": 28
+    },
+    "settledAt": "2026-12-20T06:30:23.498Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401935635",
@@ -16794,10 +16899,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-19T18:30:38.188Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 128,
+      "away": 107
+    },
+    "settledAt": "2026-12-20T06:30:23.498Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401874298",
@@ -16928,10 +17036,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-14T01:58:29.427Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 5
+    },
+    "settledAt": "2026-12-20T06:30:23.498Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "nhl_2026020571",
@@ -16995,10 +17106,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-14T01:58:29.427Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 2,
+      "away": 5
+    },
+    "settledAt": "2026-12-20T06:30:23.498Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "nhl_2026020572",
@@ -17062,10 +17176,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-14T01:58:29.427Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 6,
+      "away": 5
+    },
+    "settledAt": "2026-12-20T06:30:23.498Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "nhl_2026020573",
@@ -17196,10 +17313,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-14T01:58:29.427Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 4,
+      "away": 2
+    },
+    "settledAt": "2026-12-20T06:30:23.498Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401942478",
@@ -17353,10 +17473,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-19T18:30:38.186Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 99,
+      "away": 91
+    },
+    "settledAt": "2026-12-20T06:30:23.498Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401892964",
@@ -17420,10 +17543,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-19T18:30:38.186Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 5
+    },
+    "settledAt": "2026-12-20T06:30:23.498Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401892965",
@@ -17487,10 +17613,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-19T18:30:38.186Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 2,
+      "away": 5
+    },
+    "settledAt": "2026-12-20T06:30:23.498Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401892966",
@@ -17554,10 +17683,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-19T18:30:38.187Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 6,
+      "away": 5
+    },
+    "settledAt": "2026-12-20T06:30:23.498Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401892967",
@@ -17621,10 +17753,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-19T18:30:38.187Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 3,
+      "away": 4
+    },
+    "settledAt": "2026-12-20T06:30:23.498Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401892968",
@@ -17688,10 +17823,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-19T18:30:38.187Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 4,
+      "away": 2
+    },
+    "settledAt": "2026-12-20T06:30:23.498Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401918964",
@@ -18069,10 +18207,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-19T18:30:38.185Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 108,
+      "away": 119
+    },
+    "settledAt": "2026-12-20T06:30:23.499Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401873125",
