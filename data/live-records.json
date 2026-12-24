@@ -3001,6 +3001,96 @@
     "scoreSource": null
   },
   {
+    "id": "fdorg_560714",
+    "sport": "football",
+    "sportKey": "soccer_pl",
+    "league": "Premier League",
+    "home": {
+      "name": "Aston Villa FC",
+      "short": "AVF",
+      "initials": "AV",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Liverpool FC",
+      "short": "LF",
+      "initials": "LF",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T20:15:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.452620899656043,
+      "label": "Aston Villa FC to win",
+      "fairOdds": 2.2093544526112754
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.452620899656043,
+      "draw": 0.25858621034950696,
+      "away": 0.28879288999445
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1561",
+        "awayElo": "1614",
+        "homeForm": "LWWWL",
+        "awayForm": "WLDLD",
+        "homeFormPoints": 9,
+        "awayFormPoints": 5,
+        "homeXG": "1.40",
+        "awayXG": "1.20",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.452620899656043,
+        "draw": 0.25858621034950696,
+        "away": 0.28879288999445
+      },
+      "expected": {
+        "homeGoals": "1.40",
+        "awayGoals": "1.20",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5263485323954932
+      },
+      "pick": "home",
+      "confidence": 0.41677310346612234,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Aston Villa FC 1561 vs Liverpool FC 1614 → 42.4% home",
+        "FORM last 5: Aston Villa FC LWWWL 9pts (GF 1.0 GA 0.8) vs Liverpool FC WLDLD 5pts → Form gives 27% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.40 - 1.20 → Poisson H41.7% D26.2% A32.1%",
+        "CORRECT PICK: HOME with 41.7% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-24T11:37:44.131Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "fdorg_560713",
     "sport": "football",
     "sportKey": "soccer_pl",
@@ -7770,6 +7860,96 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-21T02:15:41.631Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401885351",
+    "sport": "football",
+    "sportKey": "soccer_por.1",
+    "league": "Primeira Liga",
+    "home": {
+      "name": "Santa Clara",
+      "short": "SC",
+      "initials": "SC",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Estrela",
+      "short": "E",
+      "initials": "E",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-27T15:30Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.47123364246500865,
+      "label": "Santa Clara to win",
+      "fairOdds": 2.1220895748636086
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.47123364246500865,
+      "draw": 0.25845365854419,
+      "away": 0.27031269899080135
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1428",
+        "awayElo": "1470",
+        "homeForm": "WWWWD",
+        "awayForm": "WDLLL",
+        "homeFormPoints": 13,
+        "awayFormPoints": 4,
+        "homeXG": "1.41",
+        "awayXG": "1.19",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.47123364246500865,
+        "draw": 0.25845365854419,
+        "away": 0.27031269899080135
+      },
+      "expected": {
+        "homeGoals": "1.41",
+        "awayGoals": "1.19",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5260186462696818
+      },
+      "pick": "home",
+      "confidence": 0.4195409800493994,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Santa Clara 1428 vs Estrela 1470 → 44.0% home",
+        "FORM last 5: Santa Clara WWWWD 13pts (GF 1.3 GA 1.0) vs Estrela WDLLL 4pts → Form gives 60% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.41 - 1.19 → Poisson H42.0% D26.2% A31.8%",
+        "CORRECT PICK: HOME with 42.0% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-24T11:37:44.107Z",
     "status": "pending",
     "result": null,
     "settledAt": null,
@@ -15588,6 +15768,140 @@
     "scoreSource": null
   },
   {
+    "id": "espn_401874416",
+    "sport": "americanfootball",
+    "sportKey": "football_college-football",
+    "league": "NCAA Football",
+    "home": {
+      "name": "UNLV Rebels",
+      "short": "UR",
+      "initials": "UR",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "San Diego State Aztecs",
+      "short": "SDS",
+      "initials": "SD",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-25T00:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6560768996878819,
+      "label": "UNLV Rebels to win",
+      "fairOdds": 1.5242115679971877
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6560768996878819,
+      "away": 0.34392310031211815
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1522,
+        "awayElo": 1425,
+        "homeForm": "WWDLL",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.6560768996878819,
+        "away": 0.34392310031211815
+      },
+      "expected": {
+        "winProb": "0.656",
+        "homeElo": 1522,
+        "awayElo": 1425
+      },
+      "pick": "home",
+      "confidence": 0.6560768996878819,
+      "explanation": [
+        "ACCURACY FOCUS: Elo UNLV Rebels 1522 (WWDLL 7pts) vs San Diego State Aztecs 1425 (WWWDL 10pts) → 63.6% home",
+        "PICK for correctness: HOME with 65.6% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-24T11:37:44.073Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401874415",
+    "sport": "americanfootball",
+    "sportKey": "football_college-football",
+    "league": "NCAA Football",
+    "home": {
+      "name": "Tulane Green Wave",
+      "short": "TGW",
+      "initials": "TG",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Wyoming Cowboys",
+      "short": "WC",
+      "initials": "WC",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-24T19:30Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6947234452889514,
+      "label": "Tulane Green Wave to win",
+      "fairOdds": 1.4394216961888728
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6947234452889514,
+      "away": 0.30527655471104864
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1521,
+        "awayElo": 1420,
+        "homeForm": "WWLLL",
+        "awayForm": "WDLLL"
+      },
+      "probabilities": {
+        "home": 0.6947234452889514,
+        "away": 0.30527655471104864
+      },
+      "expected": {
+        "winProb": "0.695",
+        "homeElo": 1521,
+        "awayElo": 1420
+      },
+      "pick": "home",
+      "confidence": 0.6947234452889514,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Tulane Green Wave 1521 (WWLLL 6pts) vs Wyoming Cowboys 1420 (WDLLL 4pts) → 64.1% home",
+        "PICK for correctness: HOME with 69.5% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-24T11:37:44.072Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "espn_401910186",
     "sport": "basketball",
     "sportKey": "basketball_nba",
@@ -15649,10 +15963,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-23T17:55:50.842Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 114,
+      "away": 109
+    },
+    "settledAt": "2026-12-24T11:37:47.548Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401910184",
@@ -15716,10 +16033,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-23T17:55:50.842Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 110,
+      "away": 132
+    },
+    "settledAt": "2026-12-24T11:37:47.548Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401910185",
@@ -15783,10 +16103,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-23T17:55:50.842Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 111,
+      "away": 117
+    },
+    "settledAt": "2026-12-24T11:37:47.548Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401874414",
@@ -15917,10 +16240,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-23T17:55:50.842Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 82,
+      "away": 111
+    },
+    "settledAt": "2026-12-24T11:37:47.549Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401942563",
@@ -16007,10 +16333,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-23T02:30:26.777Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 2
+    },
+    "settledAt": "2026-12-24T11:37:47.549Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401910180",
@@ -16074,10 +16403,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-23T17:55:50.841Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 141,
+      "away": 104
+    },
+    "settledAt": "2026-12-24T11:37:47.549Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401910181",
@@ -16141,10 +16473,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-23T17:55:50.841Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 96,
+      "away": 104
+    },
+    "settledAt": "2026-12-24T11:37:47.549Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401910182",
@@ -16208,10 +16543,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-23T17:55:50.841Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 98,
+      "away": 108
+    },
+    "settledAt": "2026-12-24T11:37:47.549Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401920577",
@@ -81788,10 +82126,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-16T06:59:46.078Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 1,
+      "away": 0
+    },
+    "settledAt": "2026-12-24T11:37:47.555Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401892943",
@@ -174897,10 +175238,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-06T02:23:44.306Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 1,
+      "away": 0
+    },
+    "settledAt": "2026-12-24T11:37:47.560Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401937100",
