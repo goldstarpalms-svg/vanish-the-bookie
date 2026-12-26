@@ -3357,6 +3357,276 @@
     "scoreSource": null
   },
   {
+    "id": "espn_401900843",
+    "sport": "football",
+    "sportKey": "soccer_ksa.1",
+    "league": "Saudi Pro League",
+    "home": {
+      "name": "Al Ittihad",
+      "short": "AI",
+      "initials": "AI",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Al Taawoun",
+      "short": "AT",
+      "initials": "AT",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-31T17:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5734189488758806,
+      "label": "Al Ittihad to win",
+      "fairOdds": 1.7439256270836194
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5734189488758806,
+      "draw": 0.25176952563114885,
+      "away": 0.17481152549297055
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1566",
+        "awayElo": "1520",
+        "homeForm": "WWWDD",
+        "awayForm": "WDLLL",
+        "homeFormPoints": 11,
+        "awayFormPoints": 4,
+        "homeXG": "1.57",
+        "awayXG": "1.03",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.5734189488758806,
+        "draw": 0.25176952563114885,
+        "away": 0.17481152549297055
+      },
+      "expected": {
+        "homeGoals": "1.57",
+        "awayGoals": "1.03",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5090841513027946
+      },
+      "pick": "home",
+      "confidence": 0.49910626850730094,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Al Ittihad 1566 vs Al Taawoun 1520 → 56.6% home",
+        "FORM last 5: Al Ittihad WWWDD 11pts (GF 1.6 GA 1.3) vs Al Taawoun WDLLL 4pts → Form gives 47% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.57 - 1.03 → Poisson H49.9% D25.3% A24.8%",
+        "CORRECT PICK: HOME with 49.9% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-26T07:24:31.815Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401900842",
+    "sport": "football",
+    "sportKey": "soccer_ksa.1",
+    "league": "Saudi Pro League",
+    "home": {
+      "name": "Al Kholood",
+      "short": "AK",
+      "initials": "AK",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Al Hazem",
+      "short": "AH",
+      "initials": "AH",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-31T15:10Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.37768324066040493,
+      "label": "Al Kholood to win",
+      "fairOdds": 2.647721403394632
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.37768324066040493,
+      "draw": 0.2596767531014576,
+      "away": 0.36264000623813747
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1445",
+        "awayElo": "1516",
+        "homeForm": "WWWDL",
+        "awayForm": "WWWDD",
+        "homeFormPoints": 10,
+        "awayFormPoints": 11,
+        "homeXG": "1.28",
+        "awayXG": "1.32",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.37768324066040493,
+        "draw": 0.2596767531014576,
+        "away": 0.36264000623813747
+      },
+      "expected": {
+        "homeGoals": "1.28",
+        "awayGoals": "1.32",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.529054051176267
+      },
+      "pick": "away",
+      "confidence": 0.3792950463873346,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Al Kholood 1445 vs Al Hazem 1516 → 39.9% home",
+        "FORM last 5: Al Kholood WWWDL 10pts (GF 1.0 GA 1.6) vs Al Hazem WWWDD 11pts → Form gives -7% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.28 - 1.32 → Poisson H35.7% D26.4% A37.9%",
+        "CORRECT PICK: AWAY with 37.9% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-26T07:24:31.815Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401900844",
+    "sport": "football",
+    "sportKey": "soccer_ksa.1",
+    "league": "Saudi Pro League",
+    "home": {
+      "name": "Al Ettifaq",
+      "short": "AE",
+      "initials": "AE",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Al Fayha",
+      "short": "AF",
+      "initials": "AF",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-31T13:10Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.378741175974163,
+      "label": "Al Ettifaq to win",
+      "fairOdds": 2.6403255400680754
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.378741175974163,
+      "draw": 0.25970118243219614,
+      "away": 0.36155764159364084
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1533",
+        "awayElo": "1594",
+        "homeForm": "WWDLL",
+        "awayForm": "WWWDL",
+        "homeFormPoints": 7,
+        "awayFormPoints": 10,
+        "homeXG": "1.28",
+        "awayXG": "1.32",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.378741175974163,
+        "draw": 0.25970118243219614,
+        "away": 0.36155764159364084
+      },
+      "expected": {
+        "homeGoals": "1.28",
+        "awayGoals": "1.32",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5291144837517068
+      },
+      "pick": "away",
+      "confidence": 0.3768416208284441,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Al Ettifaq 1533 vs Al Fayha 1594 → 41.3% home",
+        "FORM last 5: Al Ettifaq WWDLL 7pts (GF 1.0 GA 1.6) vs Al Fayha WWWDL 10pts → Form gives -20% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.28 - 1.32 → Poisson H35.9% D26.4% A37.7%",
+        "CORRECT PICK: AWAY with 37.7% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-26T07:24:31.814Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "nhl_2026020641",
     "sport": "icehockey",
     "sportKey": "icehockey_nhl",
@@ -9878,6 +10148,73 @@
     "scoreSource": null
   },
   {
+    "id": "espn_401874422",
+    "sport": "americanfootball",
+    "sportKey": "football_college-football",
+    "league": "NCAA Football",
+    "home": {
+      "name": "UCF Knights",
+      "short": "UK",
+      "initials": "UK",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Minnesota Golden Gophers",
+      "short": "MGG",
+      "initials": "MG",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-27T00:30Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.7547570893165466,
+      "label": "UCF Knights to win",
+      "fairOdds": 1.324929588810524
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.7547570893165466,
+      "away": 0.24524291068345339
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1582,
+        "awayElo": 1405,
+        "homeForm": "WWDLL",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.7547570893165466,
+        "away": 0.24524291068345339
+      },
+      "expected": {
+        "winProb": "0.755",
+        "homeElo": 1582,
+        "awayElo": 1405
+      },
+      "pick": "home",
+      "confidence": 0.7547570893165466,
+      "explanation": [
+        "ACCURACY FOCUS: Elo UCF Knights 1582 (WWDLL 7pts) vs Minnesota Golden Gophers 1405 (WWWDL 10pts) → 73.5% home",
+        "PICK for correctness: HOME with 75.5% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-26T07:24:31.793Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "nhl_2026020602",
     "sport": "icehockey",
     "sportKey": "icehockey_nhl",
@@ -10816,6 +11153,73 @@
     "scoreSource": null
   },
   {
+    "id": "espn_401874420",
+    "sport": "americanfootball",
+    "sportKey": "football_college-football",
+    "league": "NCAA Football",
+    "home": {
+      "name": "Central Michigan Chippewas",
+      "short": "CMC",
+      "initials": "CM",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Marshall Thundering Herd",
+      "short": "MTH",
+      "initials": "MT",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-26T22:30Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.4268631798468569,
+      "label": "Central Michigan Chippewas to win",
+      "fairOdds": 2.3426710178159755
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4268631798468569,
+      "away": 0.573136820153143
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1479,
+        "awayElo": 1559,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.4268631798468569,
+        "away": 0.573136820153143
+      },
+      "expected": {
+        "winProb": "0.427",
+        "homeElo": 1479,
+        "awayElo": 1559
+      },
+      "pick": "away",
+      "confidence": 0.573136820153143,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Central Michigan Chippewas 1479 (WWWWD 13pts) vs Marshall Thundering Herd 1559 (WWWWD 13pts) → 38.7% home",
+        "PICK for correctness: AWAY with 57.3% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-26T07:24:31.791Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "espn_401873145",
     "sport": "americanfootball",
     "sportKey": "football_nfl",
@@ -10877,6 +11281,73 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-23T10:17:54.179Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401874419",
+    "sport": "americanfootball",
+    "sportKey": "football_college-football",
+    "league": "NCAA Football",
+    "home": {
+      "name": "North Carolina Tar Heels",
+      "short": "NCT",
+      "initials": "NC",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Illinois Fighting Illini",
+      "short": "IFI",
+      "initials": "IF",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-26T20:30Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5658152030692333,
+      "label": "North Carolina Tar Heels to win",
+      "fairOdds": 1.7673614893618186
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5658152030692333,
+      "away": 0.4341847969307667
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1570,
+        "awayElo": 1524,
+        "homeForm": "WDLLL",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.5658152030692333,
+        "away": 0.4341847969307667
+      },
+      "expected": {
+        "winProb": "0.566",
+        "homeElo": 1570,
+        "awayElo": 1524
+      },
+      "pick": "home",
+      "confidence": 0.5658152030692333,
+      "explanation": [
+        "ACCURACY FOCUS: Elo North Carolina Tar Heels 1570 (WDLLL 4pts) vs Illinois Fighting Illini 1524 (WWWDL 10pts) → 56.6% home",
+        "PICK for correctness: HOME with 56.6% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-26T07:24:31.791Z",
     "status": "pending",
     "result": null,
     "settledAt": null,
@@ -11237,6 +11708,73 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-26T01:16:18.651Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401874418",
+    "sport": "americanfootball",
+    "sportKey": "football_college-football",
+    "league": "NCAA Football",
+    "home": {
+      "name": "Pittsburgh Panthers",
+      "short": "PP",
+      "initials": "PP",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "James Madison Dukes",
+      "short": "JMD",
+      "initials": "JM",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-26T19:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.4587032768775454,
+      "label": "Pittsburgh Panthers to win",
+      "fairOdds": 2.1800585485395567
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4587032768775454,
+      "away": 0.5412967231224546
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1407,
+        "awayElo": 1493,
+        "homeForm": "WWWWD",
+        "awayForm": "WWDLL"
+      },
+      "probabilities": {
+        "home": 0.4587032768775454,
+        "away": 0.5412967231224546
+      },
+      "expected": {
+        "winProb": "0.459",
+        "homeElo": 1407,
+        "awayElo": 1493
+      },
+      "pick": "away",
+      "confidence": 0.5412967231224546,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Pittsburgh Panthers 1407 (WWWWD 13pts) vs James Madison Dukes 1493 (WWDLL 7pts) → 37.9% home",
+        "PICK for correctness: AWAY with 54.1% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-26T07:24:31.789Z",
     "status": "pending",
     "result": null,
     "settledAt": null,
@@ -11867,6 +12405,73 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-26T01:16:18.649Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401874417",
+    "sport": "americanfootball",
+    "sportKey": "football_college-football",
+    "league": "NCAA Football",
+    "home": {
+      "name": "Northwestern Wildcats",
+      "short": "NW",
+      "initials": "NW",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Virginia Cavaliers",
+      "short": "VC",
+      "initials": "VC",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-26T17:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6380137657693437,
+      "label": "Northwestern Wildcats to win",
+      "fairOdds": 1.5673643009789267
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6380137657693437,
+      "away": 0.36198623423065635
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1538,
+        "awayElo": 1469,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.6380137657693437,
+        "away": 0.36198623423065635
+      },
+      "expected": {
+        "winProb": "0.638",
+        "homeElo": 1538,
+        "awayElo": 1469
+      },
+      "pick": "home",
+      "confidence": 0.6380137657693437,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Northwestern Wildcats 1538 (WWWWD 13pts) vs Virginia Cavaliers 1469 (WWWWD 13pts) → 59.8% home",
+        "PICK for correctness: HOME with 63.8% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-26T07:24:31.787Z",
     "status": "pending",
     "result": null,
     "settledAt": null,
@@ -22550,10 +23155,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-24T18:51:44.701Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 108,
+      "away": 116
+    },
+    "settledAt": "2026-12-26T07:24:36.053Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401873143",
@@ -22617,10 +23225,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-23T10:17:54.130Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 20,
+      "away": 13
+    },
+    "settledAt": "2026-12-26T07:24:36.053Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401909100",
@@ -22684,10 +23295,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-24T18:51:44.700Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 107,
+      "away": 114
+    },
+    "settledAt": "2026-12-26T07:24:36.053Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401909099",
