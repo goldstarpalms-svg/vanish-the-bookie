@@ -2093,6 +2093,97 @@
     "scoreSource": null
   },
   {
+    "id": "e9d73ea3cd4e994f45882e047a5b1223",
+    "sport": "football",
+    "sportKey": "soccer_fa_cup",
+    "league": "FA Cup",
+    "home": {
+      "name": "Crewe Alexandra",
+      "short": "CA",
+      "initials": "CA",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Notts County FC",
+      "short": "NCF",
+      "initials": "NC",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-09T15:00:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.4036797427259686,
+      "label": "Crewe Alexandra to win",
+      "fairOdds": 2.48
+    },
+    "probabilities": {
+      "home": 0.27839785955314184,
+      "draw": 0.24788850508156463,
+      "away": 0.47371363536529365
+    },
+    "independentProbabilities": {
+      "home": 0.4036797427259686,
+      "draw": 0.2566675740852554,
+      "away": 0.33965268318877595
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1436",
+        "awayElo": "1589",
+        "homeForm": "WWWDD",
+        "awayForm": "WWWWD",
+        "homeFormPoints": 11,
+        "awayFormPoints": 13,
+        "homeXG": "1.47",
+        "awayXG": "1.13",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": false,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.4036797427259686,
+        "draw": 0.2566675740852554,
+        "away": 0.33965268318877595
+      },
+      "expected": {
+        "homeGoals": "1.47",
+        "awayGoals": "1.13",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5215513808238743
+      },
+      "pick": "home",
+      "confidence": 0.44832080866857543,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Crewe Alexandra 1436 vs Notts County FC 1589 → 29.3% home",
+        "FORM last 5: Crewe Alexandra WWWDD 11pts (GF 1.6 GA 1.3) vs Notts County FC WWWWD 13pts → Form gives -13% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.47 - 1.13 → Poisson H44.8% D26.0% A29.2%",
+        "CORRECT PICK: HOME with 44.8% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners) + Market + Worldwide",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-26T14:56:27.018Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "ded1e2d0dc7c3a1f9a200d8b0966ae87",
     "sport": "football",
     "sportKey": "soccer_fa_cup",
@@ -22098,10 +22189,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-23T10:17:54.131Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 2,
+      "away": 0
+    },
+    "settledAt": "2026-12-26T14:56:33.187Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401880075",
@@ -22188,10 +22282,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-23T10:17:54.132Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 2,
+      "away": 1
+    },
+    "settledAt": "2026-12-26T14:56:33.187Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401879681",
@@ -22278,10 +22375,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-23T10:17:54.133Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 1,
+      "away": 0
+    },
+    "settledAt": "2026-12-26T14:56:33.187Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401878906",
@@ -22368,10 +22468,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-23T10:17:54.133Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 2,
+      "away": 2
+    },
+    "settledAt": "2026-12-26T14:56:33.187Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401878737",
@@ -22458,10 +22561,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-26T01:16:18.618Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 2,
+      "away": 0
+    },
+    "settledAt": "2026-12-26T14:56:33.187Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401880075",
@@ -22548,10 +22654,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-26T01:16:18.618Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 2,
+      "away": 1
+    },
+    "settledAt": "2026-12-26T14:56:33.187Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401879681",
@@ -22638,10 +22747,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-26T01:16:18.619Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 1,
+      "away": 0
+    },
+    "settledAt": "2026-12-26T14:56:33.187Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401878906",
@@ -22728,10 +22840,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-26T01:16:18.619Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 2,
+      "away": 2
+    },
+    "settledAt": "2026-12-26T14:56:33.187Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401889135",
@@ -22818,10 +22933,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-26T01:16:18.619Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 2
+    },
+    "settledAt": "2026-12-26T14:56:33.187Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401889132",
@@ -22908,10 +23026,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-26T01:16:18.620Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 1,
+      "away": 0
+    },
+    "settledAt": "2026-12-26T14:56:33.187Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401892116",
@@ -22998,10 +23119,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-23T10:17:54.131Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 4,
+      "away": 2
+    },
+    "settledAt": "2026-12-26T14:56:33.187Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401892116",
@@ -23088,10 +23212,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-26T01:16:18.617Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 4,
+      "away": 2
+    },
+    "settledAt": "2026-12-26T14:56:33.187Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401909101",
