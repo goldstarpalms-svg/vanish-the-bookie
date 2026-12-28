@@ -5380,6 +5380,96 @@
     "scoreSource": null
   },
   {
+    "id": "fdorg_560723",
+    "sport": "football",
+    "sportKey": "soccer_pl",
+    "league": "Premier League",
+    "home": {
+      "name": "Brentford FC",
+      "short": "BF",
+      "initials": "BF",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Crystal Palace FC",
+      "short": "CPF",
+      "initials": "CP",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-02T15:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.45934176900797086,
+      "label": "Brentford FC to win",
+      "fairOdds": 2.1770282335953803
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.45934176900797086,
+      "draw": 0.25867106203357987,
+      "away": 0.2819871689584493
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1521",
+        "awayElo": "1531",
+        "homeForm": "WWWLD",
+        "awayForm": "DDWWD",
+        "homeFormPoints": 10,
+        "awayFormPoints": 9,
+        "homeXG": "1.40",
+        "awayXG": "1.20",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.45934176900797086,
+        "draw": 0.25867106203357987,
+        "away": 0.2819871689584493
+      },
+      "expected": {
+        "homeGoals": "1.40",
+        "awayGoals": "1.20",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5265595869909082
+      },
+      "pick": "home",
+      "confidence": 0.4149194881832883,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Brentford FC 1521 vs Crystal Palace FC 1531 → 48.5% home",
+        "FORM last 5: Brentford FC WWWLD 10pts (GF 2.0 GA 1.4) vs Crystal Palace FC DDWWD 9pts → Form gives 7% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.40 - 1.20 → Poisson H41.5% D26.2% A32.3%",
+        "CORRECT PICK: HOME with 41.5% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-28T11:44:06.011Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "espn_401875014",
     "sport": "football",
     "sportKey": "soccer_ita.1",
@@ -8836,6 +8926,546 @@
     "scoreSource": null
   },
   {
+    "id": "espn_401878296",
+    "sport": "football",
+    "sportKey": "soccer_sco.1",
+    "league": "Scottish Prem",
+    "home": {
+      "name": "Aberdeen",
+      "short": "A",
+      "initials": "A",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Motherwell",
+      "short": "M",
+      "initials": "M",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T19:45Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.44800275311794957,
+      "label": "Aberdeen to win",
+      "fairOdds": 2.2321291399223195
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.44800275311794957,
+      "draw": 0.2580145673970909,
+      "away": 0.29398267948495954
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1400",
+        "awayElo": "1409",
+        "homeForm": "WDLLL",
+        "awayForm": "WWWWD",
+        "homeFormPoints": 4,
+        "awayFormPoints": 13,
+        "homeXG": "1.43",
+        "awayXG": "1.17",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.44800275311794957,
+        "draw": 0.2580145673970909,
+        "away": 0.29398267948495954
+      },
+      "expected": {
+        "homeGoals": "1.43",
+        "awayGoals": "1.17",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5249242478267601
+      },
+      "pick": "home",
+      "confidence": 0.42783928083686956,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Aberdeen 1400 vs Motherwell 1409 → 48.7% home",
+        "FORM last 5: Aberdeen WDLLL 4pts (GF 1.0 GA 1.6) vs Motherwell WWWWD 13pts → Form gives -60% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.43 - 1.17 → Poisson H42.8% D26.1% A31.1%",
+        "CORRECT PICK: HOME with 42.8% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-28T11:44:05.996Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401878295",
+    "sport": "football",
+    "sportKey": "soccer_sco.1",
+    "league": "Scottish Prem",
+    "home": {
+      "name": "Dundee United",
+      "short": "DU",
+      "initials": "DU",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Celtic",
+      "short": "C",
+      "initials": "C",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T19:45Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.3825194099243444,
+      "label": "Dundee United to win",
+      "fairOdds": 2.6142464252932482
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.3825194099243444,
+      "draw": 0.2594985442039427,
+      "away": 0.3579820458717129
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1436",
+        "awayElo": "1596",
+        "homeForm": "WWWDD",
+        "awayForm": "WWWDD",
+        "homeFormPoints": 11,
+        "awayFormPoints": 11,
+        "homeXG": "1.35",
+        "awayXG": "1.25",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.3825194099243444,
+        "draw": 0.2594985442039427,
+        "away": 0.3579820458717129
+      },
+      "expected": {
+        "homeGoals": "1.35",
+        "awayGoals": "1.25",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5286129731559601
+      },
+      "pick": "home",
+      "confidence": 0.39013605034157717,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Dundee United 1436 vs Celtic 1596 → 28.5% home",
+        "FORM last 5: Dundee United WWWDD 11pts (GF 1.0 GA 1.6) vs Celtic WWWDD 11pts → Form gives 0% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.35 - 1.25 → Poisson H39.0% D26.4% A34.6%",
+        "CORRECT PICK: HOME with 39.0% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-28T11:44:05.996Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401878294",
+    "sport": "football",
+    "sportKey": "soccer_sco.1",
+    "league": "Scottish Prem",
+    "home": {
+      "name": "Hibernian",
+      "short": "H",
+      "initials": "H",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "St Mirren",
+      "short": "SM",
+      "initials": "SM",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T19:45Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.3360427608025236,
+      "label": "Hibernian to win",
+      "fairOdds": 2.9758117616098643
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.3360427608025236,
+      "draw": 0.25927460674829456,
+      "away": 0.40468263244918184
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1422",
+        "awayElo": "1572",
+        "homeForm": "WWDLL",
+        "awayForm": "WWDLL",
+        "homeFormPoints": 7,
+        "awayFormPoints": 7,
+        "homeXG": "1.23",
+        "awayXG": "1.37",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.3360427608025236,
+        "draw": 0.25927460674829456,
+        "away": 0.40468263244918184
+      },
+      "expected": {
+        "homeGoals": "1.23",
+        "awayGoals": "1.37",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5280581398584047
+      },
+      "pick": "away",
+      "confidence": 0.3988101877251904,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Hibernian 1422 vs St Mirren 1572 → 29.7% home",
+        "FORM last 5: Hibernian WWDLL 7pts (GF 1.0 GA 1.6) vs St Mirren WWDLL 7pts → Form gives 0% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.23 - 1.37 → Poisson H33.8% D26.3% A39.9%",
+        "CORRECT PICK: AWAY with 39.9% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-28T11:44:05.997Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401878293",
+    "sport": "football",
+    "sportKey": "soccer_sco.1",
+    "league": "Scottish Prem",
+    "home": {
+      "name": "Kilmarnock",
+      "short": "K",
+      "initials": "K",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Falkirk",
+      "short": "F",
+      "initials": "F",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T19:45Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5073965708299067,
+      "label": "Kilmarnock to win",
+      "fairOdds": 1.9708450105691144
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5073965708299067,
+      "draw": 0.2537190173022933,
+      "away": 0.23888441186779993
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1545",
+        "awayElo": "1568",
+        "homeForm": "WWWDL",
+        "awayForm": "WWWWD",
+        "homeFormPoints": 10,
+        "awayFormPoints": 13,
+        "homeXG": "1.54",
+        "awayXG": "1.06",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.5073965708299067,
+        "draw": 0.2537190173022933,
+        "away": 0.23888441186779993
+      },
+      "expected": {
+        "homeGoals": "1.54",
+        "awayGoals": "1.06",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5140848609426795
+      },
+      "pick": "home",
+      "confidence": 0.4814456985646273,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Kilmarnock 1545 vs Falkirk 1568 → 46.7% home",
+        "FORM last 5: Kilmarnock WWWDL 10pts (GF 1.3 GA 1.0) vs Falkirk WWWWD 13pts → Form gives -20% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.54 - 1.06 → Poisson H48.1% D25.5% A26.3%",
+        "CORRECT PICK: HOME with 48.1% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-28T11:44:05.997Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401878292",
+    "sport": "football",
+    "sportKey": "soccer_sco.1",
+    "league": "Scottish Prem",
+    "home": {
+      "name": "Rangers",
+      "short": "R",
+      "initials": "R",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Dundee",
+      "short": "D",
+      "initials": "D",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T19:45Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5233892689397546,
+      "label": "Rangers to win",
+      "fairOdds": 1.9106238116530936
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5233892689397546,
+      "draw": 0.2526778155264565,
+      "away": 0.22393291553378888
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1582",
+        "awayElo": "1567",
+        "homeForm": "WWDLL",
+        "awayForm": "WWWWD",
+        "homeFormPoints": 7,
+        "awayFormPoints": 13,
+        "homeXG": "1.55",
+        "awayXG": "1.05",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.5233892689397546,
+        "draw": 0.2526778155264565,
+        "away": 0.22393291553378888
+      },
+      "expected": {
+        "homeGoals": "1.55",
+        "awayGoals": "1.05",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5114204654252066
+      },
+      "pick": "home",
+      "confidence": 0.4911675271777299,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Rangers 1582 vs Dundee 1567 → 52.2% home",
+        "FORM last 5: Rangers WWDLL 7pts (GF 1.3 GA 1.0) vs Dundee WWWWD 13pts → Form gives -40% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.55 - 1.05 → Poisson H49.1% D25.4% A25.5%",
+        "CORRECT PICK: HOME with 49.1% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-28T11:44:05.997Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401878291",
+    "sport": "football",
+    "sportKey": "soccer_sco.1",
+    "league": "Scottish Prem",
+    "home": {
+      "name": "St Johnstone",
+      "short": "SJ",
+      "initials": "SJ",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Heart of Midlothian",
+      "short": "HOM",
+      "initials": "Ho",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T19:45Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.3448270163599586,
+      "label": "St Johnstone to win",
+      "fairOdds": 2.9000047924206678
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.3448270163599586,
+      "draw": 0.25929665016621956,
+      "away": 0.39587633347382184
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1403",
+        "awayElo": "1550",
+        "homeForm": "WWDLL",
+        "awayForm": "WDLLL",
+        "homeFormPoints": 7,
+        "awayFormPoints": 4,
+        "homeXG": "1.24",
+        "awayXG": "1.36",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.3448270163599586,
+        "draw": 0.25929665016621956,
+        "away": 0.39587633347382184
+      },
+      "expected": {
+        "homeGoals": "1.24",
+        "awayGoals": "1.36",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5281127836205101
+      },
+      "pick": "away",
+      "confidence": 0.3980650178502921,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo St Johnstone 1403 vs Heart of Midlothian 1550 → 30.0% home",
+        "FORM last 5: St Johnstone WWDLL 7pts (GF 1.0 GA 1.6) vs Heart of Midlothian WDLLL 4pts → Form gives 20% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.24 - 1.36 → Poisson H33.9% D26.3% A39.8%",
+        "CORRECT PICK: AWAY with 39.8% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-28T11:44:05.997Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "fdorg_560713",
     "sport": "football",
     "sportKey": "soccer_pl",
@@ -10377,6 +11007,96 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-27T05:54:44.534Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401879192",
+    "sport": "football",
+    "sportKey": "soccer_eng.1",
+    "league": "EPL",
+    "home": {
+      "name": "Everton",
+      "short": "E",
+      "initials": "E",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Manchester City",
+      "short": "MC",
+      "initials": "MC",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-29T20:15Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5987335743856231,
+      "label": "Everton to win",
+      "fairOdds": 1.6701919564576402
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5987335743856231,
+      "draw": 0.24879473520246406,
+      "away": 0.1524716904119128
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1513",
+        "awayElo": "1451",
+        "homeForm": "LDWWW",
+        "awayForm": "DLLLW",
+        "homeFormPoints": 10,
+        "awayFormPoints": 4,
+        "homeXG": "1.62",
+        "awayXG": "0.98",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.5987335743856231,
+        "draw": 0.24879473520246406,
+        "away": 0.1524716904119128
+      },
+      "expected": {
+        "homeGoals": "1.62",
+        "awayGoals": "0.98",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5013525964302418
+      },
+      "pick": "home",
+      "confidence": 0.5224911844733395,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Everton 1513 vs Manchester City 1451 → 58.9% home",
+        "FORM last 5: Everton LDWWW 10pts (GF 1.6 GA 0.8) vs Manchester City DLLLW 4pts → Form gives 40% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.62 - 0.98 → Poisson H52.2% D24.8% A22.9%",
+        "CORRECT PICK: HOME with 52.2% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-28T11:44:05.992Z",
     "status": "pending",
     "result": null,
     "settledAt": null,
@@ -13263,6 +13983,186 @@
     "scoreSource": null
   },
   {
+    "id": "espn_401879190",
+    "sport": "football",
+    "sportKey": "soccer_eng.1",
+    "league": "EPL",
+    "home": {
+      "name": "Hull City",
+      "short": "HC",
+      "initials": "HC",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Leeds United",
+      "short": "LU",
+      "initials": "LU",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-29T19:30Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.42168072594764905,
+      "label": "Hull City to win",
+      "fairOdds": 2.3714624322766613
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.42168072594764905,
+      "draw": 0.2591226118497848,
+      "away": 0.31919666220256615
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1486",
+        "awayElo": "1592",
+        "homeForm": "WWWDD",
+        "awayForm": "WWDLL",
+        "homeFormPoints": 11,
+        "awayFormPoints": 7,
+        "homeXG": "1.37",
+        "awayXG": "1.23",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.42168072594764905,
+        "draw": 0.2591226118497848,
+        "away": 0.31919666220256615
+      },
+      "expected": {
+        "homeGoals": "1.37",
+        "awayGoals": "1.23",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5276811883231081
+      },
+      "pick": "home",
+      "confidence": 0.40353661417534403,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Hull City 1486 vs Leeds United 1592 → 35.2% home",
+        "FORM last 5: Hull City WWWDD 11pts (GF 1.3 GA 1.0) vs Leeds United WWDLL 7pts → Form gives 27% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.37 - 1.23 → Poisson H40.4% D26.3% A33.3%",
+        "CORRECT PICK: HOME with 40.4% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-28T11:44:05.975Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401879186",
+    "sport": "football",
+    "sportKey": "soccer_eng.1",
+    "league": "EPL",
+    "home": {
+      "name": "Tottenham Hotspur",
+      "short": "TH",
+      "initials": "TH",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Brighton & Hove Albion",
+      "short": "B&H",
+      "initials": "B&",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-29T19:30Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.18193170535252273,
+      "label": "Tottenham Hotspur to win",
+      "fairOdds": 5.4965680559215055
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.18193170535252273,
+      "draw": 0.24216810075100237,
+      "away": 0.575900193896475
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1416",
+        "awayElo": "1547",
+        "homeForm": "LDLLL",
+        "awayForm": "WDWWW",
+        "homeFormPoints": 1,
+        "awayFormPoints": 13,
+        "homeXG": "0.89",
+        "awayXG": "1.71",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.18193170535252273,
+        "draw": 0.24216810075100237,
+        "away": 0.575900193896475
+      },
+      "expected": {
+        "homeGoals": "0.89",
+        "awayGoals": "1.71",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.4836751218589218
+      },
+      "pick": "away",
+      "confidence": 0.5655717055663929,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Tottenham Hotspur 1416 vs Brighton & Hove Albion 1547 → 32.0% home",
+        "FORM last 5: Tottenham Hotspur LDLLL 1pts (GF 0.6 GA 2.8) vs Brighton & Hove Albion WDWWW 13pts → Form gives -80% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 0.89 - 1.71 → Poisson H19.6% D23.9% A56.6%",
+        "CORRECT PICK: AWAY with 56.6% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-28T11:44:05.976Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "fdorg_567393",
     "sport": "football",
     "sportKey": "soccer_ppl",
@@ -14136,6 +15036,73 @@
     "scoreSource": null
   },
   {
+    "id": "espn_401915453",
+    "sport": "americanfootball",
+    "sportKey": "football_college-football",
+    "league": "NCAA Football",
+    "home": {
+      "name": "Arizona Wildcats",
+      "short": "AW",
+      "initials": "AW",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Duke Blue Devils",
+      "short": "DBD",
+      "initials": "DB",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-28T22:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.547315973006493,
+      "label": "Arizona Wildcats to win",
+      "fairOdds": 1.8270981468105931
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.547315973006493,
+      "away": 0.45268402699350696
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1463,
+        "awayElo": 1444,
+        "homeForm": "WWDLL",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.547315973006493,
+        "away": 0.45268402699350696
+      },
+      "expected": {
+        "winProb": "0.547",
+        "homeElo": 1463,
+        "awayElo": 1444
+      },
+      "pick": "home",
+      "confidence": 0.547315973006493,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Arizona Wildcats 1463 (WWDLL 7pts) vs Duke Blue Devils 1444 (WWWDL 10pts) → 52.7% home",
+        "PICK for correctness: HOME with 54.7% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-28T11:44:05.973Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "fdorg_567394",
     "sport": "football",
     "sportKey": "soccer_ppl",
@@ -14557,6 +15524,73 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-22T22:05:22.789Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401874423",
+    "sport": "americanfootball",
+    "sportKey": "football_college-football",
+    "league": "NCAA Football",
+    "home": {
+      "name": "Virginia Tech Hokies",
+      "short": "VTH",
+      "initials": "VT",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Army Black Knights",
+      "short": "ABK",
+      "initials": "AB",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-28T19:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.7552527510491988,
+      "label": "Virginia Tech Hokies to win",
+      "fairOdds": 1.3240600562007856
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.7552527510491988,
+      "away": 0.24474724895080124
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1578,
+        "awayElo": 1418,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.7552527510491988,
+        "away": 0.24474724895080124
+      },
+      "expected": {
+        "winProb": "0.755",
+        "homeElo": 1578,
+        "awayElo": 1418
+      },
+      "pick": "home",
+      "confidence": 0.7552527510491988,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Virginia Tech Hokies 1578 (WWWWD 13pts) vs Army Black Knights 1418 (WWWWD 13pts) → 71.5% home",
+        "PICK for correctness: HOME with 75.5% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-28T11:44:05.972Z",
     "status": "pending",
     "result": null,
     "settledAt": null,
@@ -16062,10 +17096,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-28T02:53:43.694Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 1
+    },
+    "settledAt": "2026-12-28T11:44:09.518Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401913213",
@@ -16152,10 +17189,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-28T02:53:43.693Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 2
+    },
+    "settledAt": "2026-12-28T11:44:09.519Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401910205",
@@ -16219,10 +17259,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-27T18:54:58.800Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 117,
+      "away": 119
+    },
+    "settledAt": "2026-12-28T11:44:09.519Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401910206",
@@ -16286,10 +17329,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-27T18:54:58.800Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 110,
+      "away": 98
+    },
+    "settledAt": "2026-12-28T11:44:09.519Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401910204",
@@ -16353,10 +17399,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-27T18:54:58.800Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 105,
+      "away": 104
+    },
+    "settledAt": "2026-12-28T11:44:09.519Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401873154",
@@ -16420,10 +17469,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-23T10:17:54.184Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 24,
+      "away": 30
+    },
+    "settledAt": "2026-12-28T11:44:09.519Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "nhl_2026020618",
@@ -16487,10 +17539,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-21T19:07:46.309Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 4,
+      "away": 3
+    },
+    "settledAt": "2026-12-28T11:44:09.519Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401910203",
@@ -16554,10 +17609,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-27T18:54:58.800Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 125,
+      "away": 102
+    },
+    "settledAt": "2026-12-28T11:44:09.519Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401893011",
@@ -16621,10 +17679,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-27T18:54:58.800Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 4,
+      "away": 3
+    },
+    "settledAt": "2026-12-28T11:44:09.519Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "nhl_2026020615",
