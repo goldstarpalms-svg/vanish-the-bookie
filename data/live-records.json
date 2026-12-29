@@ -2912,6 +2912,565 @@
     "scoreSource": null
   },
   {
+    "id": "espn_401945503",
+    "sport": "football",
+    "sportKey": "soccer_esp.copa_del_rey",
+    "league": "Copa del Rey",
+    "home": {
+      "name": "Rayo Majadahonda",
+      "short": "RM",
+      "initials": "RM",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Atlético Madrid",
+      "short": "AM",
+      "initials": "AM",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-05T20:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.34188973049531163,
+      "label": "Rayo Majadahonda to win",
+      "fairOdds": 2.9249196767368626
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.34188973049531163,
+      "draw": 0.2593528227666993,
+      "away": 0.398757446737989
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1409",
+        "awayElo": "1548",
+        "homeForm": "WWWWD",
+        "awayForm": "WWWWD",
+        "homeFormPoints": 13,
+        "awayFormPoints": 13,
+        "homeXG": "1.24",
+        "awayXG": "1.36",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.34188973049531163,
+        "draw": 0.2593528227666993,
+        "away": 0.398757446737989
+      },
+      "expected": {
+        "homeGoals": "1.24",
+        "awayGoals": "1.36",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5282520026664038
+      },
+      "pick": "away",
+      "confidence": 0.39607940650556417,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Rayo Majadahonda 1409 vs Atlético Madrid 1548 → 31.0% home",
+        "FORM last 5: Rayo Majadahonda WWWWD 13pts (GF 1.0 GA 1.6) vs Atlético Madrid WWWWD 13pts → Form gives 0% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.24 - 1.36 → Poisson H34.1% D26.3% A39.6%",
+        "CORRECT PICK: AWAY with 39.6% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.532Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "nhl_2026020679",
+    "sport": "icehockey",
+    "sportKey": "icehockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Los Angeles Kings",
+      "short": "LAK",
+      "initials": "LA",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Philadelphia Flyers",
+      "short": "PF",
+      "initials": "PF",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-05T03:00:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.47371217621457173,
+      "label": "Los Angeles Kings to win",
+      "fairOdds": 2.1109864812658774
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.47371217621457173,
+      "away": 0.5262878237854283
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1427,
+        "awayElo": 1502,
+        "homeForm": "WWWWD",
+        "awayForm": "WWDLL"
+      },
+      "probabilities": {
+        "home": 0.47371217621457173,
+        "away": 0.5262878237854283
+      },
+      "expected": {
+        "winProb": "0.474",
+        "homeElo": 1427,
+        "awayElo": 1502
+      },
+      "pick": "away",
+      "confidence": 0.5262878237854283,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Los Angeles Kings 1427 (WWWWD 13pts) vs Philadelphia Flyers 1502 (WWDLL 7pts) → 39.4% home",
+        "PICK for correctness: AWAY with 52.6% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.531Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "nhl_2026020680",
+    "sport": "icehockey",
+    "sportKey": "icehockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "San Jose Sharks",
+      "short": "SJS",
+      "initials": "SJ",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "New Jersey Devils",
+      "short": "NJD",
+      "initials": "NJ",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-05T03:00:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5772625244323762,
+      "label": "San Jose Sharks to win",
+      "fairOdds": 1.7323140818526244
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5772625244323762,
+      "away": 0.42273747556762375
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1575,
+        "awayElo": 1563,
+        "homeForm": "WWWDL",
+        "awayForm": "WWDLL"
+      },
+      "probabilities": {
+        "home": 0.5772625244323762,
+        "away": 0.42273747556762375
+      },
+      "expected": {
+        "winProb": "0.577",
+        "homeElo": 1575,
+        "awayElo": 1563
+      },
+      "pick": "home",
+      "confidence": 0.5772625244323762,
+      "explanation": [
+        "ACCURACY FOCUS: Elo San Jose Sharks 1575 (WWWDL 10pts) vs New Jersey Devils 1563 (WWDLL 7pts) → 51.7% home",
+        "PICK for correctness: HOME with 57.7% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.532Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "nhl_2026020678",
+    "sport": "icehockey",
+    "sportKey": "icehockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Colorado Avalanche",
+      "short": "CA",
+      "initials": "CA",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Vegas Golden Knights",
+      "short": "VGK",
+      "initials": "VG",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-05T02:00:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.7325072897556676,
+      "label": "Colorado Avalanche to win",
+      "fairOdds": 1.3651741272548377
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.7325072897556676,
+      "away": 0.2674927102443324
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1580,
+        "awayElo": 1405,
+        "homeForm": "WDLLL",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.7325072897556676,
+        "away": 0.2674927102443324
+      },
+      "expected": {
+        "winProb": "0.733",
+        "homeElo": 1580,
+        "awayElo": 1405
+      },
+      "pick": "home",
+      "confidence": 0.7325072897556676,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Colorado Avalanche 1580 (WDLLL 4pts) vs Vegas Golden Knights 1405 (WWWDL 10pts) → 73.3% home",
+        "PICK for correctness: HOME with 73.3% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.531Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "nhl_2026020677",
+    "sport": "icehockey",
+    "sportKey": "icehockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Dallas Stars",
+      "short": "DS",
+      "initials": "DS",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Detroit Red Wings",
+      "short": "DRW",
+      "initials": "DR",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-05T01:00:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.32939537206612746,
+      "label": "Dallas Stars to win",
+      "fairOdds": 3.035865360607574
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.32939537206612746,
+      "away": 0.6706046279338725
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1480,
+        "awayElo": 1588,
+        "homeForm": "WDLLL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.32939537206612746,
+        "away": 0.6706046279338725
+      },
+      "expected": {
+        "winProb": "0.329",
+        "homeElo": 1480,
+        "awayElo": 1588
+      },
+      "pick": "away",
+      "confidence": 0.6706046279338725,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Dallas Stars 1480 (WDLLL 4pts) vs Detroit Red Wings 1588 (WWWWD 13pts) → 34.9% home",
+        "PICK for correctness: AWAY with 67.1% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.531Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "nhl_2026020674",
+    "sport": "icehockey",
+    "sportKey": "icehockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Buffalo Sabres",
+      "short": "BS",
+      "initials": "BS",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Winnipeg Jets",
+      "short": "WJ",
+      "initials": "WJ",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-05T00:30:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.676055213884169,
+      "label": "Buffalo Sabres to win",
+      "fairOdds": 1.4791691262236661
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.676055213884169,
+      "away": 0.323944786115831
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1523,
+        "awayElo": 1431,
+        "homeForm": "WWDLL",
+        "awayForm": "WWLLL"
+      },
+      "probabilities": {
+        "home": 0.676055213884169,
+        "away": 0.323944786115831
+      },
+      "expected": {
+        "winProb": "0.676",
+        "homeElo": 1523,
+        "awayElo": 1431
+      },
+      "pick": "home",
+      "confidence": 0.676055213884169,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Buffalo Sabres 1523 (WWDLL 7pts) vs Winnipeg Jets 1431 (WWLLL 6pts) → 62.9% home",
+        "PICK for correctness: HOME with 67.6% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.531Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "nhl_2026020675",
+    "sport": "icehockey",
+    "sportKey": "icehockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Montréal Canadiens",
+      "short": "MC",
+      "initials": "MC",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Chicago Blackhawks",
+      "short": "CB",
+      "initials": "CB",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-05T00:30:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5273485180458648,
+      "label": "Montréal Canadiens to win",
+      "fairOdds": 1.8962791508461725
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5273485180458648,
+      "away": 0.4726514819541352
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1470,
+        "awayElo": 1437,
+        "homeForm": "WDLLL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.5273485180458648,
+        "away": 0.4726514819541352
+      },
+      "expected": {
+        "winProb": "0.527",
+        "homeElo": 1470,
+        "awayElo": 1437
+      },
+      "pick": "home",
+      "confidence": 0.5273485180458648,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Montréal Canadiens 1470 (WDLLL 4pts) vs Chicago Blackhawks 1437 (WWWWD 13pts) → 54.7% home",
+        "PICK for correctness: HOME with 52.7% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.531Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "nhl_2026020676",
+    "sport": "icehockey",
+    "sportKey": "icehockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Washington Capitals",
+      "short": "WC",
+      "initials": "WC",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Toronto Maple Leafs",
+      "short": "TML",
+      "initials": "TM",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-05T00:30:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.54,
+      "label": "Washington Capitals to win",
+      "fairOdds": 1.8518518518518516
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.54,
+      "away": 0.45999999999999996
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1427,
+        "awayElo": 1427,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.54,
+        "away": 0.45999999999999996
+      },
+      "expected": {
+        "winProb": "0.540",
+        "homeElo": 1427,
+        "awayElo": 1427
+      },
+      "pick": "home",
+      "confidence": 0.54,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Washington Capitals 1427 (WWWWD 13pts) vs Toronto Maple Leafs 1427 (WWWWD 13pts) → 50.0% home",
+        "PICK for correctness: HOME with 54.0% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.531Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "nhl_2026020672",
     "sport": "icehockey",
     "sportKey": "icehockey_nhl",
@@ -10542,6 +11101,73 @@
     "scoreSource": null
   },
   {
+    "id": "espn_401910219",
+    "sport": "basketball",
+    "sportKey": "basketball_nba",
+    "league": "NBA",
+    "home": {
+      "name": "Los Angeles Lakers",
+      "short": "LAL",
+      "initials": "LA",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Houston Rockets",
+      "short": "HR",
+      "initials": "HR",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T03:30Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.34945998763016217,
+      "label": "Los Angeles Lakers to win",
+      "fairOdds": 2.8615579333743706
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.34945998763016217,
+      "away": 0.6505400123698378
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1409,
+        "awayElo": 1565,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.34945998763016217,
+        "away": 0.6505400123698378
+      },
+      "expected": {
+        "winProb": "0.349",
+        "homeElo": 1409,
+        "awayElo": 1565
+      },
+      "pick": "away",
+      "confidence": 0.6505400123698378,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Los Angeles Lakers 1409 (WWWWD 13pts) vs Houston Rockets 1565 (WWWDL 10pts) → 28.9% home",
+        "PICK for correctness: AWAY with 65.1% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.500Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "nhl_2026020636",
     "sport": "icehockey",
     "sportKey": "icehockey_nhl",
@@ -10609,6 +11235,274 @@
     "scoreSource": null
   },
   {
+    "id": "espn_401910217",
+    "sport": "basketball",
+    "sportKey": "basketball_nba",
+    "league": "NBA",
+    "home": {
+      "name": "Portland Trail Blazers",
+      "short": "PTB",
+      "initials": "PT",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Brooklyn Nets",
+      "short": "BN",
+      "initials": "BN",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T03:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5835180133372354,
+      "label": "Portland Trail Blazers to win",
+      "fairOdds": 1.7137431529848337
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5835180133372354,
+      "away": 0.4164819866627646
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1501,
+        "awayElo": 1480,
+        "homeForm": "WWLLL",
+        "awayForm": "WDLLL"
+      },
+      "probabilities": {
+        "home": 0.5835180133372354,
+        "away": 0.4164819866627646
+      },
+      "expected": {
+        "winProb": "0.584",
+        "homeElo": 1501,
+        "awayElo": 1480
+      },
+      "pick": "home",
+      "confidence": 0.5835180133372354,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Portland Trail Blazers 1501 (WWLLL 6pts) vs Brooklyn Nets 1480 (WDLLL 4pts) → 53.0% home",
+        "PICK for correctness: HOME with 58.4% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.499Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401910218",
+    "sport": "basketball",
+    "sportKey": "basketball_nba",
+    "league": "NBA",
+    "home": {
+      "name": "Sacramento Kings",
+      "short": "SK",
+      "initials": "SK",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Philadelphia 76ers",
+      "short": "P7",
+      "initials": "P7",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T03:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6444004902404213,
+      "label": "Sacramento Kings to win",
+      "fairOdds": 1.5518299801834523
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6444004902404213,
+      "away": 0.35559950975957866
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1577,
+        "awayElo": 1532,
+        "homeForm": "WWWWD",
+        "awayForm": "WWDLL"
+      },
+      "probabilities": {
+        "home": 0.6444004902404213,
+        "away": 0.35559950975957866
+      },
+      "expected": {
+        "winProb": "0.644",
+        "homeElo": 1577,
+        "awayElo": 1532
+      },
+      "pick": "home",
+      "confidence": 0.6444004902404213,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Sacramento Kings 1577 (WWWWD 13pts) vs Philadelphia 76ers 1532 (WWDLL 7pts) → 56.4% home",
+        "PICK for correctness: HOME with 64.4% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.500Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401893029",
+    "sport": "icehockey",
+    "sportKey": "hockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Anaheim Ducks",
+      "short": "AD",
+      "initials": "AD",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Toronto Maple Leafs",
+      "short": "TML",
+      "initials": "TM",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T03:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.7213218351663937,
+      "label": "Anaheim Ducks to win",
+      "fairOdds": 1.3863437251546962
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.7213218351663937,
+      "away": 0.2786781648336063
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1559,
+        "awayElo": 1427,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.7213218351663937,
+        "away": 0.2786781648336063
+      },
+      "expected": {
+        "winProb": "0.721",
+        "homeElo": 1559,
+        "awayElo": 1427
+      },
+      "pick": "home",
+      "confidence": 0.7213218351663937,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Anaheim Ducks 1559 (WWWWD 13pts) vs Toronto Maple Leafs 1427 (WWWWD 13pts) → 68.1% home",
+        "PICK for correctness: HOME with 72.1% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.500Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401926140",
+    "sport": "basketball",
+    "sportKey": "basketball_mens-college-basketball",
+    "league": "NCAA Basketball",
+    "home": {
+      "name": "UCLA Bruins",
+      "short": "UB",
+      "initials": "UB",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "San Diego State Aztecs",
+      "short": "SDS",
+      "initials": "SD",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T03:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6290326034042396,
+      "label": "UCLA Bruins to win",
+      "fairOdds": 1.589742716972276
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6290326034042396,
+      "away": 0.3709673965957604
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1502,
+        "awayElo": 1425,
+        "homeForm": "WWDLL",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.6290326034042396,
+        "away": 0.3709673965957604
+      },
+      "expected": {
+        "winProb": "0.629",
+        "homeElo": 1502,
+        "awayElo": 1425
+      },
+      "pick": "home",
+      "confidence": 0.6290326034042396,
+      "explanation": [
+        "ACCURACY FOCUS: Elo UCLA Bruins 1502 (WWDLL 7pts) vs San Diego State Aztecs 1425 (WWWDL 10pts) → 60.9% home",
+        "PICK for correctness: HOME with 62.9% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.500Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "nhl_2026020635",
     "sport": "icehockey",
     "sportKey": "icehockey_nhl",
@@ -10670,6 +11564,73 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-23T17:55:50.898Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401893028",
+    "sport": "icehockey",
+    "sportKey": "hockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Seattle Kraken",
+      "short": "SK",
+      "initials": "SK",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Philadelphia Flyers",
+      "short": "PF",
+      "initials": "PF",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T02:40Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.4614158779109693,
+      "label": "Seattle Kraken to win",
+      "fairOdds": 2.167242281577816
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4614158779109693,
+      "away": 0.5385841220890307
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1418,
+        "awayElo": 1502,
+        "homeForm": "WWWWD",
+        "awayForm": "WWDLL"
+      },
+      "probabilities": {
+        "home": 0.4614158779109693,
+        "away": 0.5385841220890307
+      },
+      "expected": {
+        "winProb": "0.461",
+        "homeElo": 1418,
+        "awayElo": 1502
+      },
+      "pick": "away",
+      "confidence": 0.5385841220890307,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Seattle Kraken 1418 (WWWWD 13pts) vs Philadelphia Flyers 1502 (WWDLL 7pts) → 38.1% home",
+        "PICK for correctness: AWAY with 53.9% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.499Z",
     "status": "pending",
     "result": null,
     "settledAt": null,
@@ -10877,6 +11838,207 @@
     "scoreSource": null
   },
   {
+    "id": "espn_401893026",
+    "sport": "icehockey",
+    "sportKey": "hockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Colorado Avalanche",
+      "short": "CA",
+      "initials": "CA",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "St. Louis Blues",
+      "short": "SLB",
+      "initials": "SL",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T02:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.7188169197947567,
+      "label": "Colorado Avalanche to win",
+      "fairOdds": 1.3911748213794541
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.7188169197947567,
+      "away": 0.2811830802052433
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1580,
+        "awayElo": 1450,
+        "homeForm": "WDLLL",
+        "awayForm": "WDLLL"
+      },
+      "probabilities": {
+        "home": 0.7188169197947567,
+        "away": 0.2811830802052433
+      },
+      "expected": {
+        "winProb": "0.719",
+        "homeElo": 1580,
+        "awayElo": 1450
+      },
+      "pick": "home",
+      "confidence": 0.7188169197947567,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Colorado Avalanche 1580 (WDLLL 4pts) vs St. Louis Blues 1450 (WDLLL 4pts) → 67.9% home",
+        "PICK for correctness: HOME with 71.9% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.499Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401893027",
+    "sport": "icehockey",
+    "sportKey": "hockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Utah Mammoth",
+      "short": "UM",
+      "initials": "UM",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "New Jersey Devils",
+      "short": "NJD",
+      "initials": "NJ",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T02:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5141847969307668,
+      "label": "Utah Mammoth to win",
+      "fairOdds": 1.9448260741451804
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5141847969307668,
+      "away": 0.4858152030692332
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1517,
+        "awayElo": 1563,
+        "homeForm": "WWWWD",
+        "awayForm": "WWDLL"
+      },
+      "probabilities": {
+        "home": 0.5141847969307668,
+        "away": 0.4858152030692332
+      },
+      "expected": {
+        "winProb": "0.514",
+        "homeElo": 1517,
+        "awayElo": 1563
+      },
+      "pick": "home",
+      "confidence": 0.5141847969307668,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Utah Mammoth 1517 (WWWWD 13pts) vs New Jersey Devils 1563 (WWDLL 7pts) → 43.4% home",
+        "PICK for correctness: HOME with 51.4% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.499Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401917592",
+    "sport": "basketball",
+    "sportKey": "basketball_mens-college-basketball",
+    "league": "NCAA Basketball",
+    "home": {
+      "name": "Utah State Aggies",
+      "short": "USA",
+      "initials": "US",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Pacific Tigers",
+      "short": "PT",
+      "initials": "PT",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T02:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5687505638922686,
+      "label": "Utah State Aggies to win",
+      "fairOdds": 1.7582400150189874
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5687505638922686,
+      "away": 0.43124943610773137
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1591,
+        "awayElo": 1571,
+        "homeForm": "WWLLL",
+        "awayForm": "WWLLL"
+      },
+      "probabilities": {
+        "home": 0.5687505638922686,
+        "away": 0.43124943610773137
+      },
+      "expected": {
+        "winProb": "0.569",
+        "homeElo": 1591,
+        "awayElo": 1571
+      },
+      "pick": "home",
+      "confidence": 0.5687505638922686,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Utah State Aggies 1591 (WWLLL 6pts) vs Pacific Tigers 1571 (WWLLL 6pts) → 52.9% home",
+        "PICK for correctness: HOME with 56.9% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.499Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "nhl_2026020631",
     "sport": "icehockey",
     "sportKey": "icehockey_nhl",
@@ -11005,6 +12167,743 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-23T17:55:50.898Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401910214",
+    "sport": "basketball",
+    "sportKey": "basketball_nba",
+    "league": "NBA",
+    "home": {
+      "name": "Dallas Mavericks",
+      "short": "DM",
+      "initials": "DM",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Miami Heat",
+      "short": "MH",
+      "initials": "MH",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T01:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.7742049148790084,
+      "label": "Dallas Mavericks to win",
+      "fairOdds": 1.291647703058406
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.7742049148790084,
+      "away": 0.22579508512099156
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1568,
+        "awayElo": 1431,
+        "homeForm": "WWWWD",
+        "awayForm": "WWLLL"
+      },
+      "probabilities": {
+        "home": 0.7742049148790084,
+        "away": 0.22579508512099156
+      },
+      "expected": {
+        "winProb": "0.774",
+        "homeElo": 1568,
+        "awayElo": 1431
+      },
+      "pick": "home",
+      "confidence": 0.7742049148790084,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Dallas Mavericks 1568 (WWWWD 13pts) vs Miami Heat 1431 (WWLLL 6pts) → 68.8% home",
+        "PICK for correctness: HOME with 77.4% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.497Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401910215",
+    "sport": "basketball",
+    "sportKey": "basketball_nba",
+    "league": "NBA",
+    "home": {
+      "name": "Memphis Grizzlies",
+      "short": "MG",
+      "initials": "MG",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "San Antonio Spurs",
+      "short": "SAS",
+      "initials": "SA",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T01:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.46005864095547666,
+      "label": "Memphis Grizzlies to win",
+      "fairOdds": 2.1736359476329836
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.46005864095547666,
+      "away": 0.5399413590445233
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1488,
+        "awayElo": 1573,
+        "homeForm": "WWWWD",
+        "awayForm": "WWDLL"
+      },
+      "probabilities": {
+        "home": 0.46005864095547666,
+        "away": 0.5399413590445233
+      },
+      "expected": {
+        "winProb": "0.460",
+        "homeElo": 1488,
+        "awayElo": 1573
+      },
+      "pick": "away",
+      "confidence": 0.5399413590445233,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Memphis Grizzlies 1488 (WWWWD 13pts) vs San Antonio Spurs 1573 (WWDLL 7pts) → 38.0% home",
+        "PICK for correctness: AWAY with 54.0% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.498Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401910216",
+    "sport": "basketball",
+    "sportKey": "basketball_nba",
+    "league": "NBA",
+    "home": {
+      "name": "Oklahoma City Thunder",
+      "short": "OCT",
+      "initials": "OC",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Milwaukee Bucks",
+      "short": "MB",
+      "initials": "MB",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T01:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.3892697113837977,
+      "label": "Oklahoma City Thunder to win",
+      "fairOdds": 2.568912943278182
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.3892697113837977,
+      "away": 0.6107302886162023
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1475,
+        "awayElo": 1568,
+        "homeForm": "WWWDL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.3892697113837977,
+        "away": 0.6107302886162023
+      },
+      "expected": {
+        "winProb": "0.389",
+        "homeElo": 1475,
+        "awayElo": 1568
+      },
+      "pick": "away",
+      "confidence": 0.6107302886162023,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Oklahoma City Thunder 1475 (WWWDL 10pts) vs Milwaukee Bucks 1568 (WWWWD 13pts) → 36.9% home",
+        "PICK for correctness: AWAY with 61.1% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.498Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401893024",
+    "sport": "icehockey",
+    "sportKey": "hockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Chicago Blackhawks",
+      "short": "CB",
+      "initials": "CB",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Vegas Golden Knights",
+      "short": "VGK",
+      "initials": "VG",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T01:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6059219227804837,
+      "label": "Chicago Blackhawks to win",
+      "fairOdds": 1.6503776516471822
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6059219227804837,
+      "away": 0.39407807721951627
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1437,
+        "awayElo": 1405,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.6059219227804837,
+        "away": 0.39407807721951627
+      },
+      "expected": {
+        "winProb": "0.606",
+        "homeElo": 1437,
+        "awayElo": 1405
+      },
+      "pick": "home",
+      "confidence": 0.6059219227804837,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Chicago Blackhawks 1437 (WWWWD 13pts) vs Vegas Golden Knights 1405 (WWWDL 10pts) → 54.6% home",
+        "PICK for correctness: HOME with 60.6% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.498Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401893025",
+    "sport": "icehockey",
+    "sportKey": "hockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Calgary Flames",
+      "short": "CF",
+      "initials": "CF",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "San Jose Sharks",
+      "short": "SJS",
+      "initials": "SJ",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T01:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.3377654663508294,
+      "label": "Calgary Flames to win",
+      "fairOdds": 2.9606342258841893
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.3377654663508294,
+      "away": 0.6622345336491706
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1409,
+        "awayElo": 1575,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.3377654663508294,
+        "away": 0.6622345336491706
+      },
+      "expected": {
+        "winProb": "0.338",
+        "homeElo": 1409,
+        "awayElo": 1575
+      },
+      "pick": "away",
+      "confidence": 0.6622345336491706,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Calgary Flames 1409 (WWWWD 13pts) vs San Jose Sharks 1575 (WWWDL 10pts) → 27.8% home",
+        "PICK for correctness: AWAY with 66.2% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.498Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401906875",
+    "sport": "basketball",
+    "sportKey": "basketball_mens-college-basketball",
+    "league": "NCAA Basketball",
+    "home": {
+      "name": "Texas Longhorns",
+      "short": "TL",
+      "initials": "TL",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "East Texas A&M Lions",
+      "short": "ETA",
+      "initials": "ET",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T01:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6347433350523167,
+      "label": "Texas Longhorns to win",
+      "fairOdds": 1.575439937337157
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6347433350523167,
+      "away": 0.3652566649476833
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1533,
+        "awayElo": 1437,
+        "homeForm": "WWDLL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.6347433350523167,
+        "away": 0.3652566649476833
+      },
+      "expected": {
+        "winProb": "0.635",
+        "homeElo": 1533,
+        "awayElo": 1437
+      },
+      "pick": "home",
+      "confidence": 0.6347433350523167,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Texas Longhorns 1533 (WWDLL 7pts) vs East Texas A&M Lions 1437 (WWWWD 13pts) → 63.5% home",
+        "PICK for correctness: HOME with 63.5% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.498Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401921190",
+    "sport": "basketball",
+    "sportKey": "basketball_mens-college-basketball",
+    "league": "NCAA Basketball",
+    "home": {
+      "name": "Michigan State Spartans",
+      "short": "MSS",
+      "initials": "MS",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Pennsylvania Quakers",
+      "short": "PQ",
+      "initials": "PQ",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T01:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.4850933336155212,
+      "label": "Michigan State Spartans to win",
+      "fairOdds": 2.061458962024383
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4850933336155212,
+      "away": 0.5149066663844788
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1571,
+        "awayElo": 1586,
+        "homeForm": "WWLLL",
+        "awayForm": "WWWDD"
+      },
+      "probabilities": {
+        "home": 0.4850933336155212,
+        "away": 0.5149066663844788
+      },
+      "expected": {
+        "winProb": "0.485",
+        "homeElo": 1571,
+        "awayElo": 1586
+      },
+      "pick": "away",
+      "confidence": 0.5149066663844788,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Michigan State Spartans 1571 (WWLLL 6pts) vs Pennsylvania Quakers 1586 (WWWDD 11pts) → 47.8% home",
+        "PICK for correctness: AWAY with 51.5% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.498Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401921830",
+    "sport": "basketball",
+    "sportKey": "basketball_mens-college-basketball",
+    "league": "NCAA Basketball",
+    "home": {
+      "name": "Vanderbilt Commodores",
+      "short": "VC",
+      "initials": "VC",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Alcorn State Braves",
+      "short": "ASB",
+      "initials": "AS",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T01:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.4685368825916186,
+      "label": "Vanderbilt Commodores to win",
+      "fairOdds": 2.134303695514212
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4685368825916186,
+      "away": 0.5314631174083815
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1405,
+        "awayElo": 1455,
+        "homeForm": "WWWDL",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.4685368825916186,
+        "away": 0.5314631174083815
+      },
+      "expected": {
+        "winProb": "0.469",
+        "homeElo": 1405,
+        "awayElo": 1455
+      },
+      "pick": "away",
+      "confidence": 0.5314631174083815,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Vanderbilt Commodores 1405 (WWWDL 10pts) vs Alcorn State Braves 1455 (WWWDL 10pts) → 42.9% home",
+        "PICK for correctness: AWAY with 53.1% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.498Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401909795",
+    "sport": "basketball",
+    "sportKey": "basketball_mens-college-basketball",
+    "league": "NCAA Basketball",
+    "home": {
+      "name": "Kansas Jayhawks",
+      "short": "KJ",
+      "initials": "KJ",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "LSU New Orleans Privateers",
+      "short": "LNO",
+      "initials": "LN",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T01:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6893885472175023,
+      "label": "Kansas Jayhawks to win",
+      "fairOdds": 1.450560796282709
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6893885472175023,
+      "away": 0.3106114527824977
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1495,
+        "awayElo": 1403,
+        "homeForm": "WWWDL",
+        "awayForm": "WWDLL"
+      },
+      "probabilities": {
+        "home": 0.6893885472175023,
+        "away": 0.3106114527824977
+      },
+      "expected": {
+        "winProb": "0.689",
+        "homeElo": 1495,
+        "awayElo": 1403
+      },
+      "pick": "home",
+      "confidence": 0.6893885472175023,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Kansas Jayhawks 1495 (WWWDL 10pts) vs LSU New Orleans Privateers 1403 (WWDLL 7pts) → 62.9% home",
+        "PICK for correctness: HOME with 68.9% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.498Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401918094",
+    "sport": "basketball",
+    "sportKey": "basketball_mens-college-basketball",
+    "league": "NCAA Basketball",
+    "home": {
+      "name": "Miami Hurricanes",
+      "short": "MH",
+      "initials": "MH",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "NC State Wolfpack",
+      "short": "NSW",
+      "initials": "NS",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T01:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.39900090875364175,
+      "label": "Miami Hurricanes to win",
+      "fairOdds": 2.506259955957739
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.39900090875364175,
+      "away": 0.6009990912463583
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1409,
+        "awayElo": 1525,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.39900090875364175,
+        "away": 0.6009990912463583
+      },
+      "expected": {
+        "winProb": "0.399",
+        "homeElo": 1409,
+        "awayElo": 1525
+      },
+      "pick": "away",
+      "confidence": 0.6009990912463583,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Miami Hurricanes 1409 (WWWWD 13pts) vs NC State Wolfpack 1525 (WWWDL 10pts) → 33.9% home",
+        "PICK for correctness: AWAY with 60.1% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.499Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401920815",
+    "sport": "basketball",
+    "sportKey": "basketball_mens-college-basketball",
+    "league": "NCAA Basketball",
+    "home": {
+      "name": "Texas A&M Aggies",
+      "short": "TAA",
+      "initials": "TA",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Prairie View A&M Panthers",
+      "short": "PVA",
+      "initials": "PV",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T01:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.4927711556570478,
+      "label": "Texas A&M Aggies to win",
+      "fairOdds": 2.0293395595905506
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4927711556570478,
+      "away": 0.5072288443429522
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1453,
+        "awayElo": 1500,
+        "homeForm": "WWDLL",
+        "awayForm": "WDLLL"
+      },
+      "probabilities": {
+        "home": 0.4927711556570478,
+        "away": 0.5072288443429522
+      },
+      "expected": {
+        "winProb": "0.493",
+        "homeElo": 1453,
+        "awayElo": 1500
+      },
+      "pick": "away",
+      "confidence": 0.5072288443429522,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Texas A&M Aggies 1453 (WWDLL 7pts) vs Prairie View A&M Panthers 1500 (WDLLL 4pts) → 43.3% home",
+        "PICK for correctness: AWAY with 50.7% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.499Z",
     "status": "pending",
     "result": null,
     "settledAt": null,
@@ -11340,6 +13239,743 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-23T17:55:50.898Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401910211",
+    "sport": "basketball",
+    "sportKey": "basketball_nba",
+    "league": "NBA",
+    "home": {
+      "name": "Atlanta Hawks",
+      "short": "AH",
+      "initials": "AH",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Chicago Bulls",
+      "short": "CB",
+      "initials": "CB",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T00:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5318942216241804,
+      "label": "Atlanta Hawks to win",
+      "fairOdds": 1.8800730659310834
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5318942216241804,
+      "away": 0.46810577837581957
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1561,
+        "awayElo": 1562,
+        "homeForm": "WWLLL",
+        "awayForm": "WWDLL"
+      },
+      "probabilities": {
+        "home": 0.5318942216241804,
+        "away": 0.46810577837581957
+      },
+      "expected": {
+        "winProb": "0.532",
+        "homeElo": 1561,
+        "awayElo": 1562
+      },
+      "pick": "home",
+      "confidence": 0.5318942216241804,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Atlanta Hawks 1561 (WWLLL 6pts) vs Chicago Bulls 1562 (WWDLL 7pts) → 49.9% home",
+        "PICK for correctness: HOME with 53.2% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.496Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401910212",
+    "sport": "basketball",
+    "sportKey": "basketball_nba",
+    "league": "NBA",
+    "home": {
+      "name": "Charlotte Hornets",
+      "short": "CH",
+      "initials": "CH",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Orlando Magic",
+      "short": "OM",
+      "initials": "OM",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T00:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5930513938844412,
+      "label": "Charlotte Hornets to win",
+      "fairOdds": 1.6861945023854958
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5930513938844412,
+      "away": 0.40694860611555883
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1485,
+        "awayElo": 1462,
+        "homeForm": "WWWDL",
+        "awayForm": "WWDLL"
+      },
+      "probabilities": {
+        "home": 0.5930513938844412,
+        "away": 0.40694860611555883
+      },
+      "expected": {
+        "winProb": "0.593",
+        "homeElo": 1485,
+        "awayElo": 1462
+      },
+      "pick": "home",
+      "confidence": 0.5930513938844412,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Charlotte Hornets 1485 (WWWDL 10pts) vs Orlando Magic 1462 (WWDLL 7pts) → 53.3% home",
+        "PICK for correctness: HOME with 59.3% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.496Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401910213",
+    "sport": "basketball",
+    "sportKey": "basketball_nba",
+    "league": "NBA",
+    "home": {
+      "name": "Indiana Pacers",
+      "short": "IP",
+      "initials": "IP",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "LA Clippers",
+      "short": "LC",
+      "initials": "LC",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T00:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.4127711556570478,
+      "label": "Indiana Pacers to win",
+      "fairOdds": 2.422649902482171
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4127711556570478,
+      "away": 0.5872288443429522
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1450,
+        "awayElo": 1497,
+        "homeForm": "WDLLL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.4127711556570478,
+        "away": 0.5872288443429522
+      },
+      "expected": {
+        "winProb": "0.413",
+        "homeElo": 1450,
+        "awayElo": 1497
+      },
+      "pick": "away",
+      "confidence": 0.5872288443429522,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Indiana Pacers 1450 (WDLLL 4pts) vs LA Clippers 1497 (WWWWD 13pts) → 43.3% home",
+        "PICK for correctness: AWAY with 58.7% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.496Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401893019",
+    "sport": "icehockey",
+    "sportKey": "hockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Montreal Canadiens",
+      "short": "MC",
+      "initials": "MC",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Columbus Blue Jackets",
+      "short": "CBJ",
+      "initials": "CB",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T00:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.4983622972852365,
+      "label": "Montreal Canadiens to win",
+      "fairOdds": 2.006572337930396
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4983622972852365,
+      "away": 0.5016377027147635
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1418,
+        "awayElo": 1447,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.4983622972852365,
+        "away": 0.5016377027147635
+      },
+      "expected": {
+        "winProb": "0.498",
+        "homeElo": 1418,
+        "awayElo": 1447
+      },
+      "pick": "away",
+      "confidence": 0.5016377027147635,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Montreal Canadiens 1418 (WWWWD 13pts) vs Columbus Blue Jackets 1447 (WWWWD 13pts) → 45.8% home",
+        "PICK for correctness: AWAY with 50.2% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.496Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401893020",
+    "sport": "icehockey",
+    "sportKey": "hockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Ottawa Senators",
+      "short": "OS",
+      "initials": "OS",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Dallas Stars",
+      "short": "DS",
+      "initials": "DS",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T00:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6356869523764297,
+      "label": "Ottawa Senators to win",
+      "fairOdds": 1.5731013453424445
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6356869523764297,
+      "away": 0.3643130476235703
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1533,
+        "awayElo": 1480,
+        "homeForm": "WWDLL",
+        "awayForm": "WDLLL"
+      },
+      "probabilities": {
+        "home": 0.6356869523764297,
+        "away": 0.3643130476235703
+      },
+      "expected": {
+        "winProb": "0.636",
+        "homeElo": 1533,
+        "awayElo": 1480
+      },
+      "pick": "home",
+      "confidence": 0.6356869523764297,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Ottawa Senators 1533 (WWDLL 7pts) vs Dallas Stars 1480 (WDLLL 4pts) → 57.6% home",
+        "PICK for correctness: HOME with 63.6% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.496Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401893021",
+    "sport": "icehockey",
+    "sportKey": "hockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Tampa Bay Lightning",
+      "short": "TBL",
+      "initials": "TB",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Nashville Predators",
+      "short": "NP",
+      "initials": "NP",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T00:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6384967523447428,
+      "label": "Tampa Bay Lightning to win",
+      "fairOdds": 1.566178678791574
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6384967523447428,
+      "away": 0.3615032476552572
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1509,
+        "awayElo": 1454,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.6384967523447428,
+        "away": 0.3615032476552572
+      },
+      "expected": {
+        "winProb": "0.638",
+        "homeElo": 1509,
+        "awayElo": 1454
+      },
+      "pick": "home",
+      "confidence": 0.6384967523447428,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Tampa Bay Lightning 1509 (WWWWD 13pts) vs Nashville Predators 1454 (WWWDL 10pts) → 57.8% home",
+        "PICK for correctness: HOME with 63.8% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.497Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401893022",
+    "sport": "icehockey",
+    "sportKey": "hockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "New York Rangers",
+      "short": "NYR",
+      "initials": "NY",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Detroit Red Wings",
+      "short": "DRW",
+      "initials": "DR",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T00:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.4869486061155589,
+      "label": "New York Rangers to win",
+      "fairOdds": 2.053604810530431
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4869486061155589,
+      "away": 0.5130513938844411
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1565,
+        "awayElo": 1588,
+        "homeForm": "WWWDL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.4869486061155589,
+        "away": 0.5130513938844411
+      },
+      "expected": {
+        "winProb": "0.487",
+        "homeElo": 1565,
+        "awayElo": 1588
+      },
+      "pick": "away",
+      "confidence": 0.5130513938844411,
+      "explanation": [
+        "ACCURACY FOCUS: Elo New York Rangers 1565 (WWWDL 10pts) vs Detroit Red Wings 1588 (WWWWD 13pts) → 46.7% home",
+        "PICK for correctness: AWAY with 51.3% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.497Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401893023",
+    "sport": "icehockey",
+    "sportKey": "hockey_nhl",
+    "league": "NHL",
+    "home": {
+      "name": "Pittsburgh Penguins",
+      "short": "PP",
+      "initials": "PP",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Carolina Hurricanes",
+      "short": "CH",
+      "initials": "CH",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T00:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6071887185695113,
+      "label": "Pittsburgh Penguins to win",
+      "fairOdds": 1.6469344199212415
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6071887185695113,
+      "away": 0.3928112814304887
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1561,
+        "awayElo": 1495,
+        "homeForm": "WWLLL",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.6071887185695113,
+        "away": 0.3928112814304887
+      },
+      "expected": {
+        "winProb": "0.607",
+        "homeElo": 1561,
+        "awayElo": 1495
+      },
+      "pick": "home",
+      "confidence": 0.6071887185695113,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Pittsburgh Penguins 1561 (WWLLL 6pts) vs Carolina Hurricanes 1495 (WWWDL 10pts) → 59.4% home",
+        "PICK for correctness: HOME with 60.7% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.497Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401913534",
+    "sport": "basketball",
+    "sportKey": "basketball_mens-college-basketball",
+    "league": "NCAA Basketball",
+    "home": {
+      "name": "Illinois Fighting Illini",
+      "short": "IFI",
+      "initials": "IF",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Seattle U Redhawks",
+      "short": "SUR",
+      "initials": "SU",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T00:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6839379612672059,
+      "label": "Illinois Fighting Illini to win",
+      "fairOdds": 1.462120918317199
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6839379612672059,
+      "away": 0.31606203873279415
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1524,
+        "awayElo": 1416,
+        "homeForm": "WWWDL",
+        "awayForm": "WWWDD"
+      },
+      "probabilities": {
+        "home": 0.6839379612672059,
+        "away": 0.31606203873279415
+      },
+      "expected": {
+        "winProb": "0.684",
+        "homeElo": 1524,
+        "awayElo": 1416
+      },
+      "pick": "home",
+      "confidence": 0.6839379612672059,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Illinois Fighting Illini 1524 (WWWDL 10pts) vs Seattle U Redhawks 1416 (WWWDD 11pts) → 65.1% home",
+        "PICK for correctness: HOME with 68.4% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.497Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401906859",
+    "sport": "basketball",
+    "sportKey": "basketball_mens-college-basketball",
+    "league": "NCAA Basketball",
+    "home": {
+      "name": "Tennessee Volunteers",
+      "short": "TV",
+      "initials": "TV",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Norfolk State Spartans",
+      "short": "NSS",
+      "initials": "NS",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-30T00:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.7026501957872622,
+      "label": "Tennessee Volunteers to win",
+      "fairOdds": 1.4231832652940224
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.7026501957872622,
+      "away": 0.2973498042127378
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1549,
+        "awayElo": 1462,
+        "homeForm": "WWWWD",
+        "awayForm": "WWDLL"
+      },
+      "probabilities": {
+        "home": 0.7026501957872622,
+        "away": 0.2973498042127378
+      },
+      "expected": {
+        "winProb": "0.703",
+        "homeElo": 1549,
+        "awayElo": 1462
+      },
+      "pick": "home",
+      "confidence": 0.7026501957872622,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Tennessee Volunteers 1549 (WWWWD 13pts) vs Norfolk State Spartans 1462 (WWDLL 7pts) → 62.3% home",
+        "PICK for correctness: HOME with 70.3% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.497Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401906778",
+    "sport": "basketball",
+    "sportKey": "basketball_mens-college-basketball",
+    "league": "NCAA Basketball",
+    "home": {
+      "name": "Florida Gators",
+      "short": "FG",
+      "initials": "FG",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Long Island University Sharks",
+      "short": "LIU",
+      "initials": "LI",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2026-12-29T23:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6491538392457284,
+      "label": "Florida Gators to win",
+      "fairOdds": 1.5404668963553083
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6491538392457284,
+      "away": 0.35084616075427155
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1561,
+        "awayElo": 1449,
+        "homeForm": "WWLLL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.6491538392457284,
+        "away": 0.35084616075427155
+      },
+      "expected": {
+        "winProb": "0.649",
+        "homeElo": 1561,
+        "awayElo": 1449
+      },
+      "pick": "home",
+      "confidence": 0.6491538392457284,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Florida Gators 1561 (WWLLL 6pts) vs Long Island University Sharks 1449 (WWWWD 13pts) → 65.6% home",
+        "PICK for correctness: HOME with 64.9% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2026-12-29T21:16:05.496Z",
     "status": "pending",
     "result": null,
     "settledAt": null,
@@ -18247,10 +20883,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-29T04:40:39.426Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 6,
+      "away": 0
+    },
+    "settledAt": "2026-12-29T21:16:10.328Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401874424",
@@ -18494,10 +21133,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-29T04:40:39.425Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 2,
+      "away": 2
+    },
+    "settledAt": "2026-12-29T21:16:10.328Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "fdorg_562044",
@@ -18674,10 +21316,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-27T05:54:44.501Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 1
+    },
+    "settledAt": "2026-12-29T21:16:10.328Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401879666",
@@ -18764,10 +21409,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-29T04:40:39.424Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 0,
+      "away": 1
+    },
+    "settledAt": "2026-12-29T21:16:10.328Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401953458",
@@ -18854,10 +21502,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-29T04:40:39.424Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 2
+    },
+    "settledAt": "2026-12-29T21:16:10.328Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "30cc6748cebf5e3c537d249fb2987832",
@@ -19212,10 +21863,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-29T04:40:39.423Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 1
+    },
+    "settledAt": "2026-12-29T21:16:10.328Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_world_401913212",
