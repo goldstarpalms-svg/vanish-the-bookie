@@ -2548,6 +2548,276 @@
     "scoreSource": null
   },
   {
+    "id": "espn_401943976",
+    "sport": "football",
+    "sportKey": "soccer_mex.1",
+    "league": "Liga MX",
+    "home": {
+      "name": "Atlas",
+      "short": "A",
+      "initials": "A",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "León",
+      "short": "L",
+      "initials": "L",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-09T03:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.4927375522579678,
+      "label": "Atlas to win",
+      "fairOdds": 2.0294779551862936
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4927375522579678,
+      "draw": 0.25918921635937203,
+      "away": 0.2480732313826602
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1531",
+        "awayElo": "1420",
+        "homeForm": "WWLLL",
+        "awayForm": "WDLLL",
+        "homeFormPoints": 6,
+        "awayFormPoints": 4,
+        "homeXG": "1.37",
+        "awayXG": "1.23",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.4927375522579678,
+        "draw": 0.25918921635937203,
+        "away": 0.2480732313826602
+      },
+      "expected": {
+        "homeGoals": "1.37",
+        "awayGoals": "1.23",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5278464057064804
+      },
+      "pick": "home",
+      "confidence": 0.4015450770617543,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Atlas 1531 vs León 1420 → 65.5% home",
+        "FORM last 5: Atlas WWLLL 6pts (GF 1.0 GA 1.6) vs León WDLLL 4pts → Form gives 13% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.37 - 1.23 → Poisson H40.2% D26.3% A33.5%",
+        "CORRECT PICK: HOME with 40.2% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.038Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401944065",
+    "sport": "football",
+    "sportKey": "soccer_mex.1",
+    "league": "Liga MX",
+    "home": {
+      "name": "FC Juárez",
+      "short": "FJ",
+      "initials": "FJ",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Cruz Azul",
+      "short": "CA",
+      "initials": "CA",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-09T03:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.32779098115950495,
+      "label": "FC Juárez to win",
+      "fairOdds": 3.0507245698544536
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.32779098115950495,
+      "draw": 0.2592596146648807,
+      "away": 0.4129494041756143
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1412",
+        "awayElo": "1564",
+        "homeForm": "WWDLL",
+        "awayForm": "WWWDL",
+        "homeFormPoints": 7,
+        "awayFormPoints": 10,
+        "homeXG": "1.23",
+        "awayXG": "1.37",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.32779098115950495,
+        "draw": 0.2592596146648807,
+        "away": 0.4129494041756143
+      },
+      "expected": {
+        "homeGoals": "1.23",
+        "awayGoals": "1.37",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5280209722085871
+      },
+      "pick": "away",
+      "confidence": 0.39930713751716224,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo FC Juárez 1412 vs Cruz Azul 1564 → 29.4% home",
+        "FORM last 5: FC Juárez WWDLL 7pts (GF 1.0 GA 1.6) vs Cruz Azul WWWDL 10pts → Form gives -20% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.23 - 1.37 → Poisson H33.7% D26.3% A39.9%",
+        "CORRECT PICK: AWAY with 39.9% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.039Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401944096",
+    "sport": "football",
+    "sportKey": "soccer_mex.1",
+    "league": "Liga MX",
+    "home": {
+      "name": "Atlante",
+      "short": "A",
+      "initials": "A",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Querétaro",
+      "short": "Q",
+      "initials": "Q",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-09T01:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5094959113229152,
+      "label": "Atlante to win",
+      "fairOdds": 1.9627242884118192
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5094959113229152,
+      "draw": 0.25672423997554905,
+      "away": 0.2337798487015358
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+      "method": "Elo + Form (last 5) + Goals + Corners + Home Adv → Picks most likely winner for CORRECTNESS",
+      "inputs": {
+        "homeElo": "1583",
+        "awayElo": "1514",
+        "homeForm": "WWDLL",
+        "awayForm": "WWWDL",
+        "homeFormPoints": 7,
+        "awayFormPoints": 10,
+        "homeXG": "1.47",
+        "awayXG": "1.13",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "isFreeMock": true,
+        "trainedOn": 380
+      },
+      "probabilities": {
+        "home": 0.5094959113229152,
+        "draw": 0.25672423997554905,
+        "away": 0.2337798487015358
+      },
+      "expected": {
+        "homeGoals": "1.47",
+        "awayGoals": "1.13",
+        "homeCorners": "5.0",
+        "awayCorners": "5.0",
+        "totalCorners": "10.0",
+        "over25": 0.48157042406394945,
+        "btts": 0.5216937486300195
+      },
+      "pick": "home",
+      "confidence": 0.4475596879887316,
+      "explanation": [
+        "ACCURACY FOCUS: Trained on 380 games - Elo Atlante 1583 vs Querétaro 1514 → 59.8% home",
+        "FORM last 5: Atlante WWDLL 7pts (GF 1.0 GA 1.6) vs Querétaro WWWDL 10pts → Form gives -20% edge",
+        "CORNERS: Total 10.0 (Home 5.0 + Away 5.0) → Over 9.5 60%",
+        "xG: 1.47 - 1.13 → Poisson H44.8% D26.0% A29.3%",
+        "CORRECT PICK: HOME with 44.8% confidence - Most likely outcome for accuracy, not odds value"
+      ],
+      "dataSource": "Trained on 380 games + Form + Corners - Accuracy Focused",
+      "corners": {
+        "home": 5,
+        "away": 5,
+        "total": 10
+      }
+    },
+    "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.038Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "espn_401947461",
     "sport": "football",
     "sportKey": "soccer_fra.coupe_de_france",
@@ -6249,6 +6519,1011 @@
     "scoreSource": null
   },
   {
+    "id": "espn_tennis_187953_zeynep_sonmez_peyton_stearns",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "Brisbane International presented by ANZ",
+    "home": {
+      "name": "Zeynep Sonmez",
+      "short": "ZS",
+      "initials": "ZS",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Peyton Stearns",
+      "short": "PS",
+      "initials": "PS",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-04T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6076610641268197,
+      "label": "Zeynep Sonmez to win",
+      "fairOdds": 1.6456542290346556
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6076610641268197,
+      "away": 0.39233893587318025
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1493,
+        "awayElo": 1417,
+        "homeForm": "WWDLL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.6076610641268197,
+        "away": 0.39233893587318025
+      },
+      "expected": {
+        "winProb": "0.608",
+        "homeElo": 1493,
+        "awayElo": 1417
+      },
+      "pick": "home",
+      "confidence": 0.6076610641268197,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Zeynep Sonmez 1493 (WWDLL 7pts) vs Peyton Stearns 1417 (WWWWD 13pts) → 60.8% home",
+        "PICK for correctness: HOME with 60.8% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.025Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187954_katie_boulter_tatjana_maria",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "Brisbane International presented by ANZ",
+    "home": {
+      "name": "Katie Boulter",
+      "short": "KB",
+      "initials": "KB",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Tatjana Maria",
+      "short": "TM",
+      "initials": "TM",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-04T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.4826883662377072,
+      "label": "Katie Boulter to win",
+      "fairOdds": 2.071730064253371
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4826883662377072,
+      "away": 0.5173116337622927
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1559,
+        "awayElo": 1599,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.4826883662377072,
+        "away": 0.5173116337622927
+      },
+      "expected": {
+        "winProb": "0.483",
+        "homeElo": 1559,
+        "awayElo": 1599
+      },
+      "pick": "away",
+      "confidence": 0.5173116337622927,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Katie Boulter 1559 (WWWWD 13pts) vs Tatjana Maria 1599 (WWWWD 13pts) → 44.3% home",
+        "PICK for correctness: AWAY with 51.7% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.025Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187958_liudmila_samsonova_ann_li",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "Brisbane International presented by ANZ",
+    "home": {
+      "name": "Liudmila Samsonova",
+      "short": "LS",
+      "initials": "LS",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Ann Li",
+      "short": "AL",
+      "initials": "AL",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-04T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5259219227804837,
+      "label": "Liudmila Samsonova to win",
+      "fairOdds": 1.9014229236026607
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5259219227804837,
+      "away": 0.47407807721951634
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1580,
+        "awayElo": 1548,
+        "homeForm": "WDLLL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.5259219227804837,
+        "away": 0.47407807721951634
+      },
+      "expected": {
+        "winProb": "0.526",
+        "homeElo": 1580,
+        "awayElo": 1548
+      },
+      "pick": "home",
+      "confidence": 0.5259219227804837,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Liudmila Samsonova 1580 (WDLLL 4pts) vs Ann Li 1548 (WWWWD 13pts) → 54.6% home",
+        "PICK for correctness: HOME with 52.6% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.025Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187961_taylah_preston_tbd",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "Brisbane International presented by ANZ",
+    "home": {
+      "name": "Taylah Preston",
+      "short": "TP",
+      "initials": "TP",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "TBD",
+      "short": "T",
+      "initials": "T",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-04T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6093885472175022,
+      "label": "Taylah Preston to win",
+      "fairOdds": 1.6409891596519965
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6093885472175022,
+      "away": 0.39061145278249776
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1530,
+        "awayElo": 1438,
+        "homeForm": "WDLLL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.6093885472175022,
+        "away": 0.39061145278249776
+      },
+      "expected": {
+        "winProb": "0.609",
+        "homeElo": 1530,
+        "awayElo": 1438
+      },
+      "pick": "home",
+      "confidence": 0.6093885472175022,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Taylah Preston 1530 (WDLLL 4pts) vs TBD 1438 (WWWWD 13pts) → 62.9% home",
+        "PICK for correctness: HOME with 60.9% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.025Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187965_anhelina_kalinina_jasmine_paolini",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "Brisbane International presented by ANZ",
+    "home": {
+      "name": "Anhelina Kalinina",
+      "short": "AK",
+      "initials": "AK",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Jasmine Paolini",
+      "short": "JP",
+      "initials": "JP",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-04T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.44060320329074315,
+      "label": "Anhelina Kalinina to win",
+      "fairOdds": 2.269615818794047
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.44060320329074315,
+      "away": 0.5593967967092568
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1519,
+        "awayElo": 1589,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.44060320329074315,
+        "away": 0.5593967967092568
+      },
+      "expected": {
+        "winProb": "0.441",
+        "homeElo": 1519,
+        "awayElo": 1589
+      },
+      "pick": "away",
+      "confidence": 0.5593967967092568,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Anhelina Kalinina 1519 (WWWWD 13pts) vs Jasmine Paolini 1589 (WWWWD 13pts) → 40.1% home",
+        "PICK for correctness: AWAY with 55.9% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.026Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187966_lilli_tagger_tbd",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "Brisbane International presented by ANZ",
+    "home": {
+      "name": "Lilli Tagger",
+      "short": "LT",
+      "initials": "LT",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "TBD",
+      "short": "T",
+      "initials": "T",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-04T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6506684252843339,
+      "label": "Lilli Tagger to win",
+      "fairOdds": 1.536881092029343
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6506684252843339,
+      "away": 0.3493315747156661
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1526,
+        "awayElo": 1438,
+        "homeForm": "WWWDD",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.6506684252843339,
+        "away": 0.3493315747156661
+      },
+      "expected": {
+        "winProb": "0.651",
+        "homeElo": 1526,
+        "awayElo": 1438
+      },
+      "pick": "home",
+      "confidence": 0.6506684252843339,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Lilli Tagger 1526 (WWWDD 11pts) vs TBD 1438 (WWWWD 13pts) → 62.4% home",
+        "PICK for correctness: HOME with 65.1% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.026Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187968_tbd_yuliia_starodubtseva",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "Brisbane International presented by ANZ",
+    "home": {
+      "name": "TBD",
+      "short": "T",
+      "initials": "T",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Yuliia Starodubtseva",
+      "short": "YS",
+      "initials": "YS",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-04T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.599255256113817,
+      "label": "TBD to win",
+      "fairOdds": 1.6687379706688283
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.599255256113817,
+      "away": 0.400744743886183
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1438,
+        "awayElo": 1406,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWDD"
+      },
+      "probabilities": {
+        "home": 0.599255256113817,
+        "away": 0.400744743886183
+      },
+      "expected": {
+        "winProb": "0.599",
+        "homeElo": 1438,
+        "awayElo": 1406
+      },
+      "pick": "home",
+      "confidence": 0.599255256113817,
+      "explanation": [
+        "ACCURACY FOCUS: Elo TBD 1438 (WWWWD 13pts) vs Yuliia Starodubtseva 1406 (WWWDD 11pts) → 54.6% home",
+        "PICK for correctness: HOME with 59.9% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.026Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187973_sara_bejlek_ekaterina_alexandrova",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "Brisbane International presented by ANZ",
+    "home": {
+      "name": "Sara Bejlek",
+      "short": "SB",
+      "initials": "SB",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Ekaterina Alexandrova",
+      "short": "EA",
+      "initials": "EA",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-04T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.3124617517876582,
+      "label": "Sara Bejlek to win",
+      "fairOdds": 3.2003917096373984
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.3124617517876582,
+      "away": 0.6875382482123418
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1462,
+        "awayElo": 1599,
+        "homeForm": "WWDLL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.3124617517876582,
+        "away": 0.6875382482123418
+      },
+      "expected": {
+        "winProb": "0.312",
+        "homeElo": 1462,
+        "awayElo": 1599
+      },
+      "pick": "away",
+      "confidence": 0.6875382482123418,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Sara Bejlek 1462 (WWDLL 7pts) vs Ekaterina Alexandrova 1599 (WWWWD 13pts) → 31.2% home",
+        "PICK for correctness: AWAY with 68.8% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.026Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187769_adolfo_daniel_vallejo_alexander_zverev",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "Brisbane International presented by ANZ",
+    "home": {
+      "name": "Adolfo Daniel Vallejo",
+      "short": "ADV",
+      "initials": "AD",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Alexander Zverev",
+      "short": "AZ",
+      "initials": "AZ",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-04T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5669486061155589,
+      "label": "Adolfo Daniel Vallejo to win",
+      "fairOdds": 1.7638283068574543
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5669486061155589,
+      "away": 0.43305139388444114
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1437,
+        "awayElo": 1460,
+        "homeForm": "WWWWD",
+        "awayForm": "WDLLL"
+      },
+      "probabilities": {
+        "home": 0.5669486061155589,
+        "away": 0.43305139388444114
+      },
+      "expected": {
+        "winProb": "0.567",
+        "homeElo": 1437,
+        "awayElo": 1460
+      },
+      "pick": "home",
+      "confidence": 0.5669486061155589,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Adolfo Daniel Vallejo 1437 (WWWWD 13pts) vs Alexander Zverev 1460 (WDLLL 4pts) → 46.7% home",
+        "PICK for correctness: HOME with 56.7% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.026Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187770_sebastian_baez_nuno_borges",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "Brisbane International presented by ANZ",
+    "home": {
+      "name": "Sebastian Baez",
+      "short": "SB",
+      "initials": "SB",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Nuno Borges",
+      "short": "NB",
+      "initials": "NB",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-04T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5259219227804837,
+      "label": "Sebastian Baez to win",
+      "fairOdds": 1.9014229236026607
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5259219227804837,
+      "away": 0.47407807721951634
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1440,
+        "awayElo": 1408,
+        "homeForm": "WDLLL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.5259219227804837,
+        "away": 0.47407807721951634
+      },
+      "expected": {
+        "winProb": "0.526",
+        "homeElo": 1440,
+        "awayElo": 1408
+      },
+      "pick": "home",
+      "confidence": 0.5259219227804837,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Sebastian Baez 1440 (WDLLL 4pts) vs Nuno Borges 1408 (WWWWD 13pts) → 54.6% home",
+        "PICK for correctness: HOME with 52.6% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.026Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187772_alexei_popyrin_taylor_fritz",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "Brisbane International presented by ANZ",
+    "home": {
+      "name": "Alexei Popyrin",
+      "short": "AP",
+      "initials": "AP",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Taylor Fritz",
+      "short": "TF",
+      "initials": "TF",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-04T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.44198623423065636,
+      "label": "Alexei Popyrin to win",
+      "fairOdds": 2.2625139032681654
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.44198623423065636,
+      "away": 0.5580137657693436
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1505,
+        "awayElo": 1574,
+        "homeForm": "WWWDL",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.44198623423065636,
+        "away": 0.5580137657693436
+      },
+      "expected": {
+        "winProb": "0.442",
+        "homeElo": 1505,
+        "awayElo": 1574
+      },
+      "pick": "away",
+      "confidence": 0.5580137657693436,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Alexei Popyrin 1505 (WWWDL 10pts) vs Taylor Fritz 1574 (WWWDL 10pts) → 40.2% home",
+        "PICK for correctness: AWAY with 55.8% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.027Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187773_daniil_medvedev_denis_shapovalov",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "Brisbane International presented by ANZ",
+    "home": {
+      "name": "Daniil Medvedev",
+      "short": "DM",
+      "initials": "DM",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Denis Shapovalov",
+      "short": "DS",
+      "initials": "DS",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-04T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6120647026580943,
+      "label": "Daniil Medvedev to win",
+      "fairOdds": 1.6338141958802195
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6120647026580943,
+      "away": 0.3879352973419057
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1551,
+        "awayElo": 1510,
+        "homeForm": "WWLLL",
+        "awayForm": "WDLLL"
+      },
+      "probabilities": {
+        "home": 0.6120647026580943,
+        "away": 0.3879352973419057
+      },
+      "expected": {
+        "winProb": "0.612",
+        "homeElo": 1551,
+        "awayElo": 1510
+      },
+      "pick": "home",
+      "confidence": 0.6120647026580943,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Daniil Medvedev 1551 (WWLLL 6pts) vs Denis Shapovalov 1510 (WDLLL 4pts) → 55.9% home",
+        "PICK for correctness: HOME with 61.2% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.027Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187774_ignacio_buse_ugo_humbert",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "Brisbane International presented by ANZ",
+    "home": {
+      "name": "Ignacio Buse",
+      "short": "IB",
+      "initials": "IB",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Ugo Humbert",
+      "short": "UH",
+      "initials": "UH",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-04T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.7679715135441962,
+      "label": "Ignacio Buse to win",
+      "fairOdds": 1.3021316316603855
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.7679715135441962,
+      "away": 0.23202848645580376
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1589,
+        "awayElo": 1418,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.7679715135441962,
+        "away": 0.23202848645580376
+      },
+      "expected": {
+        "winProb": "0.768",
+        "homeElo": 1589,
+        "awayElo": 1418
+      },
+      "pick": "home",
+      "confidence": 0.7679715135441962,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Ignacio Buse 1589 (WWWWD 13pts) vs Ugo Humbert 1418 (WWWWD 13pts) → 72.8% home",
+        "PICK for correctness: HOME with 76.8% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.027Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187775_tbd_tbd",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "Brisbane International presented by ANZ",
+    "home": {
+      "name": "TBD",
+      "short": "T",
+      "initials": "T",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "TBD",
+      "short": "T",
+      "initials": "T",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-04T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.54,
+      "label": "TBD to win",
+      "fairOdds": 1.8518518518518516
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.54,
+      "away": 0.45999999999999996
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1438,
+        "awayElo": 1438,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.54,
+        "away": 0.45999999999999996
+      },
+      "expected": {
+        "winProb": "0.540",
+        "homeElo": 1438,
+        "awayElo": 1438
+      },
+      "pick": "home",
+      "confidence": 0.54,
+      "explanation": [
+        "ACCURACY FOCUS: Elo TBD 1438 (WWWWD 13pts) vs TBD 1438 (WWWWD 13pts) → 50.0% home",
+        "PICK for correctness: HOME with 54.0% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.027Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187776_arthur_rinderknech_quentin_halys",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "Brisbane International presented by ANZ",
+    "home": {
+      "name": "Arthur Rinderknech",
+      "short": "AR",
+      "initials": "AR",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Quentin Halys",
+      "short": "QH",
+      "initials": "QH",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-04T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.7433850034718287,
+      "label": "Arthur Rinderknech to win",
+      "fairOdds": 1.3451979732301609
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.7433850034718287,
+      "away": 0.2566149965281713
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1575,
+        "awayElo": 1425,
+        "homeForm": "WWWDL",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.7433850034718287,
+        "away": 0.2566149965281713
+      },
+      "expected": {
+        "winProb": "0.743",
+        "homeElo": 1575,
+        "awayElo": 1425
+      },
+      "pick": "home",
+      "confidence": 0.7433850034718287,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Arthur Rinderknech 1575 (WWWDL 10pts) vs Quentin Halys 1425 (WWWDL 10pts) → 70.3% home",
+        "PICK for correctness: HOME with 74.3% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.027Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "espn_401873157",
     "sport": "americanfootball",
     "sportKey": "football_nfl",
@@ -9611,6 +10886,475 @@
     "scoreSource": null
   },
   {
+    "id": "espn_tennis_189012_benjamin_bonzi_jacob_fearnley",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "Brisbane International presented by ANZ",
+    "home": {
+      "name": "Benjamin Bonzi",
+      "short": "BB",
+      "initials": "BB",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Jacob Fearnley",
+      "short": "JF",
+      "initials": "JF",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-03T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6290326034042396,
+      "label": "Benjamin Bonzi to win",
+      "fairOdds": 1.589742716972276
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6290326034042396,
+      "away": 0.3709673965957604
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1520,
+        "awayElo": 1443,
+        "homeForm": "WDLLL",
+        "awayForm": "WWDLL"
+      },
+      "probabilities": {
+        "home": 0.6290326034042396,
+        "away": 0.3709673965957604
+      },
+      "expected": {
+        "winProb": "0.629",
+        "homeElo": 1520,
+        "awayElo": 1443
+      },
+      "pick": "home",
+      "confidence": 0.6290326034042396,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Benjamin Bonzi 1520 (WDLLL 4pts) vs Jacob Fearnley 1443 (WWDLL 7pts) → 60.9% home",
+        "PICK for correctness: HOME with 62.9% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.014Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_189013_lloyd_harris_grigor_dimitrov",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "Brisbane International presented by ANZ",
+    "home": {
+      "name": "Lloyd Harris",
+      "short": "LH",
+      "initials": "LH",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Grigor Dimitrov",
+      "short": "GD",
+      "initials": "GD",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-03T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5892242944501864,
+      "label": "Lloyd Harris to win",
+      "fairOdds": 1.6971465864847175
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5892242944501864,
+      "away": 0.4107757055498136
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1505,
+        "awayElo": 1466,
+        "homeForm": "WWWDL",
+        "awayForm": "WWWDD"
+      },
+      "probabilities": {
+        "home": 0.5892242944501864,
+        "away": 0.4107757055498136
+      },
+      "expected": {
+        "winProb": "0.589",
+        "homeElo": 1505,
+        "awayElo": 1466
+      },
+      "pick": "home",
+      "confidence": 0.5892242944501864,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Lloyd Harris 1505 (WWWDL 10pts) vs Grigor Dimitrov 1466 (WWWDD 11pts) → 55.6% home",
+        "PICK for correctness: HOME with 58.9% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.015Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_189014_bu_yunchaokete_stefano_travaglia",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "Brisbane International presented by ANZ",
+    "home": {
+      "name": "Bu Yunchaokete",
+      "short": "BY",
+      "initials": "BY",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Stefano Travaglia",
+      "short": "ST",
+      "initials": "ST",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-03T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.49135860811633236,
+      "label": "Bu Yunchaokete to win",
+      "fairOdds": 2.0351734628881144
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.49135860811633236,
+      "away": 0.5086413918836676
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1427,
+        "awayElo": 1475,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.49135860811633236,
+        "away": 0.5086413918836676
+      },
+      "expected": {
+        "winProb": "0.491",
+        "homeElo": 1427,
+        "awayElo": 1475
+      },
+      "pick": "away",
+      "confidence": 0.5086413918836676,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Bu Yunchaokete 1427 (WWWWD 13pts) vs Stefano Travaglia 1475 (WWWDL 10pts) → 43.1% home",
+        "PICK for correctness: AWAY with 50.9% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.015Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_189015_henrique_rocha_max_purcell",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "Brisbane International presented by ANZ",
+    "home": {
+      "name": "Henrique Rocha",
+      "short": "HR",
+      "initials": "HR",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Max Purcell",
+      "short": "MP",
+      "initials": "MP",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-03T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5871950817090514,
+      "label": "Henrique Rocha to win",
+      "fairOdds": 1.7030115393498626
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5871950817090514,
+      "away": 0.41280491829094856
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1408,
+        "awayElo": 1403,
+        "homeForm": "WWWWD",
+        "awayForm": "WWDLL"
+      },
+      "probabilities": {
+        "home": 0.5871950817090514,
+        "away": 0.41280491829094856
+      },
+      "expected": {
+        "winProb": "0.587",
+        "homeElo": 1408,
+        "awayElo": 1403
+      },
+      "pick": "home",
+      "confidence": 0.5871950817090514,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Henrique Rocha 1408 (WWWWD 13pts) vs Max Purcell 1403 (WWDLL 7pts) → 50.7% home",
+        "PICK for correctness: HOME with 58.7% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.015Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_189016_tbd_tbd",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "Brisbane International presented by ANZ",
+    "home": {
+      "name": "TBD",
+      "short": "T",
+      "initials": "T",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "TBD",
+      "short": "T",
+      "initials": "T",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-03T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.54,
+      "label": "TBD to win",
+      "fairOdds": 1.8518518518518516
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.54,
+      "away": 0.45999999999999996
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1438,
+        "awayElo": 1438,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.54,
+        "away": 0.45999999999999996
+      },
+      "expected": {
+        "winProb": "0.540",
+        "homeElo": 1438,
+        "awayElo": 1438
+      },
+      "pick": "home",
+      "confidence": 0.54,
+      "explanation": [
+        "ACCURACY FOCUS: Elo TBD 1438 (WWWWD 13pts) vs TBD 1438 (WWWWD 13pts) → 50.0% home",
+        "PICK for correctness: HOME with 54.0% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.015Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_189017_tbd_ethan_quinn",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "Brisbane International presented by ANZ",
+    "home": {
+      "name": "TBD",
+      "short": "T",
+      "initials": "T",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Ethan Quinn",
+      "short": "EQ",
+      "initials": "EQ",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-03T05:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5679668887371081,
+      "label": "TBD to win",
+      "fairOdds": 1.7606660173862085
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5679668887371081,
+      "away": 0.4320331112628919
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1438,
+        "awayElo": 1451,
+        "homeForm": "WWWWD",
+        "awayForm": "WWLLL"
+      },
+      "probabilities": {
+        "home": 0.5679668887371081,
+        "away": 0.4320331112628919
+      },
+      "expected": {
+        "winProb": "0.568",
+        "homeElo": 1438,
+        "awayElo": 1451
+      },
+      "pick": "home",
+      "confidence": 0.5679668887371081,
+      "explanation": [
+        "ACCURACY FOCUS: Elo TBD 1438 (WWWWD 13pts) vs Ethan Quinn 1451 (WWLLL 6pts) → 48.1% home",
+        "PICK for correctness: HOME with 56.8% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.015Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_187778_jaime_faria_diego_dedura",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "Brisbane International presented by ANZ",
+    "home": {
+      "name": "Jaime Faria",
+      "short": "JF",
+      "initials": "JF",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Diego Dedura",
+      "short": "DD",
+      "initials": "DD",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-03T04:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.3585899982810165,
+      "label": "Jaime Faria to win",
+      "fairOdds": 2.788700200211187
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.3585899982810165,
+      "away": 0.6414100017189834
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1481,
+        "awayElo": 1577,
+        "homeForm": "WWLLL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.3585899982810165,
+        "away": 0.6414100017189834
+      },
+      "expected": {
+        "winProb": "0.359",
+        "homeElo": 1481,
+        "awayElo": 1577
+      },
+      "pick": "away",
+      "confidence": 0.6414100017189834,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Jaime Faria 1481 (WWLLL 6pts) vs Diego Dedura 1577 (WWWWD 13pts) → 36.5% home",
+        "PICK for correctness: AWAY with 64.1% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.013Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "nhl_2026020666",
     "sport": "icehockey",
     "sportKey": "icehockey_nhl",
@@ -10007,6 +11751,73 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-30T17:43:38.748Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401874395",
+    "sport": "americanfootball",
+    "sportKey": "football_college-football",
+    "league": "NCAA Football",
+    "home": {
+      "name": "LSU Tigers",
+      "short": "LT",
+      "initials": "LT",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Iowa State Cyclones",
+      "short": "ISC",
+      "initials": "IS",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-03T00:30Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.7769947605406894,
+      "label": "LSU Tigers to win",
+      "fairOdds": 1.287009965555144
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.7769947605406894,
+      "away": 0.2230052394593106
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1598,
+        "awayElo": 1419,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.7769947605406894,
+        "away": 0.2230052394593106
+      },
+      "expected": {
+        "winProb": "0.777",
+        "homeElo": 1598,
+        "awayElo": 1419
+      },
+      "pick": "home",
+      "confidence": 0.7769947605406894,
+      "explanation": [
+        "ACCURACY FOCUS: Elo LSU Tigers 1598 (WWWWD 13pts) vs Iowa State Cyclones 1419 (WWWWD 13pts) → 73.7% home",
+        "PICK for correctness: HOME with 77.7% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.012Z",
     "status": "pending",
     "result": null,
     "settledAt": null,
@@ -10482,6 +12293,408 @@
     "scoreSource": null
   },
   {
+    "id": "espn_tennis_188995_caroline_dolehide_oksana_selekhmeteva",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "ASB Classic",
+    "home": {
+      "name": "Caroline Dolehide",
+      "short": "CD",
+      "initials": "CD",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Oksana Selekhmeteva",
+      "short": "OS",
+      "initials": "OS",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-02T23:30:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5973116337622928,
+      "label": "Caroline Dolehide to win",
+      "fairOdds": 1.6741679610378422
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5973116337622928,
+      "away": 0.4026883662377072
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1543,
+        "awayElo": 1503,
+        "homeForm": "WWDLL",
+        "awayForm": "WWDLL"
+      },
+      "probabilities": {
+        "home": 0.5973116337622928,
+        "away": 0.4026883662377072
+      },
+      "expected": {
+        "winProb": "0.597",
+        "homeElo": 1543,
+        "awayElo": 1503
+      },
+      "pick": "home",
+      "confidence": 0.5973116337622928,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Caroline Dolehide 1543 (WWDLL 7pts) vs Oksana Selekhmeteva 1503 (WWDLL 7pts) → 55.7% home",
+        "PICK for correctness: HOME with 59.7% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.011Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_188996_aishi_das_lisa_pigato",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "ASB Classic",
+    "home": {
+      "name": "Aishi Das",
+      "short": "AD",
+      "initials": "AD",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Lisa Pigato",
+      "short": "LP",
+      "initials": "LP",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-02T23:30:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.3102429725637279,
+      "label": "Aishi Das to win",
+      "fairOdds": 3.2232801011941925
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.3102429725637279,
+      "away": 0.6897570274362721
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1426,
+        "awayElo": 1587,
+        "homeForm": "WWWDD",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.3102429725637279,
+        "away": 0.6897570274362721
+      },
+      "expected": {
+        "winProb": "0.310",
+        "homeElo": 1426,
+        "awayElo": 1587
+      },
+      "pick": "away",
+      "confidence": 0.6897570274362721,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Aishi Das 1426 (WWWDD 11pts) vs Lisa Pigato 1587 (WWWWD 13pts) → 28.4% home",
+        "PICK for correctness: AWAY with 69.0% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.011Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_188997_tbd_nadia_podoroska",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "ASB Classic",
+    "home": {
+      "name": "TBD",
+      "short": "T",
+      "initials": "T",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Nadia Podoroska",
+      "short": "NP",
+      "initials": "NP",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-02T23:30:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.5069531048305375,
+      "label": "TBD to win",
+      "fairOdds": 1.972569041340178
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.5069531048305375,
+      "away": 0.49304689516946254
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1438,
+        "awayElo": 1475,
+        "homeForm": "WWWWD",
+        "awayForm": "WWWDL"
+      },
+      "probabilities": {
+        "home": 0.5069531048305375,
+        "away": 0.49304689516946254
+      },
+      "expected": {
+        "winProb": "0.507",
+        "homeElo": 1438,
+        "awayElo": 1475
+      },
+      "pick": "home",
+      "confidence": 0.5069531048305375,
+      "explanation": [
+        "ACCURACY FOCUS: Elo TBD 1438 (WWWWD 13pts) vs Nadia Podoroska 1475 (WWWDL 10pts) → 44.7% home",
+        "PICK for correctness: HOME with 50.7% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.011Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_188994_elizabeth_mandlik_yeonwoo_ku",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "ASB Classic",
+    "home": {
+      "name": "Elizabeth Mandlik",
+      "short": "EM",
+      "initials": "EM",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Yeonwoo Ku",
+      "short": "YK",
+      "initials": "YK",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-02T22:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6393967967092569,
+      "label": "Elizabeth Mandlik to win",
+      "fairOdds": 1.563974053587126
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6393967967092569,
+      "away": 0.36060320329074314
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1556,
+        "awayElo": 1486,
+        "homeForm": "WWWDD",
+        "awayForm": "WWWDD"
+      },
+      "probabilities": {
+        "home": 0.6393967967092569,
+        "away": 0.36060320329074314
+      },
+      "expected": {
+        "winProb": "0.639",
+        "homeElo": 1556,
+        "awayElo": 1486
+      },
+      "pick": "home",
+      "confidence": 0.6393967967092569,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Elizabeth Mandlik 1556 (WWWDD 11pts) vs Yeonwoo Ku 1486 (WWWDD 11pts) → 59.9% home",
+        "PICK for correctness: HOME with 63.9% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.010Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_188998_anna_siskova_mary_stoiana",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "ASB Classic",
+    "home": {
+      "name": "Anna Siskova",
+      "short": "AS",
+      "initials": "AS",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Mary Stoiana",
+      "short": "MS",
+      "initials": "MS",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-02T22:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.3738605754168779,
+      "label": "Anna Siskova to win",
+      "fairOdds": 2.674793935907624
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.3738605754168779,
+      "away": 0.6261394245831221
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1420,
+        "awayElo": 1540,
+        "homeForm": "WDLLL",
+        "awayForm": "WDLLL"
+      },
+      "probabilities": {
+        "home": 0.3738605754168779,
+        "away": 0.6261394245831221
+      },
+      "expected": {
+        "winProb": "0.374",
+        "homeElo": 1420,
+        "awayElo": 1540
+      },
+      "pick": "away",
+      "confidence": 0.6261394245831221,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Anna Siskova 1420 (WDLLL 4pts) vs Mary Stoiana 1540 (WDLLL 4pts) → 33.4% home",
+        "PICK for correctness: AWAY with 62.6% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.011Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_tennis_188999_mai_hontama_guiomar_maristany_zuleta_de_reales",
+    "sport": "tennis",
+    "sportKey": "tennis_atp",
+    "league": "ASB Classic",
+    "home": {
+      "name": "Mai Hontama",
+      "short": "MH",
+      "initials": "MH",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Guiomar Maristany Zuleta De Reales",
+      "short": "GMZ",
+      "initials": "GM",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-02T22:00:00.000Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.7131027365953916,
+      "label": "Mai Hontama to win",
+      "fairOdds": 1.4023224826963347
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.7131027365953916,
+      "away": 0.2868972634046084
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1573,
+        "awayElo": 1426,
+        "homeForm": "WWDLL",
+        "awayForm": "WWWDD"
+      },
+      "probabilities": {
+        "home": 0.7131027365953916,
+        "away": 0.2868972634046084
+      },
+      "expected": {
+        "winProb": "0.713",
+        "homeElo": 1573,
+        "awayElo": 1426
+      },
+      "pick": "home",
+      "confidence": 0.7131027365953916,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Mai Hontama 1573 (WWDLL 7pts) vs Guiomar Maristany Zuleta De Reales 1426 (WWWDD 11pts) → 70.0% home",
+        "PICK for correctness: HOME with 71.3% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.011Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
     "id": "espn_401873160",
     "sport": "americanfootball",
     "sportKey": "football_nfl",
@@ -10543,6 +12756,140 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-30T17:43:38.747Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401923399",
+    "sport": "americanfootball",
+    "sportKey": "football_college-football",
+    "league": "NCAA Football",
+    "home": {
+      "name": "North Dakota State Bison",
+      "short": "NDS",
+      "initials": "ND",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Ohio Bobcats",
+      "short": "OB",
+      "initials": "OB",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-02T21:30Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.6342802036545245,
+      "label": "North Dakota State Bison to win",
+      "fairOdds": 1.576590273885756
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.6342802036545245,
+      "away": 0.36571979634547547
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1565,
+        "awayElo": 1513,
+        "homeForm": "WWWDL",
+        "awayForm": "WWDLL"
+      },
+      "probabilities": {
+        "home": 0.6342802036545245,
+        "away": 0.36571979634547547
+      },
+      "expected": {
+        "winProb": "0.634",
+        "homeElo": 1565,
+        "awayElo": 1513
+      },
+      "pick": "home",
+      "confidence": 0.6342802036545245,
+      "explanation": [
+        "ACCURACY FOCUS: Elo North Dakota State Bison 1565 (WWWDL 10pts) vs Ohio Bobcats 1513 (WWDLL 7pts) → 57.4% home",
+        "PICK for correctness: HOME with 63.4% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.010Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401874433",
+    "sport": "americanfootball",
+    "sportKey": "football_college-football",
+    "league": "NCAA Football",
+    "home": {
+      "name": "Louisiana Tech Bulldogs",
+      "short": "LTB",
+      "initials": "LT",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Memphis Tigers",
+      "short": "MT",
+      "initials": "MT",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-02T21:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.4512256641402582,
+      "label": "Louisiana Tech Bulldogs to win",
+      "fairOdds": 2.216186000646368
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4512256641402582,
+      "away": 0.5487743358597418
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1443,
+        "awayElo": 1477,
+        "homeForm": "WWDLL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.4512256641402582,
+        "away": 0.5487743358597418
+      },
+      "expected": {
+        "winProb": "0.451",
+        "homeElo": 1443,
+        "awayElo": 1477
+      },
+      "pick": "away",
+      "confidence": 0.5487743358597418,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Louisiana Tech Bulldogs 1443 (WWDLL 7pts) vs Memphis Tigers 1477 (WWWWD 13pts) → 45.1% home",
+        "PICK for correctness: AWAY with 54.9% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:56.010Z",
     "status": "pending",
     "result": null,
     "settledAt": null,
@@ -13467,6 +15814,73 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2027-01-02T00:47:27.271Z",
+    "status": "pending",
+    "result": null,
+    "settledAt": null,
+    "scoreSource": null
+  },
+  {
+    "id": "espn_401874432",
+    "sport": "americanfootball",
+    "sportKey": "football_college-football",
+    "league": "NCAA Football",
+    "home": {
+      "name": "Wisconsin Badgers",
+      "short": "WB",
+      "initials": "WB",
+      "color": "#6da4d9"
+    },
+    "away": {
+      "name": "Oklahoma Sooners",
+      "short": "OS",
+      "initials": "OS",
+      "color": "#bb9ae3"
+    },
+    "kickoff": "2027-01-02T17:00Z",
+    "pick": {
+      "side": "home",
+      "probability": 0.4570152718964041,
+      "label": "Wisconsin Badgers to win",
+      "fairOdds": 2.1881106857774313
+    },
+    "probabilities": {
+      "home": 0.5,
+      "away": 0.5
+    },
+    "independentProbabilities": {
+      "home": 0.4570152718964041,
+      "away": 0.5429847281035959
+    },
+    "independentModel": {
+      "type": "independent",
+      "model": "Vanish Model (Accuracy Focused + Form)",
+      "method": "Elo + Form → Most likely winner",
+      "inputs": {
+        "homeElo": 1515,
+        "awayElo": 1559,
+        "homeForm": "WWWDL",
+        "awayForm": "WWWWD"
+      },
+      "probabilities": {
+        "home": 0.4570152718964041,
+        "away": 0.5429847281035959
+      },
+      "expected": {
+        "winProb": "0.457",
+        "homeElo": 1515,
+        "awayElo": 1559
+      },
+      "pick": "away",
+      "confidence": 0.5429847281035959,
+      "explanation": [
+        "ACCURACY FOCUS: Elo Wisconsin Badgers 1515 (WWWDL 10pts) vs Oklahoma Sooners 1559 (WWWWD 13pts) → 43.7% home",
+        "PICK for correctness: AWAY with 54.3% confidence"
+      ],
+      "dataSource": "Elo + Form - Accuracy Focused"
+    },
+    "model": "Vanish Model (Accuracy Focused + Form)",
+    "modelVersion": "0.1.0",
+    "publishedAt": "2027-01-02T07:48:55.989Z",
     "status": "pending",
     "result": null,
     "settledAt": null,
@@ -19853,10 +22267,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2027-01-02T00:47:27.239Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 1,
+      "away": 1
+    },
+    "settledAt": "2027-01-02T07:48:59.872Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_tennis_189000_otto_virtanen_borna_gojo",
@@ -20211,10 +22628,13 @@
     "model": "Vanish Poisson Model (Accuracy Focused - Trained on 380+ games + Form + Corners)",
     "modelVersion": "0.1.0",
     "publishedAt": "2027-01-01T02:48:12.365Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 2,
+      "away": 3
+    },
+    "settledAt": "2027-01-02T07:48:59.872Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_tennis_188962_jil_teichmann_maria_timofeeva",
@@ -20747,10 +23167,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2027-01-01T18:56:15.478Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 107,
+      "away": 121
+    },
+    "settledAt": "2027-01-02T07:48:59.873Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_tennis_188960_lucia_bronzetti_rebecca_sramkova",
@@ -21149,10 +23572,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2027-01-01T18:56:15.478Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 104,
+      "away": 114
+    },
+    "settledAt": "2027-01-02T07:48:59.873Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401874321",
@@ -21484,10 +23910,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2027-01-01T18:56:15.478Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 101,
+      "away": 113
+    },
+    "settledAt": "2027-01-02T07:48:59.873Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401910236",
@@ -21551,10 +23980,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2027-01-01T18:56:15.477Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 119,
+      "away": 104
+    },
+    "settledAt": "2027-01-02T07:48:59.873Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401910237",
@@ -21618,10 +24050,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2027-01-01T18:56:15.477Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "won",
+    "result": {
+      "home": 130,
+      "away": 95
+    },
+    "settledAt": "2027-01-02T07:48:59.873Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_tennis_188961_noma_noha_akugue_olivia_gadecki",
@@ -22221,10 +24656,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2026-12-26T19:27:04.231Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 2,
+      "away": 5
+    },
+    "settledAt": "2027-01-02T07:48:59.873Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_401893046",
@@ -22288,10 +24726,13 @@
     "model": "Vanish Model (Accuracy Focused + Form)",
     "modelVersion": "0.1.0",
     "publishedAt": "2027-01-01T18:56:15.477Z",
-    "status": "pending",
-    "result": null,
-    "settledAt": null,
-    "scoreSource": null
+    "status": "lost",
+    "result": {
+      "home": 2,
+      "away": 5
+    },
+    "settledAt": "2027-01-02T07:48:59.873Z",
+    "scoreSource": "ESPN — Real Score"
   },
   {
     "id": "espn_tennis_188989_ekaterine_gorgodze_mary_stoiana",
